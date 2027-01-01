@@ -34,13 +34,14 @@
 
 - 单流 curl 对 ATLAS 极慢（约 7–14 KB/s，且 16 个并发长连接会先长时间缓冲）；已中止，无残留 curl 进程。
 - 采用本项目 `04-data/tools/resumable_range_download.py`：每条连接请求一个 4 MB Range，支持从部分块续传、超时重试、逐块校验长度、组装后计算 SHA256 并写 `.sha256`。
-- ATLAS `3dau_A` 归档 HTTP Content-Range 报告总大小 `351,623,997` B；首个归档下载/组装状态见本文件末尾“下载台账”和 `.rcp/manifest.json`。其余 23 条按 panel_rank 依次获取，不因信号输出改变队列。
+- 前两个归档（`3dau_A`、`7rsa_A`）均已下载/组装/CRC/解压/P100 QC 通过；状态见末尾“下载台账”和 `.rcp/manifest.json`。其余 22 条按 panel_rank 依次获取，不因信号输出改变队列。
 
 ### 下载台账
 
 | PDB | 归档字节数 | 本地状态 | SHA256 |
 |---|---:|---|---|
 | 3dau_A | 351,623,997 | **已完成**：84/84 分块组装，ZIP CRC/testzip 通过；解压到 `raw/atlas/extracted/3dau_A/`；P100 N/CA/C 提取到 `derived/panel_backbone/`，三复本形状 (100,159,3,3) | `f5ad346eac8442e9ab07146c03a91ae71fa2ffc24fc9d6d3cf207823f1b1087f` |
+| 7rsa_A | 261,874,356 | **已完成**：63/63 分块组装，ZIP CRC/testzip 通过；解压到 `raw/atlas/extracted/7rsa_A/`；P100 N/CA/C 提取到 `derived/panel_backbone/`，三复本形状 (100,124,3,3) | `abcf28d272dc0dbd5babb6db95bf9c4c250a5eaa9f45d75b209abe8762d508c8` |
 
 ## 5. 计划中的派生（S4/S5，尚不代表已有结果）
 

@@ -1,0 +1,54 @@
+{
+  "chain": "7rsa_A",
+  "panel_rank": 2,
+  "model_dir": "D:\\workspace\\research\\ARCHIVE\\microenv-precursor-transitions\\tools\\Ensembits_release\\ckpt\\bioemu_cath_misato_lam10",
+  "device": "cuda:0",
+  "n_splits": 10,
+  "replicas": {
+    "R1": {
+      "seed": 20270334,
+      "full_shape": [
+        124,
+        3
+      ],
+      "halves_shape": [
+        10,
+        2,
+        124,
+        3
+      ],
+      "elapsed_s": 0.82,
+      "npz": "protein-ensemble-mechanisms\\05-analysis\\results\\panel_tokens\\7rsa_A_R1_ensembits_full100.npz"
+    },
+    "R2": {
+      "seed": 20270434,
+      "full_shape": [
+        124,
+        3
+      ],
+      "halves_shape": [
+        10,
+        2,
+        124,
+        3
+      ],
+      "elapsed_s": 0.38,
+      "npz": "protein-ensemble-mechanisms\\05-analysis\\results\\panel_tokens\\7rsa_A_R2_ensembits_full100.npz"
+    },
+    "R3": {
+      "seed": 20270534,
+      "full_shape": [
+        124,
+        3
+      ],
+      "halves_shape": [
+        10,
+        2,
+        124,
+        3
+      ],
+      "elapsed_s": 0.37,
+      "npz": "protein-ensemble-mechanisms\\05-analysis\\results\\panel_tokens\\7rsa_A_R3_ensembits_full100.npz"
+    }
+  }
+}

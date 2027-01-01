@@ -9,6 +9,7 @@
 - Discrete replica-divergent ENSEMBITS tokens (rDET) are real but sparse and window-sensitive. Four independent raw backbone-geometry readouts did not show that strict rDET generally marks a local mobility or dihedral-distribution difference.
 - A smoother candidate emerged: replica divergence of the **pre-quantization 128-D ENSEMBITS latent**, `BW_z`. It is only weakly-to-moderately correlated with local flexibility/chemistry and retains a large residual component beyond conventional covariates.
 - On the first newly downloaded independent enzyme, E. coli DHFR, strict L0 rDET was extremely sparse (1/159) and did not coincide with high continuous divergence. Time-resolved `BW_z` residual revealed sequential envelopes over known dynamic loop regions (Met20-end, FG-core, C-terminal 142–150). These envelopes were robust to window length, overlapping windows and random-split seeds, but remain a single-protein Tier 0 lead.
+- The second new enzyme, bovine pancreatic RNase A (`7rsa_A`, 124 aa), strongly reproduced the discrete-rDET ↔ continuous-residual association (15/124 strict L0 rDET; residual z p≈8.7×10⁻⁵, Cliff's δ≈0.60). In contrast to DHFR, its protein-wide median `BW_z` increased progressively across windows, defining a second temporal regime rather than DHFR-like localized waves.
 
 ## 2. Data analyzed
 
@@ -22,7 +23,7 @@ All trajectories are ATLAS v2 protein-only, aligned, 100 ns, three independent r
 | `4xo1_A` | E. coli GnsA; inherited exploratory protein | 60 | strict L0 rDET 7/60 |
 | `3dau_A` | E. coli DHFR; first **new** downloaded, preselected panel protein | 159 | strict L0 rDET 1/159 |
 
-`1utg_A` and `4xo1_A` were already present in the sibling archive and had been excluded from an earlier event study because of high flexibility/stability concerns. They are used here only as exploratory external samples. A 24-protein metadata-only panel (3392 aa) is frozen in `04-data/selected_panel.csv`; `7rsa_A` (RNase A) was downloading when this report was written.
+`1utg_A` and `4xo1_A` were already present in the sibling archive and had been excluded from an earlier event study because of high flexibility/stability concerns. They are used here only as exploratory external samples. A 24-protein metadata-only panel (3392 aa) is frozen in `04-data/selected_panel.csv`. Both `3dau_A` and `7rsa_A` were completed and analyzed for this version of the report.
 
 ## 3. Methods
 
@@ -74,6 +75,17 @@ The archive was verified (351,623,997 bytes; SHA-256 `f5ad346eac8442e9ab07146c03
 - L0 within-replica half agreement ≈0.883. Strict L0 rDET was only **Glu80 (1/159)**; no L1, and L2 had Asp70. At ≥90% stability, L0 added only Lys38.
 - Glu80 was unexceptional in continuous readouts (`BW_z` z≈+0.16, conventional residual z≈+0.45). Discrete token flips and continuous divergence dissociate; continuous `BW_z` is now the primary exploratory readout, discrete rDET an auxiliary flag.
 - High full-trajectory residual sites included buried-core residues (Ile5, Ile91, Ile94, Cys85, Val13) and C-terminal/loop residues (Asp142, Glu120, Asp122, Gly121). Classical catalytic Asp27/Phe31 had below-average residual. This is hypothesis-generating, not a functional claim.
+
+### 4.4b Bovine pancreatic RNase A: second new enzyme, replication of the continuous-residual association
+
+The `7rsa_A` archive was verified (261,874,356 bytes; SHA-256 `abcf28d272dc0dbd5babb6db95bf9c4c250a5eaa9f45d75b209abe8762d508c8`; ZIP CRC passed) and three `(100,124,3,3)` backbone ensembles were extracted.
+
+- Within-replica L0 half agreement ≈0.851. Strict L0 rDET was **15/124**, L1 strict 3, L2 strict 1; cross-level convergence at ≥90% included Gln11 (L0+L1) and Asn103 (L1+L2). L0 strict residues included catalytic/active-site-region Lys41 and His48, although the list also contained many serines; this is not by itself a functional enrichment test.
+- Whole-protein median `BW_z` was high (≈3.09), despite modest mean Cα RMSF (≈1.11 Å). Strict L0 rDET residues had much higher continuous divergence than others: median `BW_z` 5.482 vs 2.883 (one-sided Mann–Whitney p≈1.7×10⁻⁴).
+- Within-protein residualization on log local RMSF, χ1 and RSA (R²≈0.112) gave the same separation: strict rDET residual-z median +1.061 vs −0.280, p≈8.7×10⁻⁵, Cliff's δ≈0.60. Strong residual sites included Ser32, Gln101, Val118, Asn24, Ser15, Ser80, Gln28, Gly88 and catalytic-region histidines; disulfide-bonded cysteines tended to have low residual, arguing against a simple disulfide artifact.
+- Unlike DHFR, RNase A's whole-protein median `BW_z` increased progressively across 20 ns sliding windows (≈1.24 at 1–20 ns to ≈2.9 at 81–100 ns), with highly persistent residue rankings (adjacent-window residual Spearman≈0.91; Gln101, Val118 and Ser32 recurred in the top 10 in most windows). This is a second temporal regime—global progressive replica divergence with persistent hotspots—rather than DHFR's stable baseline with localized sequential waves.
+
+RNase A therefore independently supports the continuous `BW_z`/residual signal and its dissociation from simple local flexibility/RSA/χ1. It does not replicate DHFR's specific wave pattern; instead it shows that the time-resolved readout distinguishes different modes of ensemble heterogeneity. Both new enzymes remain Tier 0 and require independent trajectories/force fields and formal functional testing.
 
 ### 4.5 Time-resolved `BW_z(r;τ)` reveals loop-region envelopes in DHFR
 

@@ -26,6 +26,7 @@ BB = {
     "1utg_A": ROOT / "04-data/derived/inherited_extra",
     "4xo1_A": ROOT / "04-data/derived/inherited_extra",
     "3dau_A": ROOT / "04-data/derived/panel_backbone",
+    "7rsa_A": ROOT / "04-data/derived/panel_backbone",
 }
 MAX_ASA = {"ALA":129.0,"ARG":274.0,"ASN":195.0,"ASP":193.0,"CYS":167.0,"GLN":225.0,"GLU":223.0,"GLY":104.0,"HIS":224.0,"ILE":197.0,"LEU":201.0,"LYS":236.0,"MET":224.0,"PHE":240.0,"PRO":159.0,"SER":155.0,"THR":172.0,"TRP":285.0,"TYR":263.0,"VAL":174.0}
 
@@ -38,7 +39,7 @@ def main():
             L = coords.shape[1]
             ca = coords[:, :, 1, :].astype(float)
             rmsf = np.sqrt(((ca - ca.mean(0)) ** 2).sum(-1).mean(0))
-            rawdir = ROOT / "04-data" / "raw" / "atlas" / "extracted" if prot == "3dau_A" else RAW
+            rawdir = ROOT / "04-data" / "raw" / "atlas" / "extracted" if (ROOT / "04-data" / "raw" / "atlas" / "extracted" / prot).exists() else RAW
             traj = md.load_xtc(str(rawdir / prot / f"{prot}_prod_R{r}_fit.xtc"), top=str(rawdir / prot / f"{prot}.pdb"))
             t = np.round(traj.time.astype(float), 6)
             idx = np.array([int(np.argmin(np.abs(t - tt))) for tt in np.arange(1000.0, 100001.0, 1000.0)])
