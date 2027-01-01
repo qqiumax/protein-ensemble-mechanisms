@@ -343,5 +343,10 @@
     "at": "2027-01-02T00:34:10",
     "stage": "S4",
     "msg": "Goal round19 milestone: probe_slae_sidechain_rotamer_sensitivity.py run archived venv actual autoencoder.ckpt; outputs metrics/csv/md/json/npz3/log. Rotatable321 median ΔL2 4.16/rel.289/cos.962 vs noise3.8e-6, nonrot neighbor shift3.26/.175; stronger helix/strand/buried, lower coil/exposed; natural A vs probe weak. Decomposition raw E–A .365; G-only residual .288/.239; B+G residual .210/.157 vs raw .355/.333 removes ~65% shared linear variance in-sample; LOPO3 folds preliminary. H1 substantially backbone-mediated supported but modest residual; SLAE capacity beyond ENS proven, natural residual source unknown. N14 appended; CONCISE clean rewritten; state NEXT central next question. MD76.89ns/100 at00:33:52 done absent. Manifest check; commit/push."
+  },
+  {
+    "at": "2027-01-02T00:51:49",
+    "stage": "S4",
+    "msg": "Goal round23 scoping written 05-analysis/prediction_benchmark_scoping.md; killed incomplete probe untracked draft/log removed; state/NEXT updated; no ENS/SLAE runs/downloads. Candidate BNGD raw geometry prediction pilot on local mdCATH single domain then multi-domain protocol. Manifest check commit push."
   }
 ]

@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T00:55:00+08:00",
+  "updated": "2027-01-02T01:00:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Strategic pause after user clarification. No new model-centric runs. Next planning task: prediction-centric decoupling protocol: choose external labels/tasks + model-free candidate features (e.g. raw backbone-neighborhood geometry dispersion instead of ENS residual E), baselines, held-out criteria; feasibility scoping only after agreement. Existing work retained as hypothesis-generating pilot/cautionary diagnostic.",
+  "current_phase": "Round23 prediction-benchmark scoping completed: 05-analysis/prediction_benchmark_scoping.md. Decoupling rule: final predictor must use raw-coordinate features without ENS/SLAE; targets cannot be model residuals/embeddings. Primary candidate F1 backbone-neighborhood geometry dispersion BNGD from raw N/CA/C; baselines RMSF/RSA/SS/exposure/chi/contacts. Targets scoped: mdCATH (5398 domains,5 temps320-450K,5 reps each,~3.3TB, simulated model-free; local single h5 1juvA00 193res,3074atoms, keys coords/rmsf/rmsd/dssp/gyrationRadius/forces available for no-download pipeline feasibility only); experimental NMR S2 archive sparse ~42 entries and access/size uncertain; Start2Fold57 too limited/non-equilibrium; ProteinGym DMS not direct dynamics. Recommended candidate question: does raw BNGD at ambient predict thermal stress flexibility/local unfolding at elevated temp beyond conventional baselines in held-out domains? Local single-domain feasibility possible now; multi-domain needs mirror subset approval. No model introspection; killed probe draft/log removed untracked.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -15,10 +15,21 @@
       "note": "prepared/built, not launched"
     }
   ],
-  "ready_now": [],
+  "ready_now": [
+    {
+      "id": "local_mdCATH_single_domain_feasibility",
+      "rank": 1,
+      "note": "Bounded no-download pipeline feasibility on existing 04-data/external/mdCATH/mdcath_dataset_1juvA00.h5: raw backbone N/CA/C from coords/topology; compute model-free BNGD at320K five reps; model-free thermal-stress target at348K/450K; within-domain only, not generalizable prediction. No ENS/SLAE inputs. Await/or proceed as substantive pilot."
+    },
+    {
+      "id": "multi_domain_prediction_protocol_then_fetch",
+      "rank": 2,
+      "note": "If single-domain feasibility supports, prespecify target/splits/baselines/metrics then fetch subset via hf-mirror after approval; held-out CATH fold/domain evaluation. No large downloads yet."
+    }
+  ],
   "incomplete_promises": [],
   "done_this_round": [
-    "goal round19: actual archived SLAE side-chain rotamer probe probe_slae_sidechain_rotamer_sensitivity.py run with archived venv -> slae_sidechain_probe_metrics.csv, with_canonical.csv, summary.md/json, three npz embeddings, log; added N14 central interpretation; rewrote CONCISE_REPORT concise updated with H1 backbone-mediated convergence + SLAE capacity + next central question; no new MD/training/external data"
+    "goal round23: wrote 05-analysis/prediction_benchmark_scoping.md (model-free feature candidates BNGD/F2, baselines, target/label source feasibility table, existing local mdCATH h5 inspection, recommended prediction question, kill criteria, network/data gates); cleaned killed single-residue probe untracked draft/log; no ENS/SLAE runs, no downloads"
   ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",

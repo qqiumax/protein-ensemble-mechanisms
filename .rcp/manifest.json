@@ -894,5 +894,13 @@
     "source": "rewritten concise English synthesis with central question backbone-mediated convergence and SLAE beyond-geometry capacity",
     "added": "2027-01-02T00:34:10",
     "note": "current report; includes quantitative decomposition and next investigation"
+  },
+  {
+    "path": "05-analysis/prediction_benchmark_scoping.md",
+    "sha256": "3ec908b5077b260e3d74d25fa8c8d5dbccc595040e016de5dd9aa537cbe4e91c",
+    "bytes": 11508,
+    "source": "round23 prediction-benchmark scoping under user clarification: distill signals to model-free features BNGD and external/model-free prediction targets",
+    "added": "2027-01-02T00:51:48",
+    "note": "scoping only no results no new downloads; includes sources/links, local mdCATH existing asset inspection, recommended prediction question/kill criteria"
   }
 ]

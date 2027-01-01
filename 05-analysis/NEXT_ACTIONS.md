@@ -120,6 +120,12 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - Honest assessment to discuss with user: current results are representation diagnostics/measurement-layer cautionary findings, largely conditioned on these two models and one checkpoint each over3 proteins. Not yet independent biological innovation.
 - Candidate pivots in state: (A) phenomenon-first biology independent of models, external validation; (B) general model-agnostic input-attribution benchmark/method across many representations/datasets. Await user choice/steering before further runs.
 
+## ROUND 23 — prediction-benchmark scoping completed (no ENS/SLAE runs, no downloads)
+
+- Deliverable `05-analysis/prediction_benchmark_scoping.md`: decoupling rules, raw model-free features F1 BNGD primary / F2 side-chain env secondary, mandatory conventional baselines, target/label feasibility table (mdCATH / experimental NMR S2 archive / Start2Fold / ProteinGym / B-factors), existing local mdCATH h5 inspection, recommended prediction question and kill criteria.
+- Recommended first bounded step (no network): pipeline feasibility on existing `04-data/external/mdCATH/mdcath_dataset_1juvA00.h5` (single domain only; not generalizable prediction). Candidate: raw backbone BNGD at320K five reps -> raw thermal-stress flexibility/order-loss at348K/450K; model-free features/target, within-domain CV only. If signal, prespecify multi-domain held-out CATH protocol then seek approval for mirror subset; no full3.3TB download.
+- Model-centric encoder introspection remains paused; incomplete single-residue probe killed and untracked draft/log removed. Reports milestone-only.
+
 ## Running / blocked (do not claim results before completion)
 
 - [ ] **DHFR independent MD seed 20271101.** Outdir `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns`. Check `state.csv` last row/time and `done.json` status ok. At 2027-01-01 23:45:08 +08:00 state.csv last row step 35,350,000 / time 70,700 ps = 70.70 ns of 100 ns; PID 26268 worker + PID 15596 queue running; `done.json` absent; DCD buffered. ≈201 ns/day originally estimated; at 23:33 69.18 ns, ETA morning 2027-01-02 estimate only. Never treat progress as completion. Only a complete run with done.json enters frozen validation; never evaluate partial trajectory.
