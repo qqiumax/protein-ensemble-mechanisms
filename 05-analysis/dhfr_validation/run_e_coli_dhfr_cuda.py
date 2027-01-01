@@ -37,6 +37,8 @@ def main():
     ap.add_argument("--production-ps", type=float, default=100.0)
     ap.add_argument("--state-ps", type=float, default=10.0)
     ap.add_argument("--dcd-ps", type=float, default=100.0)
+    ap.add_argument("--checkpoint-ps", type=float, default=1000.0,
+                    help="Save a progress.chk checkpoint every this many production ps (0 disables periodic checkpoints)")
     ap.add_argument("--platform", default="CUDA")
     ap.add_argument("--precision", default="mixed")
     ap.add_argument("--ff-preset", choices=["amber14", "charmm36"], default="amber14",
@@ -103,9 +105,16 @@ def main():
     chunk = max(1, min(prod_steps, int(round(100.0 / DT_PS))))  # log every <=100 ps
     done_steps = 0
     production_t0 = time.time()
+    next_checkpoint = max(1, int(round(args.checkpoint_ps / DT_PS))) if args.checkpoint_ps > 0 else None
     while done_steps < prod_steps:
         n = min(chunk, prod_steps - done_steps)
         simulation.step(n); done_steps += n
+        if next_checkpoint is not None and done_steps >= next_checkpoint and done_steps < prod_steps:
+            simulation.saveCheckpoint(str(out / "progress.chk"))
+            (out / "progress.json").write_text(json.dumps({"production_steps_done": done_steps, "production_ps_done": done_steps * DT_PS,
+                                                           "production_ps_total": args.production_ps, "wall_s": time.time() - t0, "status": "running"}), encoding="utf-8")
+            while next_checkpoint <= done_steps:
+                next_checkpoint += max(1, int(round(args.checkpoint_ps / DT_PS)))
         log("production", done_steps, "/", prod_steps, "steps; wall", round(time.time() - production_t0, 1))
     simulation.saveCheckpoint(str(out / "final.chk"))
     state = simulation.context.getState(getEnergy=True)
