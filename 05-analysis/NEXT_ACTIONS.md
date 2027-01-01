@@ -114,6 +114,12 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - [ ] **Rank1 Operationalize and identify SLAE-specific residual beyond backbone geometry.** A⊥B,G with cross-fitted G predictions (avoid in-sample overfit); prefer single-residue/local controlled side-chain perturbations on archived SLAE to measure clean own-residue sensitivity without neighbor contamination; pre-specify directional H-bond/electrostatic/solvation/aromatic packing/charge-rewiring candidates and richer nonlinear backbone features; test association with natural A⊥G in held-out proteins/residues; distinguish real chemical info vs encoder noise. No result yet.
 - [ ] **Rank2 independent validation** on completed DHFR MD/held-out; only after cross-fitted/defined endpoints; frozen primary untouched. Reports milestone-only.
 
+## ROUND 20 STRATEGIC PAUSE — user asks whether work is too dependent on ENSEMBITS/SLAE and how to improve
+
+- Model-centric exploration PAUSED. Incomplete single-residue SLAE probe was killed (~50/126 DHFR after ~10min, ~11s each); draft script/log untracked, no partial outputs/claims committed.
+- Honest assessment to discuss with user: current results are representation diagnostics/measurement-layer cautionary findings, largely conditioned on these two models and one checkpoint each over3 proteins. Not yet independent biological innovation.
+- Candidate pivots in state: (A) phenomenon-first biology independent of models, external validation; (B) general model-agnostic input-attribution benchmark/method across many representations/datasets. Await user choice/steering before further runs.
+
 ## Running / blocked (do not claim results before completion)
 
 - [ ] **DHFR independent MD seed 20271101.** Outdir `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns`. Check `state.csv` last row/time and `done.json` status ok. At 2027-01-01 23:45:08 +08:00 state.csv last row step 35,350,000 / time 70,700 ps = 70.70 ns of 100 ns; PID 26268 worker + PID 15596 queue running; `done.json` absent; DCD buffered. ≈201 ns/day originally estimated; at 23:33 69.18 ns, ETA morning 2027-01-02 estimate only. Never treat progress as completion. Only a complete run with done.json enters frozen validation; never evaluate partial trajectory.

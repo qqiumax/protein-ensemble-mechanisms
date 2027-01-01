@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T00:36:00+08:00",
+  "updated": "2027-01-02T00:46:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Round19 completed actual archived-SLAE side-chain rotamer sensitivity probe and statistical decomposition prompted by user insight. CENTRAL QUESTION now: What does SLAE detect beyond geometric information already accessible to ENSEMBITS? Stable insight H1 supported: substantial E-A shared covariance backbone-geometry-mediated (raw Pearson .355 -> .210 after B+G n377, ~65% shared linear variance removed in-sample; G-only residual .288/.239; LOPO only3 folds preliminary). Actual archived SLAE probe sidechain +120 around CA-CB (N/CA/C/O/CB fixed): rotatable321 median ΔL2 4.16/rel.289/cos.962 vs repeat noise3.8e-6; capacity for ENS-invisible sidechain geometry proven. But sensitivity highest helix/buried, lower coil/exposed; SLAE_only not elevated. Natural A vs probe delta weak (+.014/rel+.146; A_perp_G rel+.159). Natural SLAE-specific residual beyond backbone G not identified by coarse env/internal proxies or probe magnitude. Next central investigation: define A⊥B,G cross-fitted; single-residue/local sidechain perturbations and pre-specified directional/electrostatic chemistry vs nonlinear backbone features; independent validation when MD done (last76.89ns/100 at00:33:52).",
+  "current_phase": "STRATEGIC REVIEW requested by user. Existing work = rigorous representation-level diagnostic/cautionary pilot, not standalone biological innovation. Central current insight: cross-encoder convergence largely shared backbone geometry; SLAE has sidechain sensitivity capacity but natural residual beyond G unknown. Further encoder introspection on same3 proteins/one checkpoint each stopped. Need choose independent programme: (A) model-agnostic biological phenomenon validation vs external experimental/functional data; or (B) general input-attribution benchmark/method across many representations/datasets, ENSEMBITS/SLAE only two entries. Do not resume model-centric probes until user decides.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -15,18 +15,7 @@
       "note": "prepared/built, not launched"
     }
   ],
-  "ready_now": [
-    {
-      "id": "central_question_slae_beyond_backbone",
-      "rank": 1,
-      "note": "Central next investigation: operationalize A_perp after B+G with cross-fitted G predictions; single-residue/local controlled sidechain perturbations on archived SLAE (avoid simultaneous all-residue large-angle neighbor contamination), test pre-specified directional/electrostatic/packing chemistry against natural A_perp and nonlinear backbone features; require independent protein/held-out replication. Silent until substantive milestone."
-    },
-    {
-      "id": "independent_generalization",
-      "rank": 2,
-      "note": "When independent DHFR MD completes or held-out analyzed: prespecify secondary generalization of backbone-geometry-mediated shared signal; frozen primary rules unchanged; passive monitoring only."
-    }
-  ],
+  "ready_now": [],
   "incomplete_promises": [],
   "done_this_round": [
     "goal round19: actual archived SLAE side-chain rotamer probe probe_slae_sidechain_rotamer_sensitivity.py run with archived venv -> slae_sidechain_probe_metrics.csv, with_canonical.csv, summary.md/json, three npz embeddings, log; added N14 central interpretation; rewrote CONCISE_REPORT concise updated with H1 backbone-mediated convergence + SLAE capacity + next central question; no new MD/training/external data"
@@ -67,5 +56,14 @@
   "reporting_cadence": "User request 2027-01-02T00:20+08:00: reports should be spaced longer; do not keep producing useless per-round reports. Report only at meaningful research milestones (substantive result interpreted, independent MD finished, or user asks). Work quietly on substantive batches; while merely waiting/monitoring give no verbose update. Concise English synthesis is CONCISE_REPORT.md.",
   "draft_pending_scripts": [],
   "central_question": "What does SLAE detect beyond the geometric information already accessible to ENSEMBITS? Current answer: capacity proven via sidechain-only synthetic perturbation invisible to ENS input; but natural SLAE residual A shared covariance is substantially backbone-geometry-mediated and its residual beyond explicit G is not identified by coarse handcrafted proxies or probe magnitude.",
-  "latest_md": "76.89 ns/100 at 2027-01-02T00:33:52+08:00; done.json absent"
+  "latest_md": "76.89 ns/100 at 2027-01-02T00:33:52+08:00; done.json absent",
+  "strategic_pause": "User concern 2027-01-02T00:45: research feels dependent on ENSEMBITS/SLAE, not independently innovative. Model-centric probes paused pending choice of independent contribution. Background single-residue SLAE probe killed after only50/126 DHFR in ~10min (~11s each); no partial results claimed.",
+  "paused_work": [
+    "single-residue SLAE probe incomplete (draft script untracked, log partial; no outputs committed)",
+    "all further encoder introspection/handcrafted proxies on same393 residues paused"
+  ],
+  "strategic_options": [
+    "A phenomenon-first biology: model-free persistent local backbone-geometry substates/ensemble heterogeneity predict independent experimental dynamics/function/mutation labels; ENS/SLAE optional baselines; expand beyond discovery3; kill if only simulation drift.",
+    "B methods/general benchmark: input-attribution framework for protein ensemble representations across many architectures/checkpoints/proteins/datasets; release benchmark/tool; claim agreement often reflects shared input geometry not independent biology; ENS/SLAE become two examples."
+  ]
 }
