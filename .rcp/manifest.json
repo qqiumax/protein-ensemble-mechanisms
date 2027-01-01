@@ -208,14 +208,6 @@
     "note": "refreshed 2027-01-01 after committed update adb7411 Fix chi1 covariate axis bug; supersedes earlier registered snapshot"
   },
   {
-    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
-    "sha256": "d31298c63d333f6e4e80b126a83fa1304f3149a9f30b3d8f2c82d6fbd30e4dd8",
-    "bytes": 13138,
-    "source": "completion-gated frozen DHFR validation runner; refreshed with Holm-adjusted contrasts",
-    "added": "2027-01-01T22:54:51",
-    "note": "refreshed 2027-01-01 after committed update c1bacf0 Holm-adjusted frozen DHFR contrasts; supersedes earlier registered snapshot"
-  },
-  {
     "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
     "sha256": "19cd6c361c106d8b04502d18e5ac8223f136660c6582d22a3f88c9f8c2d78023",
     "bytes": 8228,
@@ -1046,5 +1038,13 @@
     "source": "run log extract_dhfr_raw_regional_dynamics.py",
     "added": "2027-01-02T01:02:34",
     "note": "exit0 ~9s"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
+    "sha256": "4dd4cc84a35a4a82544f1dc8dfc53f7cd088f1af6dc3a6bfe8da95bc1948c991",
+    "bytes": 13791,
+    "source": "frozen DHFR validator implementation bugfix 2027-01-02 round29: torsion atom-index mapping and terminal undefined NaN handling; frozen predictions/regions/windows/thresholds unchanged",
+    "added": "2027-01-02T01:02:49",
+    "note": "formal scoring still requires completed done.json triples; implementation unit-tested on discovery raw P100"
   }
 ]
