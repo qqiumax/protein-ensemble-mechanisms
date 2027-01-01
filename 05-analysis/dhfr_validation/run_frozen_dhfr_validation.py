@@ -153,6 +153,13 @@ def signflip_one_sided(vals):
     return ge / (2 ** n)
 
 
+def holm_adjust(pmap):
+    keys = sorted(pmap, key=lambda k: pmap[k]); m = len(keys); adjusted = {}; running = 0.0
+    for j, k in enumerate(keys):
+        val = min(1.0, (m - j) * pmap[k]); running = max(running, val); adjusted[k] = running
+    return adjusted
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--runs", nargs="+", required=True, help="completed run directories, in cohort triples")
@@ -191,6 +198,11 @@ def main():
     for key in ["Met20_end_22_26", "FG_core_119_123", "Cterm_142_150"]:
         vals = [c["primary_contrasts"][key]["value"] for c in cohort_records]
         summary["pooled_by_region"][key] = {"values": vals, "mean": float(np.mean(vals)), "all_positive": bool(all(v > 0 for v in vals)), "one_sided_signflip_p": signflip_one_sided(vals), "note": "frozen primary rule uses independent cohorts and Holm across 3 regions; with <5 cohorts minimum one-sided p>0.05 even if all positive"}
+    raw_p = {k: summary["pooled_by_region"][k]["one_sided_signflip_p"] for k in summary["pooled_by_region"]}
+    adj_p = holm_adjust(raw_p)
+    for k in raw_p:
+        summary["pooled_by_region"][k]["holm_adjusted_p_across_three_regions"] = float(adj_p[k])
+        summary["pooled_by_region"][k]["note"] = "frozen primary rule uses independent cohorts and Holm across 3 regions; at n_cohorts=6 with all contrasts positive minimum raw p=1/64=0.015625 and Holm-adjusted p=0.046875; fewer or mixed-sign cohorts cannot declare frozen-significant confirmation"
     (OUT / "frozen_validation_summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary["pooled_by_region"], indent=2))
 
