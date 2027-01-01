@@ -358,5 +358,10 @@
     "at": "2027-01-02T00:58:23",
     "stage": "S4",
     "msg": "Goal round27 timewave_future_flexibility_pilot deterministic negative: baseline future raw CA R2.855 LOPO+.844; adding E/A/C/D deltaR2<=.0013 LOPO<=+.001; per-transition weak sign-inconsistent. No evidence future raw flexibility prediction; no blind pilots, await MD/specific target. Outputs registered; state/NEXT/log updated. Manifest check."
+  },
+  {
+    "at": "2027-01-02T00:59:23",
+    "stage": "S4",
+    "msg": "Round28 overnight quiet: wrote protocol timewave_external_prediction_protocol.md registered; no new compute. Await MD/next T2 raw targets."
   }
 ]

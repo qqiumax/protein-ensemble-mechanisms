@@ -990,5 +990,13 @@
     "source": "run log timewave_future_flexibility_pilot.py",
     "added": "2027-01-02T00:58:22",
     "note": "exit0 deterministic_csv True"
+  },
+  {
+    "path": "05-analysis/timewave_external_prediction_protocol.md",
+    "sha256": "a9789bf888df25ba3fd2bd382a499e81163832494df8b3e2162dd22c2c9321e2",
+    "bytes": 6071,
+    "source": "round28 prespecified overnight protocol for model-derived temporal-wave prediction of external protein behavior",
+    "added": "2027-01-02T00:59:22",
+    "note": "no results; defines T1 independent frozen DHFR validation rigour, T2 raw region events, T3 experimental validation, baselines/gates"
   }
 ]
