@@ -360,38 +360,6 @@
     "note": "exit0 deterministic_json=True"
   },
   {
-    "path": "05-analysis/research_directions_shortlist.md",
-    "sha256": "e2fd2589558bf3ca4a7c9418a6be8064345664eb278450df6c3133b8e9047334",
-    "bytes": 20298,
-    "source": "dual-core research directions shortlist; refreshed with round3 systematic raw contact profile evidence",
-    "added": "2027-01-01T23:34:24",
-    "note": "round3 2027-01-01: ENS-only backbone H-bond proxy adjusted/matched positive new exploratory lead; SLAE-only polar/packing not supported beyond conventional"
-  },
-  {
-    "path": "05-analysis/research_directions_agree_disagree.md",
-    "sha256": "70fa62cf60309266d264a3b604e570c77eb6aa6d9bc49e8bef95a002a3009323",
-    "bytes": 13732,
-    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical incl torsion audit, matched-control and raw contact profile reanalyses",
-    "added": "2027-01-01T23:34:24",
-    "note": "round3: backbone H-bond proxy ENS-only lead added; SLAE polar/packing negative results added"
-  },
-  {
-    "path": "CONCISE_REPORT.md",
-    "sha256": "bcdd17bfca4b9392dd704c9ae0ca43e437de9bd06f6b2d74c27cb8c7d23b29c2",
-    "bytes": 11951,
-    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version incl matched-control and contact profile audits",
-    "added": "2027-01-01T23:34:25",
-    "note": "round3: systematic raw contact profile findings added; MD progress snapshot updated"
-  },
-  {
-    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
-    "sha256": "0d295f2de6dc8bd854fe5e2df86ad0940f589e61deb9a88d631085e4115f1244",
-    "bytes": 32682,
-    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected canonical incl matched-control section8 and contact profile section9",
-    "added": "2027-01-01T23:34:25",
-    "note": "round3: section9 systematic raw backbone/polar/packing profiles appended; reproducibility updated"
-  },
-  {
     "path": "05-analysis/scripts/audit_hbond_contact_profiles.py",
     "sha256": "b9352b957e837d82072b31d72b31368ed3a1641bfd7e7fe0ca58de5f4ecdcdf4",
     "bytes": 11369,
@@ -454,5 +422,109 @@
     "source": "run log for summarize_hbond_contact_profiles.py",
     "added": "2027-01-01T23:34:27",
     "note": "exit0 deterministic_json True"
+  },
+  {
+    "path": "05-analysis/scripts/audit_backbone_geometry_collective.py",
+    "sha256": "7b670e2ed123436bdaaf5e4bdbb271179a85e4e5d16aac618c48f34ad6f8ef31",
+    "bytes": 5733,
+    "source": "round4 DSSP occupancy + collective Cα PCA geometry extraction raw ATLAS P100 R1-R3",
+    "added": "2027-01-01T23:41:05",
+    "note": "Tier0 exploratory; globally mean-centred SVD pooled300 frames/protein; top10"
+  },
+  {
+    "path": "05-analysis/scripts/summarize_backbone_geometry_collective.py",
+    "sha256": "0b14f794eb4454f8d5be9fc9cd7b97d779a0fa362697e8a8baa39f9a999089ab",
+    "bytes": 17615,
+    "source": "round4 summary/permutation/OLS/matched/correlation and DSSP re-test of round3 Hbond lead",
+    "added": "2027-01-01T23:41:06",
+    "note": "deterministic seed20271101 B20000; Tier0 exploratory"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/dssp_secondary_structure_occupancy.csv",
+    "sha256": "baa07f51a686222f5ad7381057ed494171b7318843d6e8df4ad96f825ebd1f47",
+    "bytes": 16759,
+    "source": "mdtraj DSSP simplified H/E/C occupancy per residue averaged P100 R1-R3",
+    "added": "2027-01-01T23:41:06",
+    "note": "393 residues; sums to1"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective_profiles.csv",
+    "sha256": "00b198f16808a1105e331d30f4dec54721a57d302e2a34b2ec43a899f9c570d3",
+    "bytes": 47033,
+    "source": "per-residue DSSP occupancy + collective Cα PCA top10 variance fraction/RMS/top1/total variance",
+    "added": "2027-01-01T23:41:06",
+    "note": "393 rows complete; Tier0 exploratory"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective_profiles.provenance.json",
+    "sha256": "52f4396c30293f2022c95583c7e2697a3d1d93958a8808dd6e28580e69090e7e",
+    "bytes": 2420,
+    "source": "provenance/global PCA eigenvalues for round4 geometry audit",
+    "added": "2027-01-01T23:41:06",
+    "note": "mdtraj version, SVD definitions, top10 shares DHFR.662 RNase.808 2pu9.772"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective.audit.log",
+    "sha256": "bc69eabb9e91b7f28006c0eea2e910de2689f0d36d05eab0920bca59487d046a",
+    "bytes": 193,
+    "source": "run log audit_backbone_geometry_collective.py",
+    "added": "2027-01-01T23:41:07",
+    "note": "exit0 393 rows wall22.3s"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective_summary.md",
+    "sha256": "93f5eac6b81bdfb2e4c630b9e42914fa21bc52680616ba1cdf8e95a77ac7508d",
+    "bytes": 10312,
+    "source": "Tier0 descriptive summary higher-order backbone geometry/DSSP and round3 lead re-test",
+    "added": "2027-01-01T23:41:07",
+    "note": "round4 exploratory; not mechanism"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective_summary.json",
+    "sha256": "0abb5441671b825899fc59567acd27a3ac347ed31ba1ab0a84b2e26d848af7ff",
+    "bytes": 19551,
+    "source": "machine-readable round4 geometry summary",
+    "added": "2027-01-01T23:41:07",
+    "note": "seed20271101 B20000 deterministic"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/backbone_geometry_collective_summary.log",
+    "sha256": "f5664221d6d070fa1ddba77e275fe1f3b2e2d335f9c92673faec5c18aeaa83df",
+    "bytes": 53,
+    "source": "run log summarize_backbone_geometry_collective.py",
+    "added": "2027-01-01T23:41:07",
+    "note": "exit0 deterministic_json True"
+  },
+  {
+    "path": "05-analysis/research_directions_shortlist.md",
+    "sha256": "fd2e23ddc81190858a545fe22b6c281eb82d51ef13f2930b76e034cc24d8aa24",
+    "bytes": 21936,
+    "source": "dual-core research directions shortlist; round4 updated ENS-only lead withdrawn as helix-confounded",
+    "added": "2027-01-01T23:41:35",
+    "note": "round4 final wording"
+  },
+  {
+    "path": "05-analysis/research_directions_agree_disagree.md",
+    "sha256": "e0953ef0e2a738412c6fe34fc1c931c777bce1292168fdf4d187a8a3349ac8e6",
+    "bytes": 15607,
+    "source": "tracked directions agreement/disagreement corrected canonical incl round4 higher-order geometry/DSSP follow-up",
+    "added": "2027-01-01T23:41:35",
+    "note": "round4 final wording"
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "d49a3c8f2704c1fba1b3d802458c03d00afbe96c93afee68adb30d1377a58776",
+    "bytes": 14318,
+    "source": "concise English status report corrected canonical incl round4 higher-order geometry/DSSP follow-up",
+    "added": "2027-01-01T23:41:36",
+    "note": "round4 final wording"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
+    "sha256": "8ecc7489031c0f95434e38ab165533ded975c34ad690f7415e93eceebf36fe11",
+    "bytes": 37163,
+    "source": "Tier0 discordance report corrected canonical incl section10 higher-order geometry/DSSP follow-up",
+    "added": "2027-01-01T23:41:36",
+    "note": "round4 final wording"
   }
 ]

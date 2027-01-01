@@ -278,5 +278,10 @@
     "at": "2027-01-01T23:34:28",
     "stage": "S4",
     "msg": "Goal round3 done: audit_hbond_contact_profiles.py + summarize_hbond_contact_profiles.py outputs csv/prov/summary deterministic. ENS-only BB degree raw1.994 vs other1.729; adj OLS +.429 [+.024,+.834] p=.038 n377, +.428 p=.037 n393; matched +.877 [+.327,+1.394] 13/18 positive per-protein all positive; all-type +.508 [+.042,+.949]. Tier0 new ENS-only candidate. Both-high donor occupancy adj-.223[-.384,-.062]. SLAE no BB excess. SLAE polar count raw.648 vs other.838; adj-.054[-.341,+.232]; matched-.349[-.719,+.042]; no enhanced network. Packing raw SLAE deficits perm p.043/.026 but adj collapses+.010/-.087 -> conventional RSA/mobility. Docs section9/reports/state/manifest updated, check0; commit/push."
+  },
+  {
+    "at": "2027-01-01T23:41:08",
+    "stage": "S4",
+    "msg": "Goal round4 done: audit_backbone_geometry_collective.py + summarize_backbone_geometry_collective.py deterministic. ENS-only helix occupancy .652 vs other .283 perm p<.0001; bb degree rho helix+.666/coil-.595; base OLS ENS +.429 p=.038 -> +DSSP helix+strand −.269[-.679,+.140] p=.197 R2.341->.681 => round3 ENS-only backbone lead withdrawn as alpha-helix-confounded. Collective PCA top10 fraction adjusted ENS+.011 p=.597, SLAE−.031 p=.250; RMS ENS+.048 p=.080; matched CIs include0; isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only. Single ENS checkpoint only, no fabricated ablation. Docs section10/reports/state/manifest updated check0; commit/push."
   }
 ]

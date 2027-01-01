@@ -134,5 +134,13 @@
     "stage": "",
     "decision": "round3 raw H-bond/contact systematic profiles: ENS-only backbone N-O proxy degree adjusted/matched higher (exploratory new lead, Tier0 not mechanism); SLAE-only no enhanced side-chain polar network; packing raw deficit explained by RSA/mobility not group-specific",
     "why": "rank1 ready task executed on corrected canonical data; heavy-atom distance-only proxies P100 R1-R3 positive QC; many metrics small n no multiplicity correction so only hypothesis-generating"
+  },
+  {
+    "at": "2027-01-01T23:41:08",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round4 DSSP/高阶几何：ENS-only为alpha-helix富集（helix占据.652 vs other.283），加入helix+strand后round3 ENS-only骨架H-bond代理度数校正系数由+.429 p=.038变−.269 p=.197，故撤回其为独立高阶网络签名，仅保留helix-rich描述；collective Cα PCA无正向组超额；Tier0",
+    "why": "ready rank1后续检验：必须排除二级结构混杂；DSSP occupancy与bb degree强相关rho+.666；单checkpoint无法做替代编码器消融，如实标注未检验"
   }
 ]

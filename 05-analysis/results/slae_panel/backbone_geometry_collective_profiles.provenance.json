@@ -1,0 +1,72 @@
+{
+ "script": "05-analysis/scripts/audit_backbone_geometry_collective.py",
+ "ran_at_local": "2027-01-01T23:36:51+0800",
+ "mdtraj_version": "1.11.2",
+ "numpy_version": "2.5.4",
+ "frames": "P100 per replica at nearest saved times 1..100 ns, R1-R3 pooled per protein",
+ "dssp": "mdtraj.compute_dssp(simplified=True) on each replica P100; occupancy fraction per class averaged over replicas",
+ "pca": "SVD of globally mean-centred concatenated C\u03b1 Cartesian coordinates (\u00c5), 300 frames x 3L; eigenvalues s^2/(n-1); per-residue variance contributions from topK loadings; topK=10 prespecified; exploratory",
+ "global_pca": {
+  "3dau_A": {
+   "n_frames": 300,
+   "n_residues": 159,
+   "top10_eigenvalue_sum_A2": 107.59046352814613,
+   "total_variance_sum_A2": 162.4290232021663,
+   "top10_fraction_of_total_coordinate_variance": 0.6623844766599029,
+   "top1_fraction_of_total_coordinate_variance": 0.2565639100270142,
+   "top10_eigenvalues_A2": [
+    41.673425294616386,
+    18.10541160576645,
+    13.062766776429191,
+    7.098330640667139,
+    6.725858707433055,
+    5.870946023097807,
+    5.05330929949765,
+    3.7352633324274453,
+    3.313128209659256,
+    2.9520236385517693
+   ]
+  },
+  "7rsa_A": {
+   "n_frames": 300,
+   "n_residues": 124,
+   "top10_eigenvalue_sum_A2": 270.59466258177565,
+   "total_variance_sum_A2": 334.792102588422,
+   "top10_fraction_of_total_coordinate_variance": 0.8082468507760241,
+   "top1_fraction_of_total_coordinate_variance": 0.36446671401425873,
+   "top10_eigenvalues_A2": [
+    122.02057750832677,
+    65.51112746881581,
+    17.465216414830486,
+    13.851487322444417,
+    12.981886969418722,
+    11.571794552006232,
+    8.742508512580914,
+    7.4966812530719436,
+    5.9865264667371765,
+    4.966856113543185
+   ]
+  },
+  "2pu9_A": {
+   "n_frames": 300,
+   "n_residues": 110,
+   "top10_eigenvalue_sum_A2": 119.81700678480901,
+   "total_variance_sum_A2": 155.29362304665563,
+   "top10_fraction_of_total_coordinate_variance": 0.7715513646610704,
+   "top1_fraction_of_total_coordinate_variance": 0.37659587706876796,
+   "top10_eigenvalues_A2": [
+    58.48293817444191,
+    16.324606048712134,
+    10.405893247015197,
+    9.448143789585894,
+    5.728308919557641,
+    5.09609418215464,
+    4.243315774513658,
+    3.7492625471130747,
+    3.4242807582968737,
+    2.9141633434179792
+   ]
+  }
+ },
+ "wall_seconds": 22.3
+}
