@@ -228,5 +228,10 @@
     "at": "2027-01-01T22:48:39",
     "stage": "S4",
     "msg": "Workflow fix per user: corrected outputs now overwrite canonical filenames; removed corrected/pilot duplicates and updated references. Added batch rule: finish coherent batch (analysis+overwrite canonical+verify+state/report+commit/push) before ending round. Confirmed remaining corrected/pilot files none."
+  },
+  {
+    "at": "2027-01-01T22:49:08",
+    "stage": "S4",
+    "msg": "Per overwrite canonical preference: REPORT.md overwritten with corrected STATUS_REPORT content; verified no old rho .321/.355/.394/.339/.231 values remain. CONCISE_REPORT body still stale warning pending rewrite."
   }
 ]
