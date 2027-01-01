@@ -222,5 +222,13 @@
     "stage": "",
     "decision": "round17 SLAE/coil侧近似审计：元素分辨径向环境相对总波动主要是常规mobility/exposure(CA RMSF.885,sidechain.829,RSA.826)，A仅.179；SLAE-only非独特环境极端，coil暴露极性/带电无特异。replica-persistent env between/within随raw BW .751,E .523,C .457,A .234；coil A~ratio+.367三酶均正但generic modest。增量模型A baseline LOPO-.004 -> env+.072 -> ENS显式几何+.249 -> both+.206，env mostly subsumed。径向指纹丢方向/own侧链内部shape，非真实embedding，不能否定rotamer/方向性SLAE化学敏感。下一步可选内部/方向性shape或扰动探针(可行性未定)，更高优先等独立MD/held-out复现。Tier0解释性。",
     "why": "完成rank2深挖；结果对SLAE强版本是限定/阴性但发现replica-persistent全原子env与ENS共享的有趣线索；避免过度解读粗略代理"
+  },
+  {
+    "at": "2027-01-02T00:26:09",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round18自身侧链内部/方向性形状近似：local-coordinate RMS主要随常规sidechain mobility(raw sidechain RMSF .840/relative.886,chi1 .625-.757), SLAE A仅.175-.196；纯pair-distance shape与A .009 n341。SLAE-only local RMS .834高于other .636，但both-high .862同等/更高，不特异；SLAE-only内A~local B/W ratio+.591 n19小样本posthoc。增量A baseline LOPO-.004->+S+.047->+G+.249->G+S+.239无超G增益；C G+.199->+.221小幅；D/E full no。结合N12+N13：手工外部径向+内部形状均未找到独立特异可泛化的SLAE-only暴露极性化学环境轴，主要常规mobility且被ENS显式几何吸收；停止在393残基堆手工特征；下一步检查归档checkpoint扰动探针可行性或等独立MD/held-out复现。Tier0解释性。",
+    "why": "完成rank1 optional内部形状审计；限定SLAE强版本、避免继续钓鱼/过拟合；这是有判别力的实质结果"
   }
 ]

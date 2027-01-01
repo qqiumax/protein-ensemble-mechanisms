@@ -1,0 +1,10 @@
+3dau_A R 1 internal side-chain local frames done elapsed=3.1s
+3dau_A R 2 internal side-chain local frames done elapsed=6.0s
+3dau_A R 3 internal side-chain local frames done elapsed=8.9s
+7rsa_A R 1 internal side-chain local frames done elapsed=11.3s
+7rsa_A R 2 internal side-chain local frames done elapsed=13.6s
+7rsa_A R 3 internal side-chain local frames done elapsed=15.7s
+2pu9_A R 1 internal side-chain local frames done elapsed=17.9s
+2pu9_A R 2 internal side-chain local frames done elapsed=20.3s
+2pu9_A R 3 internal side-chain local frames done elapsed=22.4s
+wrote sla_internal_shape_metrics.csv, with_canonical.csv, summary.md/json elapsed=24.8s

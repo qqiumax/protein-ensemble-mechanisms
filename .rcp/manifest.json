@@ -760,19 +760,67 @@
     "note": "strict JSON verified; deterministic CSV hash stable"
   },
   {
+    "path": "05-analysis/scripts/audit_slae_internal_sidechain_shape.py",
+    "sha256": "40e4ad05c887f3c47a265b0ef02a49be2bf83de8e03ee44ff712e40e8af942bc",
+    "bytes": 20674,
+    "source": "round18 optional deep dive: internal/directional side-chain local-coordinate and pair-distance shape dispersion vs SLAE A",
+    "added": "2027-01-02T00:26:07",
+    "note": "Tier0 explanatory existing P100 only deterministic; approximate handcrafted geometry not SLAE embedding"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/audit_slae_internal_shape.log",
+    "sha256": "16925898c5c8278438964d2fbf9b412df363bacfc71251653878ffa550df9e4e",
+    "bytes": 662,
+    "source": "run log audit_slae_internal_sidechain_shape.py",
+    "added": "2027-01-02T00:26:07",
+    "note": "exit0 deterministic_csv True ~25s"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_internal_shape_metrics.csv",
+    "sha256": "e18af69877d6a42f6d21731080fcf6a41463da0eaba6b2920199a6879c5bb11a",
+    "bytes": 57039,
+    "source": "round18 per-residue internal/directional side-chain shape dispersion metrics n393",
+    "added": "2027-01-02T00:26:07",
+    "note": "existing P100 heavy atoms only; no new MD/training/external data"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_internal_shape_with_canonical.csv",
+    "sha256": "7b4e9e7fe2a576bd3f3394a3124f21b454a41b273b050cd1bd54d281d557f0fc",
+    "bytes": 551409,
+    "source": "round18 internal shape metrics merged with canonical residual/env/ENS geometry table",
+    "added": "2027-01-02T00:26:08",
+    "note": "n393 one-to-one merge; deterministic"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_internal_shape_summary.md",
+    "sha256": "27d870a0dbe7846fdfca84ea206a6c9c7d3dd09c52fd6075d069f540a8d76632",
+    "bytes": 9389,
+    "source": "round18 internal side-chain shape audit summary and interpretation",
+    "added": "2027-01-02T00:26:08",
+    "note": "Tier0 explanatory; no specific SLAE-only axis; mostly conventional mobility; no gain over ENS explicit geometry for A"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_internal_shape_summary.json",
+    "sha256": "cca98ebcd46e8e1f296eebf5550389ce7f88c35530ad7b34b71f29060142179b",
+    "bytes": 12269,
+    "source": "machine-readable round18 internal shape summary",
+    "added": "2027-01-02T00:26:08",
+    "note": "strict JSON verified; deterministic"
+  },
+  {
     "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "9175ddd101dba8a206e424057c85451d50d24e8df34aa8776d6f0c4804fcf0d3",
-    "bytes": 52589,
-    "source": "old-data nuance map N1-N12 incl round17 SLAE env audit",
-    "added": "2027-01-02T00:23:05",
-    "note": "N12 added; Tier0 explanatory"
+    "sha256": "d2fb5b7ed99a06b78512972238405e7dddb43fea4baf213d935825f1bd43fa9c",
+    "bytes": 58684,
+    "source": "old-data nuance map N1-N13 incl round18 internal side-chain shape audit",
+    "added": "2027-01-02T00:26:08",
+    "note": "N13 added; combined SLAE proxy conclusion and stop handcrafted stacking"
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "063228bafe90dddece6afe2338adad14a5b9425f8cf2e231089e19430d08175a",
-    "bytes": 16961,
-    "source": "unified concise English synthesis updated with round17 approximate environment audit result",
-    "added": "2027-01-02T00:23:06",
+    "sha256": "e2184727fcfbd586e15d806887334baf31c87c818b8b3d06347d82a3a63b6876",
+    "bytes": 18589,
+    "source": "unified concise English synthesis updated with round18 internal shape audit and next priorities",
+    "added": "2027-01-02T00:26:08",
     "note": "current report; milestone-only cadence"
   }
 ]
