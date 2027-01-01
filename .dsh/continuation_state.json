@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T00:20:00+08:00",
+  "updated": "2027-01-02T00:16:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Round15: user requested consolidated concise English report + longer reporting intervals. CONCISE_REPORT.md rewritten as unified current synthesis and future goals. Writing polish paused; next substantive focus = helix-backbone vs coil/exposed-sidechain deep dive. A draft script `05-analysis/scripts/audit_ens_input_geometry.py` has been written but NOT yet run; no input-geometry results yet. DHFR MD passive monitoring only (~74ns/100).",
+  "current_phase": "Round16 substantive batch completed: explicit ENSEMBITS input-space geometry audit (official archived descriptor reconstructed from existing P100 backbones; n393; deterministic). Key result: raw BW_z tracks between-replica input geometry (rho .887 rot,.863 trans,.802 dih); within helices E tracks between-replica rot/trans/dih (.586/.587/.509) not within rot/trans (.007/.125); helical ENS-only (n12) has higher between-replica rot/.trans/.dih than other helices (p .0004/.00073/9.1e-6) while within rot/trans indistinguishable. Interpretation: ENS helix extreme = replica-specific persistent local backbone-neighborhood geometry, not bulk flexibility; possible local substate or persistent replica/force-field sampling offset. Explicit ENS geometry model also predicts SLAE A R2.316 LOPO+.268 and C .308/+.236 but not D .048/-.015. Next substantive batch: SLAE 8A all-atom local environment dispersion (rank2). DHFR MD 74.59ns/100 at00:15:02 done absent, passive. Reports milestone-only.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -17,24 +17,24 @@
   ],
   "ready_now": [
     {
-      "id": "helix_backbone_geometry_deep_dive",
-      "rank": 1,
-      "note": "Run/verify planned explicit ENSEMBITS input descriptor dispersion audit on existing P100 backbones (draft script exists, not yet executed). Report only when substantive batch complete."
-    },
-    {
       "id": "coil_sidechain_environment_deep_dive",
-      "rank": 2,
-      "note": "SLAE 8A all-atom local environment dispersion vs A/SLAE-only coil/exposed-polar tail."
+      "rank": 1,
+      "note": "NEXT substantive batch: compute SLAE-input-matched local all-atom environment dispersion within ~8A from existing ATLAS frames; test A and SLAE-only coil/exposed-polar tail beyond raw sidechain RMSF/RSA/chi amplitudes, and incremental/overlap with ENS backbone geometry. Report at milestone only."
     },
     {
       "id": "synthetic_sensitivity_probe",
-      "rank": 3,
+      "rank": 2,
       "note": "Only if feasible/supportive after input-space analyses."
+    },
+    {
+      "id": "independent_generalization",
+      "rank": 3,
+      "note": "After DHFR independent MD completes / held-out proteins: test whether between-replica helix geometry pattern replicates; do not touch frozen primary validation rules."
     }
   ],
   "incomplete_promises": [],
   "done_this_round": [
-    "goal round13: wrote 05-analysis/nuance_methods_claim_evidence_map.md (one-sentence argument, terminology ledger, Methods skeleton3.1-3.6, claim-evidence map supported/needs-evidence, assumptions/missing inputs, pre-submission checklist) using academic-writing skill; linked REPORT/CONCISE headers; updated NEXT_ACTIONS/state; no new experiments/analyses/citations"
+    "goal round16: executed/finalized deterministic 05-analysis/scripts/audit_ens_input_geometry.py -> 05-analysis/results/representation_deep_dive/ens_input_geometry_metrics.csv, ens_input_geometry_with_canonical.csv, ens_input_geometry_summary.md/.json, audit_ens_input_geometry.log; added N11 to nuance_interpretation.md; updated CONCISE_REPORT current English synthesis; no new MD/checkpoint/retraining/external data"
   ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",
@@ -70,10 +70,5 @@
   "result_first_reflection": "User affirmed (2027-01-02): after running data, first look at whether results are interesting/meaningful before rushing to the next study. Pause, digest, interpret against existing evidence, then choose next.",
   "user_redirect_round14": "User: 不要管写作；聚焦一个偏helix骨架几何、一个偏coil/暴露侧链怎么继续深挖。Writing polish paused.",
   "reporting_cadence": "User request 2027-01-02T00:20+08:00: reports should be spaced longer; do not keep producing useless per-round reports. Report only at meaningful research milestones (substantive result interpreted, independent MD finished, or user asks). Work quietly on substantive batches; while merely waiting/monitoring give no verbose update. Concise English synthesis is CONCISE_REPORT.md.",
-  "draft_pending_scripts": [
-    {
-      "path": "05-analysis/scripts/audit_ens_input_geometry.py",
-      "status": "draft only, not executed/verified; no outputs or claims yet; planned rank1 explicit ENSEMBITS input-space geometry audit"
-    }
-  ]
+  "draft_pending_scripts": []
 }

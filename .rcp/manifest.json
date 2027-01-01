@@ -648,14 +648,6 @@
     "note": "exit0"
   },
   {
-    "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "b8cd9048c764af54f0d22f604e5a8b7a41eb94fbeb295f93d17423c66a0659ef",
-    "bytes": 40776,
-    "source": "consolidated old-data nuance map N1-N10 (round8 baseline through round11 D-axis bound)",
-    "added": "2027-01-02T00:03:55",
-    "note": "round11 added N10; updated can/cannot and next steps; avoid more in-sample feature stacking"
-  },
-  {
     "path": "05-analysis/nuance_results_discussion_draft.md",
     "sha256": "07701dfe918f8e98ac0578555830e6a7a067533b8ba577c3bf8cb220ba718626",
     "bytes": 15792,
@@ -672,11 +664,67 @@
     "note": "internal not submission-ready; no new experiments/analyses/citations; uses academic-writing core stance"
   },
   {
+    "path": "05-analysis/scripts/audit_ens_input_geometry.py",
+    "sha256": "1f99d22177743c1c8acc4d2a3612fbf3674bae1dc4732e77cffd0fc3475b405e",
+    "bytes": 25017,
+    "source": "round16 helix-backbone deep dive: reconstruct official ENSEMBITS per-frame descriptors from existing P100 N/CA/C; quantify between/within-replica input-geometry dispersion",
+    "added": "2027-01-02T00:15:27",
+    "note": "Tier0 explanatory; deterministic; no new MD/checkpoint/retraining/external data"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/audit_ens_input_geometry.log",
+    "sha256": "2429303fec973a99a9d6848ac5fdb5a5551e00d4986d0360d22a93c7c3157fac",
+    "bytes": 248,
+    "source": "run log audit_ens_input_geometry.py",
+    "added": "2027-01-02T00:15:27",
+    "note": "exit0 deterministic_csv True"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/ens_input_geometry_metrics.csv",
+    "sha256": "3e4434455579beb2ed8dfa0a52bdae3c6da319b6bcf874169a682be1522015f8",
+    "bytes": 93991,
+    "source": "round16 per-residue ENSEMBITS input-space geometry metrics n393",
+    "added": "2027-01-02T00:15:27",
+    "note": "official archived descriptor reconstruction; deterministic; no new MD"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/ens_input_geometry_with_canonical.csv",
+    "sha256": "ac0da1dede64d701df9db90690f49d51716fd1be2d7426fae31a7e6ccb7a826c",
+    "bytes": 396386,
+    "source": "round16 input geometry metrics merged with corrected canonical residuals/DSSP",
+    "added": "2027-01-02T00:15:27",
+    "note": "n393 one-to-one merge validated"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/ens_input_geometry_summary.md",
+    "sha256": "2c4f62e237218f7a9849e73905602a4e6705055a53e90382145e50ff90367a22",
+    "bytes": 14090,
+    "source": "round16 helix-backbone deep dive summary: between-replica geometry dominates helix E; shared A/C geometry; D not",
+    "added": "2027-01-02T00:15:28",
+    "note": "Tier0 explanatory; in-sample; strict JSON verified"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/ens_input_geometry_summary.json",
+    "sha256": "d6a860970fd93ac8aa71810474f37bdc2df2796c55bf8ec54c59bf75c6908ffa",
+    "bytes": 27184,
+    "source": "machine-readable round16 input geometry summary",
+    "added": "2027-01-02T00:15:28",
+    "note": "strict JSON verified; deterministic CSV hash stable"
+  },
+  {
+    "path": "05-analysis/nuance_interpretation.md",
+    "sha256": "37049430688943269421b22c3e6ea16f58cc4a374941839b61ea5d6480560280",
+    "bytes": 46750,
+    "source": "old-data nuance map N1-N11 incl round16 explicit ENSEMBITS input geometry",
+    "added": "2027-01-02T00:15:28",
+    "note": "N11 added helix between-replica persistent geometry; updated meaning"
+  },
+  {
     "path": "CONCISE_REPORT.md",
-    "sha256": "cb84f93f6f347f2f714a6c2f7390ca37590b9f40e284ec893925f03eb0eed9e3",
-    "bytes": 12936,
-    "source": "2027-01-02 rewritten unified concise English report: current stable conclusions, boundaries, future goals, reporting cadence",
-    "added": "2027-01-02T00:12:25",
-    "note": "Single current synthesis requested by user; supersedes previous accumulating concise report; no new results claimed; draft script not yet run"
+    "sha256": "70b91d2e1509e260a17a4f2fe77b881838f5e91a1630c5a52c11c780e7b5c54e",
+    "bytes": 15092,
+    "source": "unified concise English current synthesis incl round16 input-geometry result and next rank2",
+    "added": "2027-01-02T00:15:28",
+    "note": "updated current stable conclusion + completed deep-dive item + MD snapshot"
   }
 ]

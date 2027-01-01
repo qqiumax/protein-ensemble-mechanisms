@@ -323,5 +323,10 @@
     "at": "2027-01-02T00:12:26",
     "stage": "S4",
     "msg": "Round15 user request: rewrote CONCISE_REPORT.md concise English synthesis current conclusions+future goals; state protocol reporting cadence milestone-only, longer intervals, no useful work spam; draft audit_ens_input_geometry.py written earlier but NOT run/verified no results claimed. Manifest updated."
+  },
+  {
+    "at": "2027-01-02T00:15:29",
+    "stage": "S4",
+    "msg": "Goal round16 milestone: audit_ens_input_geometry.py deterministic outputs md/json/csv/log. Official ENSEMBITS descriptors reconstructed from P100. BW_z-between input geometry rho .887/.863/.802. Helix E-between rot/trans/dih .586/.587/.509 vs within .007/.125; ENS-only helix n12 between rot/trans/dih higher p.0004/.00073/9.1e-6, within rot/trans NS. Input geometry model E R2.136 LOPO+.045, logBW .518/+.169, A .316/+.268, C .308/+.236, D .048/-.015. Reading persistent replica-specific local helical backbone-neighborhood geometry, not bulk flexibility; possible substate vs replica/forcefield drift; shared C/A partly explicit backbone geometry; D unresolved. N11 appended; CONCISE updated; state next rank2. Reports milestone-only. MD74.59ns at00:15:02 done absent. Manifest check."
   }
 ]

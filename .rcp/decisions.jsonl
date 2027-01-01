@@ -206,5 +206,13 @@
     "stage": "",
     "decision": "用户要求把当前结论和未来目标整合成简明英文report，并拉长报告间隔、不要无用汇报。已重写CONCISE_REPORT.md统一当前综合；工作方式改为里程碑汇报、安静推进实质批次；写作润色暂停，下一实质仍为helix骨架vs coil侧链深挖（draft脚本未运行）",
     "why": "用户明确要求简明的英文综合与更少打扰；避免每轮重复报告"
+  },
+  {
+    "at": "2027-01-02T00:15:29",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round16实质结果：重建ENSEMBITS字面输入描述符后，raw BW_z随replica间输入几何分离(ρ rot.887/trans.863/dih.802)，helix内E追踪between-replica(ρ.586/.587/.509)而非within rot/trans(.007/.125)；helical ENS-only n12比其它螺旋有更高between-replica rot/trans/dih dispersion(p.0004/.00073/9.1e-6)而within rot/trans无差。结论限于表示层Tier0：ENS helix tail=各replica不同但内部持续的局部骨架邻域几何，可能是local substate或persistent采样/力场偏移，不是bulk柔性；显式ENS几何也预测SLAE A/C但不预测D。下一步rank2 SLAE 8Å全原子环境，不在此停步。",
+    "why": "用户要求深挖helix骨架vs coil侧链；此批直接打开ENS黑箱并给出三酶一致的between-replica机制线索，属于实质里程碑"
   }
 ]

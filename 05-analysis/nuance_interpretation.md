@@ -20,6 +20,7 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 | N8 | 连续 C=(E+A)/2 与 D=E−A 近似正交且方差不同；C 部分被 ENS 离散 token 不稳定解释，D 基本不被 token/常规结构解释；连续 C/D 与二级结构线性无关 | Tier 0 描述性/解释性（已修正旧数据复核，round9） | 共享轴 C 部分混入通用的 ENSEMBITS token/量化边界效应；分歧轴 D 才是相对 token-independent 的模型特异信息；四组是连续轴的尾部象限 | token 指标与 residual 同编码器、方向难分因果；D 的剩余可能只是噪声/表示特异结构敏感；单 checkpoint 无法拆分 | 能确认连续轴上 C 比 D 更 token-coupled、D 分辨率低但非 token-driven；不能证明 D 是真实物理信息 |
 | N9 | N8 refine：离散 token 不稳定本身与 raw 连续 ENSEMBITS latent divergence BW_z 强相关；控制 BW_z 后 token block 对 E/A/C/D 只加 ~2–4% in-sample R²，LOPO 对 A/C 无增益，残余 token 增量仅 RNase/2pu9 的 SLAE/共享残差小量 | Tier 0 解释性（round10 旧数据复核） | token 指标主要是同一连续 latent dispersion 的离散影子/读数，不是独立于连续信号的大块量化污染；C–SLAE 共享更可能反映 SLAE 也部分跟踪 ENS 连续 latent 异质性 | 同编码器、E 由 BW_z 构造，重叠非独立物理验证；残余 RNase/2pu9 token 增量可能是真 tokenization 敏感或同编码器噪声 | 能确认 token 耦合主要随连续 BW_z；不能证明连续 BW_z 是纯物理，也不能定残余 token 成分因果 |
 | N10 | 现有全部 raw 描述符（暴露/骨架-侧链迁移率/DSSP/集体 Cα 模/骨架 H-bond/polar/packing 接触/χ1–χ3）对 D 的解释都很弱；对 D 的最大单变量 |ρ|≈.17，核心 raw block in-sample R² .054、LOPO −.082；C 的核心 raw block R² .114、LOPO +.042 小正 | D 不是任何已测常规结构/迁移率/接触轴；更像表示特异敏感/噪声或尚未测到的物理模态；C 有弱 raw 迁移/暴露成分但远小于 BW_z/token | D 的真实物理模态可能未被这些一维代理捕捉；残差化/同编码器差异；扩展扭转 n98 in-sample高但LOPO强负=过拟合 | 能确认 D 不被现有 raw descriptors 强解释；不能判 D 是噪声还是未测物理量；不应继续在这些 393 残基上堆特征组合 |
+| N11 | 重建 ENSEMBITS 字面输入描述符：raw BW_z 主要随 replica 间相对 backbone frame 旋转/平移/邻居二面角分离（ρ .887/.863/.802）；在螺旋内 E 随 replica 间分离（ρ .586/.587/.509）远强于 replica 内波动（.007/.125）；ENS-only 螺旋残基 between-replica 几何显著更高而 within-replica rotation/translation 与其它螺旋无差；A/C 也被同一显式 ENS 输入几何预测，D 不被预测 | Tier 0 解释性（round16 旧骨架重建，n393 in-sample） | ENSEMBITS 的 helix-selective 信号主要是“各 replica 采用不同但内部持续的局部螺旋骨架邻域几何”（persistent between-replica geometry），而非螺旋整体更柔；C/A 共享至少部分对应显式 ENS 骨架邻域几何，可能反映真实共享构象几何成分 | 三 replica 同起点/同力场，persistent replica 差异可能是采样/力场 replica drift，不能当功能 substate；RNase 大 between 比值含全局松弛替代；ENS 输入是自身体系，高相关部分由 BW_z 定义/自编码，非独立物理验证；D 仍不解释 | 能确认 ENS 的 helix 尾部锚定在字面输入几何且为 between-replica 结构；不能判功能、因果、机制，需独立轨迹/力场复现 |
 
 ---
 
@@ -231,6 +232,24 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - 可能解释仍开放：**(a)** 表示特异敏感/噪声（ENSEMBITS 与 SLAE 对相同局部几何的不同响应，可能无对应一维 raw 描述符）；**(b)** 真实物理模态差（比如骨干集体 vs 侧链化学环境的差别）但未被现有标量 raw proxies 捕捉；**(c)** ENS 与 SLAE 分别做 log-BW/角向残差化留下的模型差异。旧数据不能三选一。
 - **需要什么才能判定**：独立轨迹或 held-out 蛋白上 D 的 out-of-sample 结构；替代 checkpoint/表示消融检验编码器特异敏感；更丰富的 raw 高维骨架/集体几何或实验动力学序参量看 D 是否跟踪真实模态。**不应继续在这 393 个残基上堆 raw 特征组合**——LOPO 已表明 in-sample 提升多为过拟合。
 - 对项目叙事的限定：可辩护的共享 C 是中等测量层信号，主要随连续 latent dispersion；D 是正交、相对不被 token 驱动、但物理上未解释的模型分歧轴，应写成 open question/可能的表示特异敏感性，而不是隐藏机制证据。Tier 0 explanatory、无新实验/外部下载、不升级机制。
+
+## N11. Helix 深挖第一批：ENSEMBITS helix 尾部是 replica 间持续存在的局部骨架邻域几何差异（round 16）
+
+来源：`results/representation_deep_dive/ens_input_geometry_summary.md/.json`、`ens_input_geometry_metrics.csv`、`ens_input_geometry_with_canonical.csv`，脚本 `scripts/audit_ens_input_geometry.py`。只用已有 ATLAS P100 N/CA/C 与官方归档 ENSEMBITS `_descriptor`（iupac，cutoff2.5Å），无新 MD/新 checkpoint/重训/外部数据；n393，in-sample，Tier0 explanatory。
+
+**Observation**
+- 官方描述符重建 QC：self-slot rotation 与 identity 最大误差 ~4.8e-7，self translation 0；每残基每帧256维 = K=16（self+15）邻居相对 frame 9旋转+3平移Å + 该邻居自身 φ/ψ sin/cos4。
+- **Raw BW_z 与字面输入几何的 replica 间分离强相关**：between-replica RMS 与 `ens_between_rot_rms` ρ **+.887**、`ens_between_trans_rms_A` **+.863**、`ens_between_dih_rms` **+.802**；对应 within-replica dispersion 只 +.351/+.351/+.149。因 BW_z 本身是 latent between/within 比，这符合架构预期，但确认它追踪真实输入层 replica 几何差而非任意 latent 噪声。
+- **总输入 dispersion 在螺旋反而更低**：DSSP means helix vs coil：own-dihedral RMS .112 vs .248；raw CA RMSF .748 vs1.191Å；relative rotation RMS .447 vs.474；translation3.279 vs3.518Å。E/A/C/D 全局对 SS 仍基本中性。
+- **但在螺旋内，E 主要追踪 between-replica 持续几何差**：helix-dominant n116 中 E 与 between rot RMS ρ **+.586**（within rot +.007）、between trans **+.587**（within trans+.125）、between dih **+.509**（within dih −.021）；between/within ratios 与 E +.630/+.631/+.590。分蛋白 E–between rot：DHFR +.600、RNase +.829、2pu9 +.715（within rot 仅+.055/+.200/+.117），三酶同向。
+- **Helix 内 ENS-only（n=12）vs other helix（n=104）**：between rot RMS .1038 vs .0670（p=.0004）、between translation .7645 vs .4968Å（p=.00073）、between dih .1123 vs .0594（p=9.1e-6）；between/within ratios p=.00013/.00028/.00018。相反 within rot .4345 vs .4412（p=.417）与 within trans3.242 vs3.228Å（p=.796）无差；within dih modestly higher .440 vs.379 p=.0033；raw CA RMSF .882 vs.733Å p=.025（仍低于 coil mean1.191Å）。K=16 邻居集合 within Jaccard ENS-only .8789 vs other .8779 p=.903，neighbor turnover 不是主要差别。
+- **显式 ENS 输入几何也预测 SLAE A 与共享 C，但不预测 D**：protein FE + raw CA RMSF baseline → 加5个输入几何指标 OLS R²/LOPO：E .136/+.045（baseline R²0/LOPO−.001）、logBW .518/+.169（baseline .394/+.110）、SLAE A .316/+.268、共享 C .308/+.236、D仅 .048/−.015。E 的标准化系数主要由 translation RMS +.333、own-dihedral RMS +.257 驱动（CA RMSF条件系数−.290）；rotation RMS条件贡献不独立。A 除 between rotation/translation也与 within-translation/dihedral 相关，SLAE 独特响应仍可能。
+
+**What it means**
+- **Helix 侧的表示层解释落地了：** ENSEMBITS 的 helix-selective 极值不是“螺旋更柔”，而是这些位点在 replica 间表现出**持续但幅度不大的局部骨架邻域几何差异**（相对 frame 旋转/平移、邻居二面角），而 replica 内帧间波动并不比其它螺旋高。这正好对应它被训练去编码 ensemble-level backbone geometry，且输入只有 backbone frame/二面角、没有侧链。可理解为 replica-specific 局部 backbone 几何 substate，或同一起点/力场的持久采样偏移/漂移；现三条 replica 不能区分功能 substate 与模拟 replica drift（RNase between 比值最大且其全局松弛漂移是替代解释）。
+- **共享 C 的物理意义变得更实了一些：** SLAE A 与 shared C 也能被同一显式 ENS 骨架邻域几何预测（R² .316/.308，LOPO +.268/+.236），说明共享部分至少部分落在真实可描述的 backbone ensemble geometry 上，不只是同编码器 token 影子。但 A 同时追踪 within-replica translation/dihedral，且两分数来自同一轨迹，不能说明 SLAE 的机制或因果；只能支持“显式 backbone 几何共享成分”。
+- **D 再次分离：** 输入几何模型对 D R².048、LOPO−.015，说明 D 不是 ENS 一般 backbone 邻域 dispersion 轴；仍是未解的表示特异分歧/其他模态。
+- **下一步：** 执行 rank2 SLAE 8Å 全原子局部环境 dispersion，看 coil/暴露极性尾是否对应侧链/全原子环境 remodel，及与显式 ENS backbone geometry 的增量/重叠；之后在独立轨迹/力场或 held-out 上检验 between-replica helix geometry 是否复现。Tier0 explanatory，in-sample，无功能/机制声明。
 
 ## 2. 旧数据能回答 vs 不能回答
 
