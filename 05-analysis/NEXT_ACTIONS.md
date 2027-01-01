@@ -1,6 +1,6 @@
 # NEXT ACTIONS — automatic continuation entry point
 
-Updated: 2027-01-01T23:45+08:00 (after goal round 5 helix-stratified representation audit; push every batch to origin/main).
+Updated: 2027-01-01T23:50+08:00 USER REDIRECT: prioritize interpreting nuances in existing data; do NOT open new experiments/external downloads; push every batch.
 
 ## Protocol
 
@@ -53,7 +53,23 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - [x] Verdict: no support for global helix bias or helix-specific token-instability artefact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity. Alternative-checkpoint ablation impossible with single ENSEMBITS checkpoint, not fabricated. Tier0 exploratory small n many comparisons.
 - [x] Updated agree_disagree, shortlist, disagreement report section11, REPORT/STATUS_REPORT sectionI/table/next, CONCISE_REPORT paragraph+bullet, discovery_log, manifest; commit/push.
 
-## Ready now (CPU/existing data; pick first uncompleted)
+## CURRENT FOCUS — old-data nuance interpretation (user redirect 2027-01-01T23:50+08:00)
+
+**User instruction:** rather than opening a pile of new experiments, look at what the nuances in the old data mean. External/new-data scouting is paused. (Partial read-only scouting before pause: Start2Fold has 57 entries; exact UniProt overlap only discovery DHFR P0ABQ4 STF0011 and RNase A P61823 STF0046, 0/21 held-out panel; Zenodo S2 benchmark record14192555 is a single 3.17 GB zip not downloaded. Do not continue downloads without user reauthorization.)
+
+**Working rules for this focus:** use only corrected canonical old data and already-validated statistics; no new large experiments, no external downloads, no fishing for more subgroup positives; every nuance gets tier + alternative explanations (representation artefact vs structural composition vs genuine conformational phenomenon) + what would distinguish them; do not resurrect withdrawn leads.
+
+**Ready (interpretation, not new trials):**
+- [ ] **P1 rank 1 — Write consolidated old-data nuance map** `05-analysis/nuance_interpretation.md` (and JSON/table if useful): for each nuance below state observation with numbers, what it could mean physically/representationally, alternative artefacts, evidence tier, and decisive test using existing data or frozen MD. No new data.
+  1. Agreement core moderate (ρ+.274/+0.390/+0.374; token-adjusted +.274/+.220/+.248) but shared rank variance only ~7.5–15.2%; most residual variance is model-specific. Token coupling is protein-dependent (L0 rarity vs ENS residual DHFR+.030, RNase+.541,2pu9+.373): is convergence one shared phenomenon or different mixtures per protein?
+  2. ENS-only helix-rich vs SLAE-only/both-high coil-rich (DSSP helix occupancy .652 vs .213/.225/.283; coil .218 vs .565/.677/.450); no global helix shift of continuous residuals and no helix-specific token-instability coupling. Likely representation-level modality/structural-environment difference, not mechanism; clarify what old data can/cannot distinguish (including helix-specific encoder sensitivity untestable with single checkpoint).
+  3. Continuous latent residual dissociates from discrete token stability in helical ENS-only residues (L0 agreement .833 vs other helix .681, divergence .333 vs .463, CIs include0; high ENS residual+stable tokens), while L0 token divergence couples generically to both ENS/SLAE residuals across helix/nonhelix. Interpret pre-quantization latent vs token-boundary coupling; avoid claiming purity.
+  4. Protein-specific regimes: DHFR discovery temporal waves (Tier0, frozen MD pending) vs RNase global drift following RMSD/globalφψ (possible relaxation) vs 2pu9 cofactor-free cluster anomaly (artifact alternative). What does cross-protein heterogeneity mean for a universal "shared heterogeneity" claim?
+  5. Temporal disagreement is large and region-dependent: mean|D_t|~.95-.98, ~40% >1SD; Gly121 early SLAE dominance, Glu120 SLAE→ENS handoff; exploratory DHFR lags ENS→SLAE in Met20-end/C-term, no clear FG, per-residue post-hoc candidates selection-biased. Interpretation: no simple universal chemical-first priming; could be noise/overlap/real bidirectional coupling.
+  6. Most disagreement-selective raw "signatures" are conventional structure/composition (charged enrichment nominal SLAE-only OR3.03 p=.025 uncorrected; helix/coil; RSA/mobility). Strategic implication: ENS-only/SLAE-only may be threshold tails of structure space, while the more defensible core is the moderate shared residual; decide whether to de-emphasize selective-group mechanism mining.
+- [ ] **P2 rank 2 — If a nuance suggests a decisive old-data check, do only that bounded check** (no new experiments) and update the map; e.g. per-protein/token-dependence decomposition, within-helix residual raw observable correlations, or whether RNase/2pu9 token attenuation explains their convergence strength. Prefer synthesis over new hypotheses.
+
+## Paused new-data tasks (do NOT execute under current user redirect)
 
 
 - [ ] **P1/P6 external coverage/benchmark scouting [now rank 1] (read-only/network permitted).** Check availability/coverage of NMR S²/relaxation, HDX protection (e.g. Start2Fold) or curated functional/allosteric labels for held-out panel proteins; record accession coverage, construct/tag mismatches and timescale caveats before any claim. Do not download huge data without need.

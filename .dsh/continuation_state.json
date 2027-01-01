@@ -1,23 +1,66 @@
 {
-  "updated": "2027-01-01T23:45:47+08:00",
+  "updated": "2027-01-01T23:50:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "At each automatic goal round: read 05-analysis/NEXT_ACTIONS.md and this file first. Execute incomplete_promises or ready_now (first uncompleted) before any wait. Never end a round with only a wait message when a ready task exists. Before waiting, reconcile prior promises. Do not cite superseded values. Push every batch to origin/main. Corrected canonical files: 05-analysis/results/slae_panel/ and conventional_covariates/.",
-  "current_phase": "S4-S5 round5 complete: helix-stratified representation audit done; ENS-only helix-rich membership confirmed descriptively but no global continuous helix bias and no helix-specific token-instability artefact; helical ENS-only residues token-stable point estimate; encoder-specific continuous-latent sensitivity untested (single checkpoint). Agreement Tier1 measurement candidate; DHFR MD running70.78/100ns; frozen validation pending",
+  "current_phase": "S4-S5 shifted by user: old-data nuance interpretation; pause external/new-data scouting. Existing conclusions retained: Agreement Tier1 measurement-level candidate; ENS-only helix-rich vs SLAE/both coil-rich descriptive; no global helix bias/token artifact; DHFR MD running ~71ns frozen validation pending.",
   "blocked_on": [
-    {"id": "DHFR_MD_seed20271101", "until": "05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns/done.json exists with status ok and complete production.dcd", "note": "running PID26268/queue15596; 70.78 ns at 2027-01-01T23:45:46+08:00; ~201 ns/day approximate ETA morning 2027-01-02 estimate only. Single seed not cohort; validator needs complete runs in triples; six queued seeds=2 cohorts max; frozen Holm needs >=6 cohorts all positive or more conditions."},
-    {"id": "second_condition_1RX7_CHARMM36", "until": "explicit decision to launch after frozen validation readiness", "note": "prepared/built, not launched"}
+    {
+      "id": "DHFR_MD_seed20271101",
+      "until": "05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns/done.json exists with status ok and complete production.dcd",
+      "note": "running PID26268/queue15596; 70.78 ns at 2027-01-01T23:45:46+08:00; ~201 ns/day approximate ETA morning 2027-01-02 estimate only. Single seed not cohort; validator needs complete runs in triples; six queued seeds=2 cohorts max; frozen Holm needs >=6 cohorts all positive or more conditions."
+    },
+    {
+      "id": "second_condition_1RX7_CHARMM36",
+      "until": "explicit decision to launch after frozen validation readiness",
+      "note": "prepared/built, not launched"
+    }
   ],
   "ready_now": [
-    {"id": "external_coverage_check", "rank": 1, "where": "public databases/lists (NMR S2/relaxation, HDX Start2Fold, curated allosteric labels)", "note": "read-only coverage/accession/construct/timescale scouting for held-out panel; not yet started. Record coverage, construct/tag mismatches, timescale caveats before claims; no huge downloads."},
-    {"id": "protocol_freeze_CD", "rank": 2, "where": "03-methods or versioned protocol note (respect G2 lock; rcp lock --update --reason if methods change)", "note": "freeze definitions C=(E+A)/2,D=E-A,four descriptive states,lag sign,metrics and evaluation before held-out expansion."},
-    {"id": "consensus_utility", "rank": 3, "where": "in-sample consensus tables + external labels/simulation QC", "note": "compare consensus vs single-model vs RMSF/RSA; no predictive claim; in-sample triage only."}
+    {
+      "id": "nuance_interpretation_map",
+      "rank": 1,
+      "where": "05-analysis/nuance_interpretation.md (to write) from corrected canonical old data only",
+      "note": "Consolidate old-data nuances with meaning/tier/alternatives/decisive tests: Agreement moderate + protein-dependent token coupling; ENS helix-rich vs SLAE/both coil-rich; continuous latent vs token dissociation in helical ENS-only; protein-specific regimes DHFR waves vs RNase relaxation vs 2pu9 artifact; temporal region-dependent disagreement/lag not universal priming; selective groups largely conventional structure. No new experiments/data downloads. Synthesis not new trials."
+    },
+    {
+      "id": "bounded_old_data_check_if_needed",
+      "rank": 2,
+      "where": "existing corrected canonical tables only",
+      "note": "Only if needed to interpret a nuance; no new experiments; update map."
+    }
   ],
   "incomplete_promises": [],
-  "done_this_round": ["goal round5: wrote helix_stratified_representation_audit.py -> helix_stratified_representation_summary.md/json/log deterministic seed20271101 B20000; merged corrected canonical residuals + round4 DSSP + existing panel_scan L0/L1/L2 token-stability metrics", "computed group x SS strata counts/Fisher enrichment, SS residual/token descriptives and tail fractions, adjusted continuous H_occ OLS on ENS/SLAE/D, token divergence x H_occ interaction OLS, within-helix group profiles + ENS-only vs other helix bootstrap, within-helix H_occ Spearman, Fisher z helix vs nonhelix token-residual correlations", "updated agree_disagree, shortlist, disagreement report section11, REPORT/STATUS_REPORT sectionI/rejected table/next, CONCISE_REPORT, discovery_log, NEXT_ACTIONS, manifest", "commit and push origin/main"],
+  "done_this_round": [
+    "goal round5: wrote helix_stratified_representation_audit.py -> helix_stratified_representation_summary.md/json/log deterministic seed20271101 B20000; merged corrected canonical residuals + round4 DSSP + existing panel_scan L0/L1/L2 token-stability metrics",
+    "computed group x SS strata counts/Fisher enrichment, SS residual/token descriptives and tail fractions, adjusted continuous H_occ OLS on ENS/SLAE/D, token divergence x H_occ interaction OLS, within-helix group profiles + ENS-only vs other helix bootstrap, within-helix H_occ Spearman, Fisher z helix vs nonhelix token-residual correlations",
+    "updated agree_disagree, shortlist, disagreement report section11, REPORT/STATUS_REPORT sectionI/rejected table/next, CONCISE_REPORT, discovery_log, NEXT_ACTIONS, manifest",
+    "commit and push origin/main"
+  ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",
   "key_findings_round3": "SLAE-only no polar network excess (partner count adjusted-.054 p=.711; matched-.349); packing raw deficits conventional RSA/mobility adjusted collapse. Both-high lower backbone donor occupancy adjusted-.223 p=.007 remains descriptive. ENS-only backbone lead withdrawn round4.",
   "key_findings_round2": "Matched-control reanalysis: ENS-only raw quiet sidechain not robust; SLAE-only sidechain estimator-dependent; charged enrichment nominal OR3.03 p=.0249 uncorrected. Torsion chi2/chi3 excess largely conventional (SLAE chi2 amplitude +.043 CI[-.035,+.121] p=.28 after sidechain RMSF; chi3 null after type); not established beyond conventional.",
   "key_findings_round1": "Corrected chi1CV ENS.169/SLAE.179/both.257/other.195; chi2CV .311(n13)/.440(n15)/.444(n12)/.317(n207); chi3 .470(n4)/.722(n9)/.590(n5)/.585(n80); entropy chi2 .464/.610/.637/.485; chi3 .586/.859/.792/.749. Positive control chi1 recompute vs corrected covariates max abs diff4.77e-7.",
-  "superseded": ["all pre-correction chi1_circvar values", "interim agree_disagree values chi1CV .312/.160/.391/.174 and chi2CV .462/.302/.538/.306", "pre-fix raw_sidechain_rotamer_chi123.csv values now overwritten by verified corrected recompute", "pre-correction disagreement counts 28/23/19/323 and residual rho .321/.394/.355", "pre-correction sidechain RMSF group means 1.857/1.222/1.813/1.368 and residual-sidechain rho .059/.257", "pre-correction temporal means .961/.946/.926 and persistent counts 55/49/44 etc", "pre-correction consensus top lists and token nuisance detailed values", "REPORT/STATUS_REPORT statement that all-rep H-bond lifetimes invalid", "claim elevated chi1 width explains SLAE-only (withdrawn)", "claim corrected chi2/chi3 longer-torsion width/occupancy confirmed group-specific increment beyond conventional (not established round2)", "claim ENS-only raw quiet-sidechain signature robust beyond controls (not robust round2)", "any claim SLAE-only enhanced side-chain polar/H-bond network or group-specific packing deficit beyond conventional (not supported round3)", "ROUND3 ENS-ONLY BACKBONE H-BOND PROXY COORDINATION LEAD AS INDEPENDENT HIGHER-ORDER SIGNATURE — WITHDRAWN ROUND4, explained by alpha-helix enrichment/secondary structure", "claim global continuous helix bias or helix-specific token-instability artefact explains ENS-only helix enrichment (not supported round5)"]
+  "superseded": [
+    "all pre-correction chi1_circvar values",
+    "interim agree_disagree values chi1CV .312/.160/.391/.174 and chi2CV .462/.302/.538/.306",
+    "pre-fix raw_sidechain_rotamer_chi123.csv values now overwritten by verified corrected recompute",
+    "pre-correction disagreement counts 28/23/19/323 and residual rho .321/.394/.355",
+    "pre-correction sidechain RMSF group means 1.857/1.222/1.813/1.368 and residual-sidechain rho .059/.257",
+    "pre-correction temporal means .961/.946/.926 and persistent counts 55/49/44 etc",
+    "pre-correction consensus top lists and token nuisance detailed values",
+    "REPORT/STATUS_REPORT statement that all-rep H-bond lifetimes invalid",
+    "claim elevated chi1 width explains SLAE-only (withdrawn)",
+    "claim corrected chi2/chi3 longer-torsion width/occupancy confirmed group-specific increment beyond conventional (not established round2)",
+    "claim ENS-only raw quiet-sidechain signature robust beyond controls (not robust round2)",
+    "any claim SLAE-only enhanced side-chain polar/H-bond network or group-specific packing deficit beyond conventional (not supported round3)",
+    "ROUND3 ENS-ONLY BACKBONE H-BOND PROXY COORDINATION LEAD AS INDEPENDENT HIGHER-ORDER SIGNATURE — WITHDRAWN ROUND4, explained by alpha-helix enrichment/secondary structure",
+    "claim global continuous helix bias or helix-specific token-instability artefact explains ENS-only helix enrichment (not supported round5)"
+  ],
+  "user_redirect": "2027-01-01T23:50+08:00: prioritize interpreting nuances in existing data; do NOT open new experiments or external downloads; old-data nuanced meanings over new subgroup fishing.",
+  "paused_tasks": [
+    "external_coverage_check partially scouted: Start2Fold57 entries only discovery DHFR/RNase overlap0/21 heldout; Zenodo S2 record14192555 single3.17GB zip not downloaded; paused by user",
+    "protocol_freeze_CD",
+    "consensus_utility"
+  ]
 }
