@@ -1,7 +1,7 @@
 {
-  "updated": "2027-01-01T23:54:41+08:00",
+  "updated": "2027-01-01T23:57:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
-  "protocol": "At each automatic goal round: read 05-analysis/NEXT_ACTIONS.md and this file first. Execute incomplete_promises or ready_now (first uncompleted) before any wait. Never end a round with only a wait message when a ready task exists. Before waiting, reconcile prior promises. Do not cite superseded values. Push every batch to origin/main. Corrected canonical files: 05-analysis/results/slae_panel/ and conventional_covariates/.",
+  "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先处理未完成事项或有价值的下一步，保持结论与证据强度相称；有实质更新时记录、验证并推送。探索方向不预设封闭清单。",
   "current_phase": "S4-S5 old-data nuance interpretation baseline completed (round8): 05-analysis/nuance_interpretation.md written; no new experiments/external downloads per user. Agreement Tier1 measurement-level candidate; ENS-only helix-rich vs SLAE/both coil-rich structural-representational contrast; continuous latent != token flipping but generic token coupling; selective-group raw phenotypes largely conventional; DHFR MD at 71.95 ns/100 frozen validation pending.",
   "blocked_on": [
     {
@@ -15,7 +15,13 @@
       "note": "prepared/built, not launched"
     }
   ],
-  "ready_now": [],
+  "ready_now": [
+    {
+      "id": "open_ended_nuance_followup",
+      "rank": 1,
+      "note": "围绕旧数据 nuance 继续推进：选择最能澄清信号意义的问题做有界分析/复核/综合/写作；不预设具体封闭任务。若出现值得的新实验或外部验证问题，可评估后提出。"
+    }
+  ],
   "incomplete_promises": [],
   "done_this_round": [
     "goal round8: wrote 05-analysis/nuance_interpretation.md consolidated old-data nuance map N1-N7 with observation numbers, meaning, alternatives, tier, decisive tests, can/cannot decide, next steps; linked from REPORT/CONCISE headers; no new experiments or external downloads"
@@ -41,14 +47,14 @@
     "ROUND3 ENS-ONLY BACKBONE H-BOND PROXY COORDINATION LEAD AS INDEPENDENT HIGHER-ORDER SIGNATURE — WITHDRAWN ROUND4, explained by alpha-helix enrichment/secondary structure",
     "claim global continuous helix bias or helix-specific token-instability artefact explains ENS-only helix enrichment (not supported round5)"
   ],
-  "user_redirect": "2027-01-01T23:50+08:00: prioritize interpreting nuances in existing data; do NOT open new experiments or external downloads; old-data nuanced meanings over new subgroup fishing.",
-  "paused_tasks": [
-    "external_coverage_check (partial read-only scouting only: Start2Fold 57 entries exact overlaps discovery DHFR P0ABQ4 STF0011 and RNase A P61823 STF0046 only, 0/21 held-out; Zenodo S2 record14192555 single 3.17GB zip not downloaded); paused by user",
-    "protocol_freeze_CD",
-    "consensus_utility"
-  ],
+  "user_redirect": "用户希望当前更侧重解读旧数据里的 nuances，而不是不停开新试验；这是当前优先级而非禁止。若某个 nuance/问题需要新的分析或数据才能真正推进，可以提出并推进。",
   "optional_old_data_followups": [
-    "Only if user asks: bounded old-data check tied to a specific nuance; update nuance map; no new subgroup fishing.",
-    "Passively monitor DHFR MD done.json; when complete triple cohort exists run frozen validation once per frozen protocol."
+    "优先旧数据中有判别力的复核；新数据/外部验证作为可考虑选项而非禁止。"
+  ],
+  "goal_revision": 3,
+  "current_focus": "深入理解现有 ENSEMBITS/SLAE 信号共性与差异；nuance map 已写入 05-analysis/nuance_interpretation.md。保持开放，后续可做有判别力的分析、验证、方法或写作。",
+  "deferred_ideas": [
+    "外部数据覆盖率侦查（已做部分只读侦查：Start2Fold 仅覆盖发现集 DHFR/RNase，0/21 held-out；Zenodo S2 记录14192555为3.17GB单一zip未下载）；可在有价值时继续。",
+    "C/D 定义与评估指标整理；consensus 用途评估。"
   ]
 }
