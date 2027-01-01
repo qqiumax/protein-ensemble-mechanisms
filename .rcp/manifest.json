@@ -286,5 +286,13 @@
     "source": "CPU runnable audits: B/W decomposition and panel constructs/homology",
     "added": "2027-01-01T21:28:51",
     "note": ""
+  },
+  {
+    "path": "05-analysis/audits/contiguous_window_split_audit.py",
+    "sha256": "99d4531b478bbf296b6ef5b0b9d0938e8b64a07baf33c0b587fbbcf0d1ba94b6",
+    "bytes": 5131,
+    "source": "random pooled halves vs contiguous temporal-block split estimator audit",
+    "added": "2027-01-01T21:30:12",
+    "note": ""
   }
 ]

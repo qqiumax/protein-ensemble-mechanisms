@@ -1,0 +1,56 @@
+{
+  "2pu9_A": {
+    "n_obs": 1870,
+    "global_spearman_BW_contig_vs_random": 0.8492664041976028,
+    "within_window_rank_spearman_median": 0.8256114329508826,
+    "within_window_rank_spearman_range": [
+      0.6759732209273493,
+      0.9002502085070893
+    ],
+    "median_B_contig": 2.2820273836453753,
+    "median_B_random": 2.1593164006868997,
+    "median_W_contig": 1.7012820839881897,
+    "median_W_random": 1.41854395,
+    "median_BW_contig": 1.2446602114578402,
+    "median_BW_random": 1.4176084871129047,
+    "ratio_median_BW_contig_to_random": 0.8779999716231311,
+    "frac_contig_BW_gt_random": 0.19946524064171123,
+    "frac_W_contig_gt_random": 0.8032085561497326
+  },
+  "3dau_A": {
+    "n_obs": 2703,
+    "global_spearman_BW_contig_vs_random": 0.7687722116007258,
+    "within_window_rank_spearman_median": 0.800083592070695,
+    "within_window_rank_spearman_range": [
+      0.6262210413183665,
+      0.8649181991879628
+    ],
+    "median_B_contig": 1.8353596925735474,
+    "median_B_random": 1.7547359069188435,
+    "median_W_contig": 1.5676933526992798,
+    "median_W_random": 1.3581612,
+    "median_BW_contig": 1.145624571619453,
+    "median_BW_random": 1.2699676873720671,
+    "ratio_median_BW_contig_to_random": 0.9020895437033393,
+    "frac_contig_BW_gt_random": 0.23751387347391786,
+    "frac_W_contig_gt_random": 0.7624861265260822
+  },
+  "7rsa_A": {
+    "n_obs": 2108,
+    "global_spearman_BW_contig_vs_random": 0.892706667929775,
+    "within_window_rank_spearman_median": 0.873296616837136,
+    "within_window_rank_spearman_range": [
+      0.7096207710464201,
+      0.9438111723052713
+    ],
+    "median_B_contig": 3.2343017657597857,
+    "median_B_random": 3.080304741859436,
+    "median_W_contig": 1.8340609073638916,
+    "median_W_random": 1.4501094,
+    "median_BW_contig": 1.6182763702219174,
+    "median_BW_random": 2.017386399010122,
+    "ratio_median_BW_contig_to_random": 0.802164806412873,
+    "frac_contig_BW_gt_random": 0.1437381404174573,
+    "frac_W_contig_gt_random": 0.8553130929791272
+  }
+}

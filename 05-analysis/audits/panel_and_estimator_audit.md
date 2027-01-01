@@ -47,5 +47,17 @@ For held-out generalization, group proteins by sequence/CATH/ECOD family before 
 
 ## Audits not yet run here
 
-- Random-vs-contiguous temporal split / block-bootstrap estimator sensitivity and ensemble-size/sampling-interval curves require re-encoding variants; not run in this CPU-only pass.
+- Block-bootstrap estimator sensitivity and ensemble-size/sampling-interval curves require further re-encoding variants; not run in this pass.
 - NMR S²/HDX database coverage against the panel was not yet checked; coverage must be verified before treating those as external endpoints.
+
+## 3. Random mixed halves vs contiguous first10/last10 temporal blocks (run afterwards)
+
+Script `contiguous_window_split_audit.py`; results `ENSEMBITS_random_vs_contiguous_splits.csv`, `ENSEMBITS_random_vs_contiguous_summary.json`. For each existing20-frame window and each replica, we encoded once the first10 frames and once the last10 frames (contiguous temporal blocks), computed B/W the same way, and compared with the existing K20 random-split median. A brief GPU job shared the GPU with the independent MD; no new MD/training data were involved.
+
+| Protein | Median B contiguous / random | Median W contiguous / random | Median BW contiguous / random | BW contiguous > random fraction | W contiguous > random fraction | Global Spearman BW contiguous vs random | Within-window residue-rank Spearman median (range) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DHFR | 1.835 / 1.755 | 1.568 / 1.358 | 1.146 / 1.270 (ratio0.902) | 23.8% | 76.2% | **+0.769** | **+0.800** (0.626–0.865) |
+| RNase A | 3.234 / 3.080 | 1.834 / 1.450 | 1.618 / 2.017 (ratio0.802) | 14.4% | 85.5% | **+0.893** | **+0.873** (0.710–0.944) |
+| `2pu9_A` | 2.282 / 2.159 | 1.701 / 1.419 | 1.245 / 1.418 (ratio0.878) | 19.9% | 80.3% | **+0.849** | **+0.826** (0.676–0.900) |
+
+**Reading:** contiguous temporal blocks have systematically larger within-replica W than random pooled halves—expected because random mixing blends early/late states, reducing apparent within-replica distance. Consequently the absolute contiguous BW ratio is lower than the K20 random-split value (median ratio0.80–0.90), so **absolute BW magnitudes are sampling-design dependent**. However, residue-level ordering is largely preserved across split designs (global Spearman0.77–0.89; within-window median0.80–0.87). This supports relative ranking robustness while warning against treating BW absolute values as design-invariant physical constants. It is a single contiguous split per window (noisier than K20 average); no residualized contiguous analysis was run here. Absolute time-profile amplitude/handoff claims should be rechecked with non-overlapping/contiguous splits on independent trajectories.

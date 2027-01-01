@@ -163,5 +163,10 @@
     "at": "2027-01-01T21:28:52",
     "stage": "S4",
     "msg": "User corrected shortlist: Agreement (existing Tier1 candidate) and Disagreement/decoupling (GPT suggestion) must both be first-class top priorities; revised dual-core shortlist. Per user 'run runnable audits': B/W audit shows residual-z driven by between-replica B (rho .538/.780/.701) not W (.030/.167/.078); W fold range modest1.08-1.17x. Panel audit:23/24 UniProt fetched; tags/extensions found 1huf GGGGG/H,1o1x His-tag N,2j6a HHHHHH,1v30 LEHHHHHH,2w9y GA,2xrh AIDPFTM;1huf/1btk/1o4k etc are truncated constructs. Homology pairs>=30%:2w9y-1rss39%,1o4k-1rlk33.1%,1gqv-2end31.1%; more>=20%. Heldout must mask tags/group families. Contiguous split/block bootstrap and NMR/HDX coverage not run."
+  },
+  {
+    "at": "2027-01-01T21:30:12",
+    "stage": "S4",
+    "msg": "Contiguous vs random split audit run briefly on GPU alongside MD. Contiguous W > random median in76-85% obs; absolute contiguous BW median lower than random ratio.80-.90. But residue rankings preserved: global Spearman DHFR.769,RNase.893,2pu9.849; within-window median.800/.873/.826. Absolute BW sampling-design dependent; relative ranking robust. Not residualized/trajectory independent; temporal amplitudes need caution."
   }
 ]
