@@ -265,34 +265,98 @@
   },
   {
     "path": "05-analysis/research_directions_shortlist.md",
-    "sha256": "ac0087cc4676b270020e26b304aba1343867be60d1bd27c278312448eef5a198",
-    "bytes": 15308,
-    "source": "dual-core research directions shortlist; refreshed with per-item corrected-evidence status overlay",
-    "added": "2027-01-01T23:10:50",
-    "note": "refreshed 2027-01-01 takeover after chi1 correction; supersedes pre-correction snapshot"
-  },
-  {
-    "path": "CONCISE_REPORT.md",
-    "sha256": "b1b55aed2ec0540ee0de7e65f79a121bdb4ea03abb1ca618f71bda88c3284d67",
-    "bytes": 7036,
-    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version with refreshed rejected/next items",
-    "added": "2027-01-01T23:10:50",
-    "note": "refreshed 2027-01-01 takeover; all-rep proxy lifetimes and temporal status current"
-  },
-  {
-    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
-    "sha256": "02f52edd691867edde30259f86918d86ac5cd11631e8d98412d9a0d2211e4eaa",
-    "bytes": 21175,
-    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected chi1 canonical version incl time-resolved analyses",
-    "added": "2027-01-01T23:10:50",
-    "note": "overwritten with corrected chi1 groups/rho/mobility/temporal values; old pre-correction numeric text superseded"
+    "sha256": "2fbfaa22536babaf0233ebf52f6aa65df5773e010c3a8212a4f45b4776e1b6b7",
+    "bytes": 16111,
+    "source": "dual-core research directions shortlist; refreshed with corrected chi2/chi3 re-audit results",
+    "added": "2027-01-01T23:17:18",
+    "note": "round1 2027-01-01: SLAE-dominant entry updated with corrected torsion amplitude/occupancy; pending removed"
   },
   {
     "path": "05-analysis/research_directions_agree_disagree.md",
-    "sha256": "5091679ec49dc05dd8a5e16667ac1f278c1416f82aef12c310b5c5fe37b646bb",
-    "bytes": 6691,
-    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical version incl temporal status",
-    "added": "2027-01-01T23:11:11",
-    "note": "refreshed 2027-01-01; corrected chi1CV means, withdrew unsupported width claim, flagged raw chi2/chi3 pending re-audit"
+    "sha256": "347b34c9590df546492f7884547d0532b89b13da30f3f860979eeb76f5cc14da",
+    "bytes": 7819,
+    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical version incl corrected torsion audit",
+    "added": "2027-01-01T23:17:18",
+    "note": "round1: corrected chi2/chi3 results added, weak pooled descriptive only"
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "415116b7059cfe43449ba80c01cd64ec17d2c56462daf19188cc9faa16f44a6d",
+    "bytes": 7790,
+    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version incl corrected torsion audit",
+    "added": "2027-01-01T23:17:18",
+    "note": "round1: chi2/chi3 re-audit results and caveats current"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
+    "sha256": "657047e4601a731362d613d4b43bbc605e82547517194d676975031f5ea53ac8",
+    "bytes": 22707,
+    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected chi1 canonical version incl corrected torsion re-audit",
+    "added": "2027-01-01T23:17:18",
+    "note": "round1: corrected chi2/chi3 amplitude/occupancy paragraph and reproducibility list updated"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/raw_sidechain_rotamer_chi123.csv",
+    "sha256": "bf3790bdd35d95e7efe7a29f8ed675faae23528ffe6e15112c0a635387963181",
+    "bytes": 123673,
+    "source": "corrected raw ATLAS P100 R1-R3 chi1/chi2/chi3 circular variance, rotamer occupancy fractions/dominant occupancy/entropy per residue; recomputed post chi1-fix",
+    "added": "2027-01-01T23:17:19",
+    "note": "overwrites pre-fix canonical values; positive control chi1 matches corrected conventional_covariates max abs diff 4.77e-7"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_with_chi123.csv",
+    "sha256": "4b58fd467d54c18d30a0b084431554ad47716ab8c7403071da5c932d769cfe0b",
+    "bytes": 275941,
+    "source": "corrected per-residue ENS/SLAE residuals + group labels merged with corrected chi1/chi2/chi3 torsional amplitude/occupancy columns",
+    "added": "2027-01-01T23:17:19",
+    "note": "appended chi columns overwritten with verified corrected values; merged chi1 diff vs corrected cov 1.79e-7"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/raw_sidechain_rotamer_chi123.provenance.json",
+    "sha256": "93c953e4591d235d0b30991e77711b622807cdb7a58feaa7562e6a7aca2dab0b",
+    "bytes": 2384,
+    "source": "provenance and positive-control record for corrected torsional audit",
+    "added": "2027-01-01T23:17:19",
+    "note": "mdtraj1.11.2, P100 frames, per-replica chi1 control max abs diff recorded"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/sidechain_torsion_audit.md",
+    "sha256": "c4867c69efe8f04f753e05d0e2f1aac8aa357cfa1e1cb62cf723fefcbfc56745",
+    "bytes": 10341,
+    "source": "Tier0 descriptive summary corrected side-chain torsional amplitude/occupancy audit",
+    "added": "2027-01-01T23:17:19",
+    "note": "group means/medians, bootstrap CIs B20000 seed20271101, correlations, per-protein means, caveats"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/sidechain_torsion_audit_summary.json",
+    "sha256": "23fd62a60ebc4828b7932bf3762ea93b0fdb32417c69da906cdb2fb0ce7ea294",
+    "bytes": 20894,
+    "source": "machine-readable summary for corrected torsional amplitude/occupancy audit",
+    "added": "2027-01-01T23:17:20",
+    "note": "Tier0 descriptive; bootstrap ignores protein clustering"
+  },
+  {
+    "path": "05-analysis/scripts/audit_sidechain_torsions.py",
+    "sha256": "4cc8a440162f5fba37a024015e9786096b4c605a46b028246395640e81fb6c79",
+    "bytes": 9344,
+    "source": "reproducible corrected chi1/chi2/chi3 circular variance and rotamer occupancy from raw ATLAS P100 R1-R3",
+    "added": "2027-01-01T23:17:20",
+    "note": "positive control against corrected covariates; overwrites canonical outputs"
+  },
+  {
+    "path": "05-analysis/scripts/summarize_sidechain_torsions.py",
+    "sha256": "5fdd11427abcccfd133d7a7a5b8566cf51ea260f1d67b71e4f1d7c17f60cd53c",
+    "bytes": 10514,
+    "source": "summary script for corrected torsional amplitude/occupancy by group with bootstrap CIs and correlations",
+    "added": "2027-01-01T23:17:20",
+    "note": "Tier0 descriptive"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/raw_sidechain_rotamer_chi123.audit.log",
+    "sha256": "ed148ff379ce4cb9e5fb70748eee51d15b35c7dc6dde382582aa16ebf5c50674",
+    "bytes": 2174,
+    "source": "console log of corrected torsional audit run (counts and wall time)",
+    "added": "2027-01-01T23:17:33",
+    "note": "clean rerun 2027-01-01 goal round1"
   }
 ]

@@ -1,0 +1,67 @@
+3dau_A R1: chi1 n=136 chi2 n=108 chi3 n=36 (2.9s)
+3dau_A R2: chi1 n=136 chi2 n=108 chi3 n=36 (2.8s)
+3dau_A R3: chi1 n=136 chi2 n=108 chi3 n=36 (3.3s)
+7rsa_A R1: chi1 n=109 chi2 n=67 chi3 n=30 (2.1s)
+7rsa_A R2: chi1 n=109 chi2 n=67 chi3 n=30 (2.3s)
+7rsa_A R3: chi1 n=109 chi2 n=67 chi3 n=30 (2.3s)
+2pu9_A R1: chi1 n=96 chi2 n=72 chi3 n=32 (2.1s)
+2pu9_A R2: chi1 n=96 chi2 n=72 chi3 n=32 (2.4s)
+2pu9_A R3: chi1 n=96 chi2 n=72 chi3 n=32 (2.2s)
+{
+ "3dau_A": {
+  "R1": {
+   "max_abs_diff_vs_corrected_covariate": 4.172325134277344e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 136
+  },
+  "R2": {
+   "max_abs_diff_vs_corrected_covariate": 4.172325134277344e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 136
+  },
+  "R3": {
+   "max_abs_diff_vs_corrected_covariate": 2.384185791015625e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 136
+  },
+  "mean_vs_cov_chi1_circvar_max_abs_diff": 1.7881393432617188e-07
+ },
+ "7rsa_A": {
+  "R1": {
+   "max_abs_diff_vs_corrected_covariate": 2.980232238769531e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 109
+  },
+  "R2": {
+   "max_abs_diff_vs_corrected_covariate": 4.76837158203125e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 109
+  },
+  "R3": {
+   "max_abs_diff_vs_corrected_covariate": 2.980232238769531e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 109
+  },
+  "mean_vs_cov_chi1_circvar_max_abs_diff": 1.7881393432617188e-07
+ },
+ "2pu9_A": {
+  "R1": {
+   "max_abs_diff_vs_corrected_covariate": 2.384185791015625e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 96
+  },
+  "R2": {
+   "max_abs_diff_vs_corrected_covariate": 2.980232238769531e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 96
+  },
+  "R3": {
+   "max_abs_diff_vs_corrected_covariate": 4.172325134277344e-07,
+   "same_nan_pattern": true,
+   "n_with_angle": 96
+  },
+  "mean_vs_cov_chi1_circvar_max_abs_diff": 1.589457194056676e-07
+ },
+ "merged_chi1_circvar_mean_vs_corrected_chi1_circvar_max_abs_diff": 1.7881393432617188e-07
+}
+wrote D:\workspace\research\protein-ensemble-mechanisms\05-analysis\results\slae_panel\raw_sidechain_rotamer_chi123.csv rows 393 wall 22.6
