@@ -268,5 +268,10 @@
     "at": "2027-01-01T23:17:33",
     "stage": "S4",
     "msg": "Goal round1: corrected raw ATLAS P100 chi1/chi2/chi3 torsion audit complete. Positive control chi1 matches corrected cov max abs diff4.77e-7. Corrected chi1 CV ENS.169/SLAE.179/both.257/other.195 unchanged; chi2 CV .311/.440/.444/.317 (n13/15/12/207); chi3 .470/.722/.590/.585 (n4/9/5/80); entropy chi2 .464/.610/.637/.485, chi3 .586/.859/.792/.749. Weak pooled SLAE-only wider/more even longer torsions, CIs include0 for amplitude diffs, heterogeneous per protein, tracks sidechain RMSF/RSA not residual. Overwrote canonical raw and merged CSV, wrote provenance+summary md/json+scripts; updated docs; manifest check0."
+  },
+  {
+    "at": "2027-01-01T23:25:08",
+    "stage": "S4",
+    "msg": "Goal round2 done: matched_control_reanalysis.py outputs md/json/log deterministic. ENS-only raw quiet sidechain not robust (matched+.028 CI[-.093,.160], adj-.068 CI[-.161,.026] p.156). SLAE-only sidechain estimator-dependent (matched+.311 CI[.068,.602], all-type+.204 CI[-.074,.557], adj+.122 CI[-.026,.270] p.105); charged9/19 vs77/336 OR3.03 p.0249 perm.0262 uncorrected. Torsion sequential OLS chi2 amplitude+.120->+.102->+.092->+.043 CI[-.035,.121] p.28 after sidechain RMSF; chi3 null after type; matched chi2 positive but incomplete mobility balance (~.23A). Verdict weak longer-torsion not established beyond conventional; next Hbond/contact profiles. Docs/manifest updated; commit/push."
   }
 ]

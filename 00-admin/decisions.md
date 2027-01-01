@@ -18,3 +18,4 @@
 | 2027-01-01 |  | 只采纳GPT review中disagreement/decoupling及其时间lead-lag/预测延伸；不采纳其审计清单 | 用户明确指示可接受disagreement建议但不要接受诡异审计。因此B/W分解、blocked-split审计等不进入本轮方向决策；保留现有Agreement Tier1 candidate、模拟QC、实验外部验证等自研方向 |
 | 2027-01-01 |  | 接手后按修正chi1规范结果重裁shortlist：Agreement Tier1候选继续；Disagreement/Temporal降为收窄Tier0探索；撤回SLAE-onlychi1宽度升高的旧说法，rawchi2/chi3待重算；DHFR时间波仍Tier0待独立MD冻结验证 | 核对发现shortlist与disagreement报告仍含pre-fix数值，且agree_disagree的chi1CV数值与修正后conventional_covariates不符；以修正后canonical文件为准刷新全部现行文档 |
 | 2027-01-01 |  | 修正后raw chi1/chi2/chi3扭转幅度与rotamer占据重算完成：chi1幅度不升高SLAE-only；chi2/chi3幅度与占据熵在SLAE-only pooled略高但仅弱描述性、CI含0/蛋白异质/小n，不能当确认机制；下一项匹配对照 | 旧raw rotamer文件pre-fix且agree_disagree曾引用错误数值；本次从原始ATLAS P100 R1-R3重算并以修正后chi1协变量作阳性对照(max diff4.77e-7)，结果Tier0 |
+| 2027-01-01 |  | matched-control重分析完成：ENS-only原始quiet-sidechain签名控制后不稳健；SLAE-only带电残基富集为名义线索；chi2/chi3较长扭转幅度/占据差异在校正常规侧链迁移率/暴露/残基类型后不成立，仅保留prospective候选，Tier0 | 按round2 rank1执行；置换/OLS HC3/最近邻匹配均显示raw组签名单薄或估计器依赖；修正后canonical数据 |

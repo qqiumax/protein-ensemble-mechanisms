@@ -118,5 +118,13 @@
     "stage": "",
     "decision": "修正后raw chi1/chi2/chi3扭转幅度与rotamer占据重算完成：chi1幅度不升高SLAE-only；chi2/chi3幅度与占据熵在SLAE-only pooled略高但仅弱描述性、CI含0/蛋白异质/小n，不能当确认机制；下一项匹配对照",
     "why": "旧raw rotamer文件pre-fix且agree_disagree曾引用错误数值；本次从原始ATLAS P100 R1-R3重算并以修正后chi1协变量作阳性对照(max diff4.77e-7)，结果Tier0"
+  },
+  {
+    "at": "2027-01-01T23:25:08",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "matched-control重分析完成：ENS-only原始quiet-sidechain签名控制后不稳健；SLAE-only带电残基富集为名义线索；chi2/chi3较长扭转幅度/占据差异在校正常规侧链迁移率/暴露/残基类型后不成立，仅保留prospective候选，Tier0",
+    "why": "按round2 rank1执行；置换/OLS HC3/最近邻匹配均显示raw组签名单薄或估计器依赖；修正后canonical数据"
   }
 ]

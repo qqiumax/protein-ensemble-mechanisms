@@ -1,0 +1,1969 @@
+{
+ "tier": "Tier 0 exploratory, in-sample discovery three proteins",
+ "data": "05-analysis/results/slae_panel/cross_model_disagreement_with_chi123.csv (corrected canonical)",
+ "script": "05-analysis/scripts/matched_control_reanalysis.py",
+ "seed": 20271101,
+ "B": 20000,
+ "groups_n": {
+  "other": 336,
+  "ENS_only": 18,
+  "SLAE_only": 19,
+  "both_high": 20
+ },
+ "caveats": "No multiple-testing correction; HC3 p-values and bootstrap CIs descriptive; matching uses replacement; small n for selective groups especially chi3 (ENS-only n=4, SLAE-only n=9); three non-homologous proteins pooled with fixed effects only; not confirmatory.",
+ "raw_signatures": {
+  "ENS_only__sidechain_heavy_RMSF_A": {
+   "group_mean": 1.2835719108874537,
+   "group_n": 18,
+   "other_mean": 1.4016725507301517,
+   "other_n": 322,
+   "unadjusted_diff": -0.11810063984269803,
+   "bootstrap_ci95": [
+    -0.3474836573744187,
+    0.12212707330874653
+   ],
+   "within_protein_perm_p": 0.5332733363331833,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + RSA + CA RMSF",
+    "n": 377,
+    "R2": 0.9165942482970549,
+    "beta": -0.06773878829310252,
+    "ci95": [
+     -0.16136322445014162,
+     0.025885647863936587
+    ],
+    "p_HC3": 0.15617163464565492
+   }
+  },
+  "ENS_only__rsa_median": {
+   "group_mean": 0.3547948950741425,
+   "group_n": 18,
+   "other_mean": 0.2984919568960067,
+   "other_n": 336,
+   "unadjusted_diff": 0.05630293817813581,
+   "bootstrap_ci95": [
+    -0.0604442450975565,
+    0.17488240262155524
+   ],
+   "within_protein_perm_p": 0.3498325083745813,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + sidechain RMSF + CA RMSF",
+    "n": 377,
+    "R2": 0.661919368283716,
+    "beta": 0.06547902002930125,
+    "ci95": [
+     -0.016386360742757483,
+     0.14734440080136
+    ],
+    "p_HC3": 0.11696210388689714
+   }
+  },
+  "ENS_only__CA_RMSF_A": {
+   "group_mean": 0.8252505423200245,
+   "group_n": 18,
+   "other_mean": 0.9279198440656943,
+   "other_n": 336,
+   "unadjusted_diff": -0.1026693017456698,
+   "bootstrap_ci95": [
+    -0.24601195938281187,
+    0.05529484445655755
+   ],
+   "within_protein_perm_p": 0.44272786360681965,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + sidechain RMSF + RSA",
+    "n": 377,
+    "R2": 0.8840012173387799,
+    "beta": 0.019165460928682522,
+    "ci95": [
+     -0.048733886148873494,
+     0.08706480800623853
+    ],
+    "p_HC3": 0.5801093815957037
+   }
+  },
+  "SLAE_only__sidechain_heavy_RMSF_A": {
+   "group_mean": 1.6431803361183954,
+   "group_n": 18,
+   "other_mean": 1.4016725507301517,
+   "other_n": 322,
+   "unadjusted_diff": 0.2415077853882437,
+   "bootstrap_ci95": [
+    -0.08671358886754507,
+    0.6253130594415198
+   ],
+   "within_protein_perm_p": 0.2111394430278486,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + RSA + CA RMSF",
+    "n": 377,
+    "R2": 0.9165942482970549,
+    "beta": 0.12217574871546526,
+    "ci95": [
+     -0.025518759637648034,
+     0.26987025706857853
+    ],
+    "p_HC3": 0.10494901777498436
+   }
+  },
+  "SLAE_only__rsa_median": {
+   "group_mean": 0.3805347158830164,
+   "group_n": 19,
+   "other_mean": 0.2984919568960067,
+   "other_n": 336,
+   "unadjusted_diff": 0.08204275898700969,
+   "bootstrap_ci95": [
+    -0.00863160721655152,
+    0.17167495314778122
+   ],
+   "within_protein_perm_p": 0.16034198290085497,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + sidechain RMSF + CA RMSF",
+    "n": 377,
+    "R2": 0.661919368283716,
+    "beta": 0.0005883958152093353,
+    "ci95": [
+     -0.07410439940277122,
+     0.07528119103318989
+    ],
+    "p_HC3": 0.9876813884399593
+   }
+  },
+  "SLAE_only__CA_RMSF_A": {
+   "group_mean": 0.8842086133506393,
+   "group_n": 19,
+   "other_mean": 0.9279198440656943,
+   "other_n": 336,
+   "unadjusted_diff": -0.043711230715055005,
+   "bootstrap_ci95": [
+    -0.20285692557203774,
+    0.12337044847278265
+   ],
+   "within_protein_perm_p": 0.7536623168841557,
+   "adjusted_OLS": {
+    "model": "adjusted for protein + residue type + sidechain RMSF + RSA",
+    "n": 377,
+    "R2": 0.8840012173387799,
+    "beta": -0.12371335697664748,
+    "ci95": [
+     -0.2337383478695063,
+     -0.013688366083788664
+    ],
+    "p_HC3": 0.02753799747720685
+   }
+  },
+  "charged_fraction": {
+   "ENS_only": {
+    "charged_n": 5,
+    "n": 18,
+    "fraction": 0.2777777777777778,
+    "other_charged_n": 77,
+    "other_n": 336,
+    "other_fraction": 0.22916666666666666,
+    "fisher_OR": 1.2937062937062938,
+    "fisher_p": 0.5775223735309242,
+    "within_protein_perm_p": 0.7748612569371531
+   },
+   "SLAE_only": {
+    "charged_n": 9,
+    "n": 19,
+    "fraction": 0.47368421052631576,
+    "other_charged_n": 77,
+    "other_n": 336,
+    "other_fraction": 0.22916666666666666,
+    "fisher_OR": 3.0272727272727273,
+    "fisher_p": 0.024851709592373598,
+    "within_protein_perm_p": 0.026198690065496726
+   },
+   "both_high": {
+    "charged_n": 5,
+    "n": 20,
+    "fraction": 0.25,
+    "other_charged_n": 77,
+    "other_n": 336,
+    "other_fraction": 0.22916666666666666,
+    "fisher_OR": 1.121212121212121,
+    "fisher_p": 0.7883766497340501,
+    "within_protein_perm_p": 1.0
+   }
+  },
+  "terminal_proximity": {
+   "n_terminal_residues": 6,
+   "terminal_group_counts": {
+    "other": 6,
+    "ENS_only": 0,
+    "SLAE_only": 0,
+    "both_high": 0
+   },
+   "selective_nonterminal_n": 37
+  },
+  "matching": {
+   "ENS_only__sidechain_heavy_RMSF_A": {
+    "nearest_neighbor": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "n_same_protein_exact_resname": 18,
+     "n_unique_controls": 14,
+     "mean_paired_diff": 0.02803697088741978,
+     "paired_bootstrap_ci95": [
+      -0.0929004084542953,
+      0.1603894698118698
+     ],
+     "median_paired_diff": -0.02754322047888491,
+     "balance": {
+      "rsa_median": {
+       "target_mean": 0.3547948950741425,
+       "all_other_mean": 0.29725959466902696,
+       "matched_control_mean": 0.36967798731512025,
+       "smd_before": 0.22965550421035036,
+       "smd_after": -0.05940672993352432
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8252505423200245,
+       "all_other_mean": 0.9239812706927997,
+       "matched_control_mean": 0.7748845124701516,
+       "smd_before": -0.1668330194789137,
+       "smd_after": 0.08510741263138936
+      },
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.2835719108874537,
+       "all_other_mean": 1.4016725507301517,
+       "matched_control_mean": 1.2555349400000342,
+       "smd_before": -0.14693446940800023,
+       "smd_after": 0.034882092481781285
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": -0.1450391251570813,
+     "bootstrap_ci95": [
+      -0.343162467760704,
+      0.04421617913791061
+     ],
+     "median_number_of_controls_per_target": 8.5
+    }
+   },
+   "ENS_only__rsa_median": {
+    "nearest_neighbor": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "n_same_protein_exact_resname": 18,
+     "n_unique_controls": 17,
+     "mean_paired_diff": -0.002644358811670263,
+     "paired_bootstrap_ci95": [
+      -0.08145268501944071,
+      0.08844207187700431
+     ],
+     "median_paired_diff": -0.06123700262263637,
+     "balance": {
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.2835719108874537,
+       "all_other_mean": 1.401672550730152,
+       "matched_control_mean": 1.3271791069702015,
+       "smd_before": -0.1469344694080005,
+       "smd_after": -0.05425372993172084
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8252505423200245,
+       "all_other_mean": 0.9279198440656943,
+       "matched_control_mean": 0.8150368706674775,
+       "smd_before": -0.1747671642585168,
+       "smd_after": 0.017386057965067567
+      },
+      "rsa_median": {
+       "target_mean": 0.3547948950741425,
+       "all_other_mean": 0.2984919568960067,
+       "matched_control_mean": 0.35743925388581277,
+       "smd_before": 0.22519243353430815,
+       "smd_after": -0.010576527890140568
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": 0.024906772109246925,
+     "bootstrap_ci95": [
+      -0.05948194169248331,
+      0.10633584514955353
+     ],
+     "median_number_of_controls_per_target": 8.5
+    }
+   },
+   "ENS_only__CA_RMSF_A": {
+    "nearest_neighbor": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "n_same_protein_exact_resname": 18,
+     "n_unique_controls": 15,
+     "mean_paired_diff": -0.010274813031962704,
+     "paired_bootstrap_ci95": [
+      -0.09317427552927425,
+      0.0861402068784571
+     ],
+     "median_paired_diff": -0.03591850049175682,
+     "balance": {
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.2835719108874537,
+       "all_other_mean": 1.401672550730152,
+       "matched_control_mean": 1.3649415410149162,
+       "smd_before": -0.1469344694080005,
+       "smd_after": -0.10123572103105033
+      },
+      "rsa_median": {
+       "target_mean": 0.3547948950741425,
+       "all_other_mean": 0.2984919568960067,
+       "matched_control_mean": 0.3865274678465952,
+       "smd_before": 0.22519243353430815,
+       "smd_after": -0.12691940271969918
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8252505423200245,
+       "all_other_mean": 0.9279198440656943,
+       "matched_control_mean": 0.8355253553519871,
+       "smd_before": -0.1747671642585168,
+       "smd_after": -0.017490134892811825
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": -0.11806572813833593,
+     "bootstrap_ci95": [
+      -0.23587901929584776,
+      -0.0036410293780359836
+     ],
+     "median_number_of_controls_per_target": 8.5
+    }
+   },
+   "SLAE_only__sidechain_heavy_RMSF_A": {
+    "nearest_neighbor": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "n_same_protein_exact_resname": 18,
+     "n_unique_controls": 17,
+     "mean_paired_diff": 0.3112768204066282,
+     "paired_bootstrap_ci95": [
+      0.06817719342080407,
+      0.6016111192198617
+     ],
+     "median_paired_diff": 0.21522140858210786,
+     "balance": {
+      "rsa_median": {
+       "target_mean": 0.40066520593030375,
+       "all_other_mean": 0.29725959466902696,
+       "matched_control_mean": 0.3801016812228514,
+       "smd_before": 0.41274952290466455,
+       "smd_after": 0.08208050712831742
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8711083744153211,
+       "all_other_mean": 0.9239812706927997,
+       "matched_control_mean": 0.8264325503812057,
+       "smd_before": -0.08934346054110069,
+       "smd_after": 0.07549222763938769
+      },
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.6431803361183954,
+       "all_other_mean": 1.4016725507301517,
+       "matched_control_mean": 1.3319035157117676,
+       "smd_before": 0.3004710080418485,
+       "smd_after": 0.387273892049833
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 18,
+     "n_matched": 18,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": 0.2036861381567554,
+     "bootstrap_ci95": [
+      -0.07360819073431028,
+      0.5571650654720035
+     ],
+     "median_number_of_controls_per_target": 7.0
+    }
+   },
+   "SLAE_only__rsa_median": {
+    "nearest_neighbor": {
+     "n_targets": 19,
+     "n_matched": 19,
+     "n_same_protein_exact_resname": 19,
+     "n_unique_controls": 19,
+     "mean_paired_diff": 0.010143025572941453,
+     "paired_bootstrap_ci95": [
+      -0.07624339119181596,
+      0.09204701190552682
+     ],
+     "median_paired_diff": 0.03855555374593522,
+     "balance": {
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.6431803361183954,
+       "all_other_mean": 1.401672550730152,
+       "matched_control_mean": 1.4517644259069769,
+       "smd_before": 0.30047100804184823,
+       "smd_after": 0.23814938886550968
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8842086133506393,
+       "all_other_mean": 0.9279198440656943,
+       "matched_control_mean": 0.8080333880341475,
+       "smd_before": -0.0744067380261709,
+       "smd_after": 0.12966804964053763
+      },
+      "rsa_median": {
+       "target_mean": 0.3805347158830164,
+       "all_other_mean": 0.2984919568960067,
+       "matched_control_mean": 0.37039169031007496,
+       "smd_before": 0.32814288468746416,
+       "smd_after": 0.040568621924217875
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 19,
+     "n_matched": 19,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": 0.03548637861273831,
+     "bootstrap_ci95": [
+      -0.037313138334578895,
+      0.10905501764341002
+     ],
+     "median_number_of_controls_per_target": 7.0
+    }
+   },
+   "SLAE_only__CA_RMSF_A": {
+    "nearest_neighbor": {
+     "n_targets": 19,
+     "n_matched": 19,
+     "n_same_protein_exact_resname": 19,
+     "n_unique_controls": 19,
+     "mean_paired_diff": -0.010092938230689626,
+     "paired_bootstrap_ci95": [
+      -0.15835912224955034,
+      0.14262773396821046
+     ],
+     "median_paired_diff": -0.034248048254242436,
+     "balance": {
+      "sidechain_heavy_RMSF_A": {
+       "target_mean": 1.6431803361183954,
+       "all_other_mean": 1.401672550730152,
+       "matched_control_mean": 1.487622292468803,
+       "smd_before": 0.30047100804184823,
+       "smd_after": 0.19353695827764483
+      },
+      "rsa_median": {
+       "target_mean": 0.3805347158830164,
+       "all_other_mean": 0.2984919568960067,
+       "matched_control_mean": 0.38649904437064797,
+       "smd_before": 0.32814288468746416,
+       "smd_after": -0.02385526741567686
+      },
+      "CA_RMSF_A": {
+       "target_mean": 0.8842086133506393,
+       "all_other_mean": 0.9279198440656943,
+       "matched_control_mean": 0.8943015515813288,
+       "smd_before": -0.0744067380261709,
+       "smd_after": -0.01718054144347372
+      }
+     }
+    },
+    "all_same_type_same_protein_controls": {
+     "n_targets": 19,
+     "n_matched": 19,
+     "mean_diff_vs_mean_of_all_same_protein_same_type_other_controls": -0.008288418591953152,
+     "bootstrap_ci95": [
+      -0.15136976793293608,
+      0.13600291106586343
+     ],
+     "median_number_of_controls_per_target": 7.0
+    }
+   }
+  }
+ },
+ "torsion_sequential_models": {
+  "chi1_circvar": {
+   "n": 341,
+   "group_n": {
+    "other": 291,
+    "ENS_only": 16,
+    "SLAE_only": 17,
+    "both_high": 17
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.02481021929850824,
+     "SLAE_only": {
+      "beta": -0.018365635898388574,
+      "ci95": [
+       -0.08704334094868646,
+       0.050312069151909306
+      ],
+      "p_HC3": 0.6001887379091357
+     },
+     "ENS_only": {
+      "beta": -0.021343750711401016,
+      "ci95": [
+       -0.09487117683559124,
+       0.052183675412789204
+      ],
+      "p_HC3": 0.569394192469016
+     },
+     "both_high": {
+      "beta": 0.05478123198329743,
+      "ci95": [
+       -0.037231200070207485,
+       0.14679366403680233
+      ],
+      "p_HC3": 0.24325104232789152
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.2916203881798438,
+     "SLAE_only": {
+      "beta": -0.037248044081919444,
+      "ci95": [
+       -0.10372920233212057,
+       0.02923311416828169
+      ],
+      "p_HC3": 0.27214857702289297
+     },
+     "ENS_only": {
+      "beta": -0.03597025323126546,
+      "ci95": [
+       -0.10099674142876504,
+       0.02905623496623412
+      ],
+      "p_HC3": 0.2782851142794508
+     },
+     "both_high": {
+      "beta": 0.03329289331993304,
+      "ci95": [
+       -0.05202255235094651,
+       0.11860833899081259
+      ],
+      "p_HC3": 0.44436538505501244
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.42795007218493775,
+     "SLAE_only": {
+      "beta": -0.03693175359844684,
+      "ci95": [
+       -0.10461059932397673,
+       0.03074709212708305
+      ],
+      "p_HC3": 0.2848285821763501
+     },
+     "ENS_only": {
+      "beta": -0.030961948223120785,
+      "ci95": [
+       -0.09205210031992787,
+       0.0301282038736863
+      ],
+      "p_HC3": 0.3205362226416095
+     },
+     "both_high": {
+      "beta": 0.028702161033188265,
+      "ci95": [
+       -0.04097152940709198,
+       0.0983758514734685
+      ],
+      "p_HC3": 0.4194305761037136
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.5787307664966352,
+     "SLAE_only": {
+      "beta": -0.0756915057096643,
+      "ci95": [
+       -0.13467577121035637,
+       -0.016707240208972234
+      ],
+      "p_HC3": 0.011899119232291016
+     },
+     "ENS_only": {
+      "beta": -0.016714882390350988,
+      "ci95": [
+       -0.06975202454900463,
+       0.03632225976830265
+      ],
+      "p_HC3": 0.5367790194828674
+     },
+     "both_high": {
+      "beta": -0.016337646666556307,
+      "ci95": [
+       -0.08834920132362101,
+       0.05567390799050839
+      ],
+      "p_HC3": 0.6565600485495622
+     }
+    }
+   }
+  },
+  "chi1_occ_entropy_mean": {
+   "n": 341,
+   "group_n": {
+    "other": 291,
+    "ENS_only": 16,
+    "SLAE_only": 17,
+    "both_high": 17
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.01471986517950108,
+     "SLAE_only": {
+      "beta": 0.011097072889880563,
+      "ci95": [
+       -0.09121880601239196,
+       0.11341295179215308
+      ],
+      "p_HC3": 0.8316579754786102
+     },
+     "ENS_only": {
+      "beta": 0.0003551294546968825,
+      "ci95": [
+       -0.11935362669861298,
+       0.12006388560800675
+      ],
+      "p_HC3": 0.9953607638308296
+     },
+     "both_high": {
+      "beta": 0.08384014645862191,
+      "ci95": [
+       -0.04585711541418423,
+       0.21353740833142804
+      ],
+      "p_HC3": 0.2051629081410299
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.2927263021858528,
+     "SLAE_only": {
+      "beta": -0.030840377183670616,
+      "ci95": [
+       -0.13626370574452515,
+       0.0745829513771839
+      ],
+      "p_HC3": 0.5663977002190714
+     },
+     "ENS_only": {
+      "beta": -0.03332930933410557,
+      "ci95": [
+       -0.13561473366370913,
+       0.068956114995498
+      ],
+      "p_HC3": 0.5230528114556381
+     },
+     "both_high": {
+      "beta": 0.0647842438018755,
+      "ci95": [
+       -0.05331300503549716,
+       0.18288149263924816
+      ],
+      "p_HC3": 0.282297996523848
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.43562162141034644,
+     "SLAE_only": {
+      "beta": -0.033453510869250795,
+      "ci95": [
+       -0.1376300289006221,
+       0.07072300716212052
+      ],
+      "p_HC3": 0.5290936514509006
+     },
+     "ENS_only": {
+      "beta": -0.029005911869830963,
+      "ci95": [
+       -0.1168024236272936,
+       0.05879059988763166
+      ],
+      "p_HC3": 0.5172914362706192
+     },
+     "both_high": {
+      "beta": 0.05558541960542627,
+      "ci95": [
+       -0.04018456088305312,
+       0.15135540009390566
+      ],
+      "p_HC3": 0.2552984926036621
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.5969052070344452,
+     "SLAE_only": {
+      "beta": -0.08954027048729422,
+      "ci95": [
+       -0.18127632533031232,
+       0.002195784355723873
+      ],
+      "p_HC3": 0.05574158816878883
+     },
+     "ENS_only": {
+      "beta": -0.008389893626676824,
+      "ci95": [
+       -0.09133097382474453,
+       0.0745511865713909
+      ],
+      "p_HC3": 0.8428417327688289
+     },
+     "both_high": {
+      "beta": -0.009588807011141452,
+      "ci95": [
+       -0.11289269295250084,
+       0.09371507893021794
+      ],
+      "p_HC3": 0.8556403924061701
+     }
+    }
+   }
+  },
+  "chi2_circvar_mean": {
+   "n": 247,
+   "group_n": {
+    "other": 207,
+    "ENS_only": 13,
+    "SLAE_only": 15,
+    "both_high": 12
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.02342268188426655,
+     "SLAE_only": {
+      "beta": 0.12017922267677816,
+      "ci95": [
+       -0.027572297818479002,
+       0.26793074317203536
+      ],
+      "p_HC3": 0.11088901256687297
+     },
+     "ENS_only": {
+      "beta": -0.0015701098898735256,
+      "ci95": [
+       -0.18858955691405258,
+       0.18544933713430553
+      ],
+      "p_HC3": 0.9868715989472437
+     },
+     "both_high": {
+      "beta": 0.1198447267296603,
+      "ci95": [
+       -0.032527235963685994,
+       0.2722166894230066
+      ],
+      "p_HC3": 0.12317923494626838
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.5161987665588751,
+     "SLAE_only": {
+      "beta": 0.10168824313751744,
+      "ci95": [
+       0.0035498373162990426,
+       0.19982664895873584
+      ],
+      "p_HC3": 0.04226926942368251
+     },
+     "ENS_only": {
+      "beta": -0.040490494986164874,
+      "ci95": [
+       -0.16820498428085884,
+       0.08722399430852908
+      ],
+      "p_HC3": 0.5343461126319894
+     },
+     "both_high": {
+      "beta": 0.03266516542273344,
+      "ci95": [
+       -0.10120464336693256,
+       0.16653497421239943
+      ],
+      "p_HC3": 0.6324759379552802
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.6057322927206252,
+     "SLAE_only": {
+      "beta": 0.09244339664207475,
+      "ci95": [
+       0.008991942158245808,
+       0.1758948511259037
+      ],
+      "p_HC3": 0.02991974257518214
+     },
+     "ENS_only": {
+      "beta": -0.04501851424393547,
+      "ci95": [
+       -0.14804194402933615,
+       0.05800491554146522
+      ],
+      "p_HC3": 0.39174757582221065
+     },
+     "both_high": {
+      "beta": 0.031062514178672774,
+      "ci95": [
+       -0.0724283451291771,
+       0.13455337348652266
+      ],
+      "p_HC3": 0.5563456234298227
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.6966513697493499,
+     "SLAE_only": {
+      "beta": 0.04315743464323491,
+      "ci95": [
+       -0.03510500056160549,
+       0.12141986984807532
+      ],
+      "p_HC3": 0.27978053086861854
+     },
+     "ENS_only": {
+      "beta": -0.037466843929913445,
+      "ci95": [
+       -0.13341877523354406,
+       0.05848508737371718
+      ],
+      "p_HC3": 0.44408267620826736
+     },
+     "both_high": {
+      "beta": -0.019783751001315197,
+      "ci95": [
+       -0.137819894506679,
+       0.09825239250404862
+      ],
+      "p_HC3": 0.7425300173615608
+     }
+    },
+    "M4 + chi1 circvar": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A + chi1_circvar",
+     "R2": 0.6982760900236793,
+     "SLAE_only": {
+      "beta": 0.05100023914235276,
+      "ci95": [
+       -0.029864896099142946,
+       0.13186537438384846
+      ],
+      "p_HC3": 0.21641570381638764
+     },
+     "ENS_only": {
+      "beta": -0.03523057118096903,
+      "ci95": [
+       -0.13121897148904632,
+       0.06075782912710826
+      ],
+      "p_HC3": 0.47191634427477436
+     },
+     "both_high": {
+      "beta": -0.015524031164312991,
+      "ci95": [
+       -0.13046710488470498,
+       0.09941904255607899
+      ],
+      "p_HC3": 0.7912331351948462
+     }
+    }
+   }
+  },
+  "chi2_occ_entropy_mean": {
+   "n": 247,
+   "group_n": {
+    "other": 207,
+    "ENS_only": 13,
+    "SLAE_only": 15,
+    "both_high": 12
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.03155393418341501,
+     "SLAE_only": {
+      "beta": 0.12187359678963246,
+      "ci95": [
+       -0.0389623553432326,
+       0.2827095489224975
+      ],
+      "p_HC3": 0.13750023046306117
+     },
+     "ENS_only": {
+      "beta": -0.014363553894477818,
+      "ci95": [
+       -0.21182500470887336,
+       0.1830978969199177
+      ],
+      "p_HC3": 0.8866299148031717
+     },
+     "both_high": {
+      "beta": 0.13981855981809446,
+      "ci95": [
+       -0.02750427824589094,
+       0.30714139788207984
+      ],
+      "p_HC3": 0.10146591907775533
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.37224396133438953,
+     "SLAE_only": {
+      "beta": 0.09370359170529445,
+      "ci95": [
+       -0.022443845791756845,
+       0.20985102920234575
+      ],
+      "p_HC3": 0.11382574878805017
+     },
+     "ENS_only": {
+      "beta": -0.048151272496011505,
+      "ci95": [
+       -0.2302839417277082,
+       0.13398139673568518
+      ],
+      "p_HC3": 0.6043432084049012
+     },
+     "both_high": {
+      "beta": 0.05472139754754346,
+      "ci95": [
+       -0.06459990814129014,
+       0.17404270323637705
+      ],
+      "p_HC3": 0.36873250648913325
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.4789534326666892,
+     "SLAE_only": {
+      "beta": 0.0855594210408816,
+      "ci95": [
+       -0.02042423588449503,
+       0.19154307796625825
+      ],
+      "p_HC3": 0.1135909111978036
+     },
+     "ENS_only": {
+      "beta": -0.050340656342010535,
+      "ci95": [
+       -0.2013998134588763,
+       0.10071850077485522
+      ],
+      "p_HC3": 0.5136528173813208
+     },
+     "both_high": {
+      "beta": 0.05548637266531713,
+      "ci95": [
+       -0.05315919767782523,
+       0.16413194300845949
+      ],
+      "p_HC3": 0.3168398193108841
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.5695881479511944,
+     "SLAE_only": {
+      "beta": 0.033171288606546175,
+      "ci95": [
+       -0.05960402942723155,
+       0.1259466066403239
+      ],
+      "p_HC3": 0.4834440645113508
+     },
+     "ENS_only": {
+      "beta": -0.042313666739560926,
+      "ci95": [
+       -0.18726882076398327,
+       0.10264148728486143
+      ],
+      "p_HC3": 0.5672335763444749
+     },
+     "both_high": {
+      "beta": 0.0014397280222998745,
+      "ci95": [
+       -0.13341496733518962,
+       0.1362944233797894
+      ],
+      "p_HC3": 0.9833055988016621
+     }
+    },
+    "M4 + chi1 circvar": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A + chi1_circvar",
+     "R2": 0.5717890833186519,
+     "SLAE_only": {
+      "beta": 0.04288926040929406,
+      "ci95": [
+       -0.05370987503204624,
+       0.13948839585063436
+      ],
+      "p_HC3": 0.38418637561583935
+     },
+     "ENS_only": {
+      "beta": -0.03954271464966224,
+      "ci95": [
+       -0.18317171797011916,
+       0.10408628867079467
+      ],
+      "p_HC3": 0.5894725018114492
+     },
+     "both_high": {
+      "beta": 0.006717921207945258,
+      "ci95": [
+       -0.12513296539631344,
+       0.13856880781220396
+      ],
+      "p_HC3": 0.9204539430268655
+     }
+    }
+   }
+  },
+  "chi3_circvar_mean": {
+   "n": 98,
+   "group_n": {
+    "other": 80,
+    "ENS_only": 4,
+    "SLAE_only": 9,
+    "both_high": 5
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.039814920074233595,
+     "SLAE_only": {
+      "beta": 0.13153430687258147,
+      "ci95": [
+       -0.072641696543125,
+       0.3357103102882879
+      ],
+      "p_HC3": 0.20671556536800317
+     },
+     "ENS_only": {
+      "beta": -0.10886673596570157,
+      "ci95": [
+       -0.43985113267745607,
+       0.22211766074605294
+      ],
+      "p_HC3": 0.5191426857362433
+     },
+     "both_high": {
+      "beta": 0.013019975171985911,
+      "ci95": [
+       -0.19047545486673406,
+       0.2165154052107059
+      ],
+      "p_HC3": 0.9002055051926833
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.6445807813751685,
+     "SLAE_only": {
+      "beta": 0.02972718483144682,
+      "ci95": [
+       -0.16352859960250526,
+       0.2229829692653989
+      ],
+      "p_HC3": 0.7630427475842525
+     },
+     "ENS_only": {
+      "beta": -0.029390792668038984,
+      "ci95": [
+       -0.18699615319730617,
+       0.1282145678612282
+      ],
+      "p_HC3": 0.7147375635820217
+     },
+     "both_high": {
+      "beta": -0.02637619541740601,
+      "ci95": [
+       -0.1524421768539331,
+       0.09968978601912107
+      ],
+      "p_HC3": 0.6817515960463809
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.6735733219552154,
+     "SLAE_only": {
+      "beta": 0.02354263804450605,
+      "ci95": [
+       -0.16782561425796194,
+       0.21491089034697403
+      ],
+      "p_HC3": 0.8094620730765807
+     },
+     "ENS_only": {
+      "beta": -0.02776862120059004,
+      "ci95": [
+       -0.18929036664374208,
+       0.133753124242562
+      ],
+      "p_HC3": 0.7361511138186358
+     },
+     "both_high": {
+      "beta": -0.03384928999041729,
+      "ci95": [
+       -0.1854936566926449,
+       0.11779507671181033
+      ],
+      "p_HC3": 0.6617536585574797
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.7243731953636581,
+     "SLAE_only": {
+      "beta": -0.02068938753217678,
+      "ci95": [
+       -0.1828718476993822,
+       0.14149307263502864
+      ],
+      "p_HC3": 0.8025642730400819
+     },
+     "ENS_only": {
+      "beta": -0.036170572728293174,
+      "ci95": [
+       -0.2053816875364129,
+       0.13304054207982652
+      ],
+      "p_HC3": 0.6752439354308185
+     },
+     "both_high": {
+      "beta": -0.05104399999184514,
+      "ci95": [
+       -0.22385455550704667,
+       0.12176655552335638
+      ],
+      "p_HC3": 0.5626395823811401
+     }
+    },
+    "M4 + chi1 circvar": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A + chi1_circvar",
+     "R2": 0.7429670317754471,
+     "SLAE_only": {
+      "beta": 0.007698623353894341,
+      "ci95": [
+       -0.1543576336172109,
+       0.16975488032499958
+      ],
+      "p_HC3": 0.9258163377272376
+     },
+     "ENS_only": {
+      "beta": -0.02275539704246848,
+      "ci95": [
+       -0.17805275243952762,
+       0.13254195835459065
+      ],
+      "p_HC3": 0.7739672808021001
+     },
+     "both_high": {
+      "beta": -0.047522387975482965,
+      "ci95": [
+       -0.20239168088752346,
+       0.10734690493655752
+      ],
+      "p_HC3": 0.5475573626164623
+     }
+    }
+   }
+  },
+  "chi3_occ_entropy_mean": {
+   "n": 98,
+   "group_n": {
+    "other": 80,
+    "ENS_only": 4,
+    "SLAE_only": 9,
+    "both_high": 5
+   },
+   "models": {
+    "M0 protein only": {
+     "covariates": "C(chain)",
+     "R2": 0.04546240644494881,
+     "SLAE_only": {
+      "beta": 0.10885531930376464,
+      "ci95": [
+       -0.008604606984389501,
+       0.2263152455919188
+      ],
+      "p_HC3": 0.06931125995487758
+     },
+     "ENS_only": {
+      "beta": -0.16475642962764797,
+      "ci95": [
+       -0.48308122715374946,
+       0.15356836789845352
+      ],
+      "p_HC3": 0.31037994685608117
+     },
+     "both_high": {
+      "beta": 0.04495090235936089,
+      "ci95": [
+       -0.09109741113773603,
+       0.1809992158564578
+      ],
+      "p_HC3": 0.5172567179861456
+     }
+    },
+    "M1 + residue type": {
+     "covariates": "C(chain) + C(resname)",
+     "R2": 0.3955760992538754,
+     "SLAE_only": {
+      "beta": 0.050765120487727605,
+      "ci95": [
+       -0.08148216349625279,
+       0.183012404471708
+      ],
+      "p_HC3": 0.4518334978238996
+     },
+     "ENS_only": {
+      "beta": -0.10193960198088683,
+      "ci95": [
+       -0.2943370342603019,
+       0.09045783029852825
+      ],
+      "p_HC3": 0.29905374515178174
+     },
+     "both_high": {
+      "beta": 0.029206394275411825,
+      "ci95": [
+       -0.0951888031713056,
+       0.15360159172212925
+      ],
+      "p_HC3": 0.6453910702631878
+     }
+    },
+    "M2 + RSA + CA RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A",
+     "R2": 0.4771822341364328,
+     "SLAE_only": {
+      "beta": 0.04216454225929836,
+      "ci95": [
+       -0.09068344274807616,
+       0.17501252726667288
+      ],
+      "p_HC3": 0.533894661411658
+     },
+     "ENS_only": {
+      "beta": -0.09961682608923855,
+      "ci95": [
+       -0.2390232612695974,
+       0.03978960909112028
+      ],
+      "p_HC3": 0.16134930712980078
+     },
+     "both_high": {
+      "beta": 0.01888417709771453,
+      "ci95": [
+       -0.14302489320277234,
+       0.1807932473982014
+      ],
+      "p_HC3": 0.81918033577224
+     }
+    },
+    "M3 + sidechain RMSF": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A",
+     "R2": 0.5931598309550081,
+     "SLAE_only": {
+      "beta": -0.013663655532409199,
+      "ci95": [
+       -0.10240020657868505,
+       0.07507289551386666
+      ],
+      "p_HC3": 0.7628081251735903
+     },
+     "ENS_only": {
+      "beta": -0.11022149104883333,
+      "ci95": [
+       -0.2736747093387989,
+       0.05323172724113223
+      ],
+      "p_HC3": 0.18628022761627372
+     },
+     "both_high": {
+      "beta": -0.002818416405866976,
+      "ci95": [
+       -0.21078967386806624,
+       0.2051528410563323
+      ],
+      "p_HC3": 0.9788096110018132
+     }
+    },
+    "M4 + chi1 circvar": {
+     "covariates": "C(chain) + C(resname) + rsa_median + CA_RMSF_A + sidechain_heavy_RMSF_A + chi1_circvar",
+     "R2": 0.6240579771129864,
+     "SLAE_only": {
+      "beta": 0.016905096887305793,
+      "ci95": [
+       -0.07020359270208074,
+       0.10401378647669232
+      ],
+      "p_HC3": 0.7036720689248658
+     },
+     "ENS_only": {
+      "beta": -0.09577577359956435,
+      "ci95": [
+       -0.21527108573561893,
+       0.02371953853649021
+      ],
+      "p_HC3": 0.11620222169385014
+     },
+     "both_high": {
+      "beta": 0.0009737226868822956,
+      "ci95": [
+       -0.18823250731015662,
+       0.19017995268392118
+      ],
+      "p_HC3": 0.9919521357016485
+     }
+    }
+   }
+  }
+ },
+ "torsion_matching": {
+  "ENS_only__chi2_circvar_mean": {
+   "primary_NN4": {
+    "n_targets": 13,
+    "n_matched": 13,
+    "n_same_protein_exact_resname": 13,
+    "n_unique_controls": 12,
+    "mean_paired_diff": -0.028649006134424452,
+    "paired_bootstrap_ci95": [
+     -0.22104643644430702,
+     0.1278275898633856
+    ],
+    "median_paired_diff": 0.008079707622528076,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.283848060250249,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.2331011368587292,
+      "smd_before": -0.24903719727322915,
+      "smd_after": 0.06329610948050574
+     },
+     "rsa_median": {
+      "target_mean": 0.33395437694657404,
+      "all_other_mean": 0.3230852244668939,
+      "matched_control_mean": 0.3416171784878197,
+      "smd_before": 0.043300283245404234,
+      "smd_after": -0.03052689506468511
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.7258509896029461,
+      "all_other_mean": 0.8941583560306768,
+      "matched_control_mean": 0.7616269854297695,
+      "smd_before": -0.30193762820157993,
+      "smd_after": -0.06418090637250254
+     },
+     "chi1_circvar": {
+      "target_mean": 0.1366774944158701,
+      "all_other_mean": 0.17788025808795063,
+      "matched_control_mean": 0.12336496359262711,
+      "smd_before": -0.22277616995387997,
+      "smd_after": 0.07197853650784714
+     },
+     "chi2_circvar_mean": {
+      "target_mean": 0.31083567020220637,
+      "all_other_mean": 0.3168448894112198,
+      "matched_control_mean": 0.3394846763366308,
+      "smd_before": -0.021661516343801302,
+      "smd_after": -0.10327147222116127
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 13,
+    "n_matched": 13,
+    "n_same_protein_exact_resname": 13,
+    "n_unique_controls": 12,
+    "mean_paired_diff": -0.039763394074562274,
+    "paired_bootstrap_ci95": [
+     -0.14609776391432833,
+     0.0587647836559858
+    ],
+    "median_paired_diff": 0.007972002029418945,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.283848060250249,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.3290130972829357,
+      "smd_before": -0.24903719727322915,
+      "smd_after": -0.05633388070950073
+     },
+     "chi2_circvar_mean": {
+      "target_mean": 0.31083567020220637,
+      "all_other_mean": 0.3168448894112198,
+      "matched_control_mean": 0.3505990642767686,
+      "smd_before": -0.021661516343801302,
+      "smd_after": -0.14333566153472924
+     }
+    }
+   }
+  },
+  "ENS_only__chi2_occ_entropy_mean": {
+   "primary_NN4": {
+    "n_targets": 13,
+    "n_matched": 13,
+    "n_same_protein_exact_resname": 13,
+    "n_unique_controls": 12,
+    "mean_paired_diff": -0.042576283647675926,
+    "paired_bootstrap_ci95": [
+     -0.24557578137130023,
+     0.14784352402314271
+    ],
+    "median_paired_diff": -0.001267282049788765,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.283848060250249,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.2331011368587292,
+      "smd_before": -0.24903719727322915,
+      "smd_after": 0.06329610948050574
+     },
+     "rsa_median": {
+      "target_mean": 0.33395437694657404,
+      "all_other_mean": 0.3230852244668939,
+      "matched_control_mean": 0.3416171784878197,
+      "smd_before": 0.043300283245404234,
+      "smd_after": -0.03052689506468511
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.7258509896029461,
+      "all_other_mean": 0.8941583560306768,
+      "matched_control_mean": 0.7616269854297695,
+      "smd_before": -0.30193762820157993,
+      "smd_after": -0.06418090637250254
+     },
+     "chi1_circvar": {
+      "target_mean": 0.1366774944158701,
+      "all_other_mean": 0.17788025808795063,
+      "matched_control_mean": 0.12336496359262711,
+      "smd_before": -0.22277616995387997,
+      "smd_after": 0.07197853650784714
+     },
+     "chi2_occ_entropy_mean": {
+      "target_mean": 0.4635311653616201,
+      "all_other_mean": 0.4845272586071784,
+      "matched_control_mean": 0.506107449009296,
+      "smd_before": -0.07122073464531782,
+      "smd_after": -0.1444227821047803
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 13,
+    "n_matched": 13,
+    "n_same_protein_exact_resname": 13,
+    "n_unique_controls": 12,
+    "mean_paired_diff": -0.07154884823546455,
+    "paired_bootstrap_ci95": [
+     -0.21718037798781992,
+     0.09013949773477417
+    ],
+    "median_paired_diff": -0.10012316583855907,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.283848060250249,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.3290130972829357,
+      "smd_before": -0.24903719727322915,
+      "smd_after": -0.05633388070950073
+     },
+     "chi2_occ_entropy_mean": {
+      "target_mean": 0.4635311653616201,
+      "all_other_mean": 0.4845272586071784,
+      "matched_control_mean": 0.5350800135970847,
+      "smd_before": -0.07122073464531782,
+      "smd_after": -0.2427004621649861
+     }
+    }
+   }
+  },
+  "ENS_only__chi3_circvar_mean": {
+   "primary_NN4": {
+    "n_targets": 4,
+    "n_matched": 4,
+    "n_same_protein_exact_resname": 4,
+    "n_unique_controls": 4,
+    "mean_paired_diff": -0.09177801012992859,
+    "paired_bootstrap_ci95": [
+     -0.29272544880708057,
+     0.07683829963207245
+    ],
+    "median_paired_diff": -0.05944688121477765,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7201452437483709,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.703185219609892,
+      "smd_before": -0.0937221018275165,
+      "smd_after": 0.018765038047065176
+     },
+     "rsa_median": {
+      "target_mean": 0.37451847490094814,
+      "all_other_mean": 0.40632542623837364,
+      "matched_control_mean": 0.4073913134147038,
+      "smd_before": -0.1371627219131396,
+      "smd_after": -0.1417592009911495
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.8211362673098872,
+      "all_other_mean": 0.9895989104552736,
+      "matched_control_mean": 0.8614854791927331,
+      "smd_before": -0.24719114233788836,
+      "smd_after": -0.05920581317928426
+     },
+     "chi1_circvar": {
+      "target_mean": 0.2036100576321284,
+      "all_other_mean": 0.25758614093065263,
+      "matched_control_mean": 0.33629027009010315,
+      "smd_before": -0.26352987786670284,
+      "smd_after": -0.6477906147987262
+     },
+     "chi3_circvar_mean": {
+      "target_mean": 0.4697407682736715,
+      "all_other_mean": 0.5852075070142746,
+      "matched_control_mean": 0.5615187784036001,
+      "smd_before": -0.41805534237248054,
+      "smd_after": -0.33228865615860975
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 4,
+    "n_matched": 4,
+    "n_same_protein_exact_resname": 4,
+    "n_unique_controls": 4,
+    "mean_paired_diff": -0.09352530539035797,
+    "paired_bootstrap_ci95": [
+     -0.29447274406750995,
+     0.07683829963207245
+    ],
+    "median_paired_diff": -0.06294147173563641,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7201452437483709,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.7738879732746304,
+      "smd_before": -0.0937221018275165,
+      "smd_after": -0.05946243685027237
+     },
+     "chi3_circvar_mean": {
+      "target_mean": 0.4697407682736715,
+      "all_other_mean": 0.5852075070142746,
+      "matched_control_mean": 0.5632660736640295,
+      "smd_before": -0.41805534237248054,
+      "smd_after": -0.33861485993202384
+     }
+    }
+   }
+  },
+  "ENS_only__chi3_occ_entropy_mean": {
+   "primary_NN4": {
+    "n_targets": 4,
+    "n_matched": 4,
+    "n_same_protein_exact_resname": 4,
+    "n_unique_controls": 4,
+    "mean_paired_diff": -0.15007062926725412,
+    "paired_bootstrap_ci95": [
+     -0.2699178827593198,
+     -0.04751501221014626
+    ],
+    "median_paired_diff": -0.12494103573205972,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7201452437483709,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.703185219609892,
+      "smd_before": -0.0937221018275165,
+      "smd_after": 0.018765038047065176
+     },
+     "rsa_median": {
+      "target_mean": 0.37451847490094814,
+      "all_other_mean": 0.40632542623837364,
+      "matched_control_mean": 0.4073913134147038,
+      "smd_before": -0.1371627219131396,
+      "smd_after": -0.1417592009911495
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.8211362673098872,
+      "all_other_mean": 0.9895989104552736,
+      "matched_control_mean": 0.8614854791927331,
+      "smd_before": -0.24719114233788836,
+      "smd_after": -0.05920581317928426
+     },
+     "chi1_circvar": {
+      "target_mean": 0.2036100576321284,
+      "all_other_mean": 0.25758614093065263,
+      "matched_control_mean": 0.33629027009010315,
+      "smd_before": -0.26352987786670284,
+      "smd_after": -0.6477906147987262
+     },
+     "chi3_occ_entropy_mean": {
+      "target_mean": 0.5861781890853952,
+      "all_other_mean": 0.7487701832078819,
+      "matched_control_mean": 0.7362488183526493,
+      "smd_before": -0.6896596875260073,
+      "smd_after": -0.6365483358874179
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 4,
+    "n_matched": 4,
+    "n_same_protein_exact_resname": 4,
+    "n_unique_controls": 4,
+    "mean_paired_diff": -0.14521725525400997,
+    "paired_bootstrap_ci95": [
+     -0.2699178827593198,
+     -0.03780826418365796
+    ],
+    "median_paired_diff": -0.12494103573205972,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7201452437483709,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.7738879732746304,
+      "smd_before": -0.0937221018275165,
+      "smd_after": -0.05946243685027237
+     },
+     "chi3_occ_entropy_mean": {
+      "target_mean": 0.5861781890853952,
+      "all_other_mean": 0.7487701832078819,
+      "matched_control_mean": 0.7313954443394052,
+      "smd_before": -0.6896596875260073,
+      "smd_after": -0.6159619815377736
+     }
+    }
+   }
+  },
+  "SLAE_only__chi2_circvar_mean": {
+   "primary_NN4": {
+    "n_targets": 15,
+    "n_matched": 15,
+    "n_same_protein_exact_resname": 15,
+    "n_unique_controls": 15,
+    "mean_paired_diff": 0.16207470364040805,
+    "paired_bootstrap_ci95": [
+     0.051184026731385154,
+     0.27769488076368964
+    ],
+    "median_paired_diff": 0.10254015525182089,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7927331158872546,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.567722939463278,
+      "smd_before": 0.3856898372325882,
+      "smd_after": 0.280652851627651
+     },
+     "rsa_median": {
+      "target_mean": 0.42598509555555725,
+      "all_other_mean": 0.3230852244668939,
+      "matched_control_mean": 0.42710255604443437,
+      "smd_before": 0.4099301737080638,
+      "smd_after": -0.004451713762815037
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.9151286384278968,
+      "all_other_mean": 0.8941583560306768,
+      "matched_control_mean": 0.9341469350640365,
+      "smd_before": 0.037619965567298644,
+      "smd_after": -0.03411817023003436
+     },
+     "chi1_circvar": {
+      "target_mean": 0.1880841917461819,
+      "all_other_mean": 0.17788025808795063,
+      "matched_control_mean": 0.18480737076865303,
+      "smd_before": 0.05517089282980763,
+      "smd_after": 0.01771720054528932
+     },
+     "chi2_circvar_mean": {
+      "target_mean": 0.43952773412068685,
+      "all_other_mean": 0.3168448894112198,
+      "matched_control_mean": 0.27745303048027886,
+      "smd_before": 0.44223656241264925,
+      "smd_after": 0.5842329460302444
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 15,
+    "n_matched": 15,
+    "n_same_protein_exact_resname": 15,
+    "n_unique_controls": 15,
+    "mean_paired_diff": 0.16028028196758698,
+    "paired_bootstrap_ci95": [
+     0.04691357145706815,
+     0.27718921277258124
+    ],
+    "median_paired_diff": 0.16378458340962732,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7927331158872546,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.561152683815535,
+      "smd_before": 0.3856898372325882,
+      "smd_after": 0.2888478631278742
+     },
+     "chi2_circvar_mean": {
+      "target_mean": 0.43952773412068685,
+      "all_other_mean": 0.3168448894112198,
+      "matched_control_mean": 0.2792474521530999,
+      "smd_before": 0.44223656241264925,
+      "smd_after": 0.5777645691843505
+     }
+    }
+   }
+  },
+  "SLAE_only__chi2_occ_entropy_mean": {
+   "primary_NN4": {
+    "n_targets": 15,
+    "n_matched": 15,
+    "n_same_protein_exact_resname": 15,
+    "n_unique_controls": 15,
+    "mean_paired_diff": 0.16863433872208508,
+    "paired_bootstrap_ci95": [
+     0.05314268940646237,
+     0.2924601936601596
+    ],
+    "median_paired_diff": 0.189411127617376,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7927331158872546,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.567722939463278,
+      "smd_before": 0.3856898372325882,
+      "smd_after": 0.280652851627651
+     },
+     "rsa_median": {
+      "target_mean": 0.42598509555555725,
+      "all_other_mean": 0.3230852244668939,
+      "matched_control_mean": 0.42710255604443437,
+      "smd_before": 0.4099301737080638,
+      "smd_after": -0.004451713762815037
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.9151286384278968,
+      "all_other_mean": 0.8941583560306768,
+      "matched_control_mean": 0.9341469350640365,
+      "smd_before": 0.037619965567298644,
+      "smd_after": -0.03411817023003436
+     },
+     "chi1_circvar": {
+      "target_mean": 0.1880841917461819,
+      "all_other_mean": 0.17788025808795063,
+      "matched_control_mean": 0.18480737076865303,
+      "smd_before": 0.05517089282980763,
+      "smd_after": 0.01771720054528932
+     },
+     "chi2_occ_entropy_mean": {
+      "target_mean": 0.609799069314736,
+      "all_other_mean": 0.4845272586071784,
+      "matched_control_mean": 0.44116473059265104,
+      "smd_before": 0.42493383338487895,
+      "smd_after": 0.5720236307654532
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 15,
+    "n_matched": 15,
+    "n_same_protein_exact_resname": 15,
+    "n_unique_controls": 15,
+    "mean_paired_diff": 0.16716974659994907,
+    "paired_bootstrap_ci95": [
+     0.01445308437796576,
+     0.3240620403717959
+    ],
+    "median_paired_diff": 0.024615334878310136,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.7927331158872546,
+      "all_other_mean": 1.4835107516129085,
+      "matched_control_mean": 1.561152683815535,
+      "smd_before": 0.3856898372325882,
+      "smd_after": 0.2888478631278742
+     },
+     "chi2_occ_entropy_mean": {
+      "target_mean": 0.609799069314736,
+      "all_other_mean": 0.4845272586071784,
+      "matched_control_mean": 0.4426293227147871,
+      "smd_before": 0.42493383338487895,
+      "smd_after": 0.5670555957279663
+     }
+    }
+   }
+  },
+  "SLAE_only__chi3_circvar_mean": {
+   "primary_NN4": {
+    "n_targets": 9,
+    "n_matched": 9,
+    "n_same_protein_exact_resname": 9,
+    "n_unique_controls": 9,
+    "mean_paired_diff": 0.03913241624832155,
+    "paired_bootstrap_ci95": [
+     -0.17854386325235724,
+     0.2832867864657328
+    ],
+    "median_paired_diff": -0.008460323015848759,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.9380801141292388,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.701702469965332,
+      "smd_before": 0.14740704404444185,
+      "smd_after": 0.26153473898352453
+     },
+     "rsa_median": {
+      "target_mean": 0.44879541986246113,
+      "all_other_mean": 0.40632542623837364,
+      "matched_control_mean": 0.4455682223995701,
+      "smd_before": 0.18314549745165962,
+      "smd_after": 0.013916806532805517
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.8712328149228006,
+      "all_other_mean": 0.9895989104552736,
+      "matched_control_mean": 0.949617025942158,
+      "smd_before": -0.17368272171472773,
+      "smd_after": -0.1150159008630021
+     },
+     "chi1_circvar": {
+      "target_mean": 0.2105409922423186,
+      "all_other_mean": 0.25758614093065263,
+      "matched_control_mean": 0.2113601918573733,
+      "smd_before": -0.2296906616860159,
+      "smd_after": -0.0039996154094737
+     },
+     "chi3_circvar_mean": {
+      "target_mean": 0.7220406576439187,
+      "all_other_mean": 0.5852075070142746,
+      "matched_control_mean": 0.682908241395597,
+      "smd_before": 0.49541391969933346,
+      "smd_after": 0.1416816292811933
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 9,
+    "n_matched": 9,
+    "n_same_protein_exact_resname": 9,
+    "n_unique_controls": 9,
+    "mean_paired_diff": 0.020337250497606082,
+    "paired_bootstrap_ci95": [
+     -0.21682067712148026,
+     0.2733940793408286
+    ],
+    "median_paired_diff": 0.0005220572153727954,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.9380801141292388,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.607202895498271,
+      "smd_before": 0.14740704404444185,
+      "smd_after": 0.36609167214747207
+     },
+     "chi3_circvar_mean": {
+      "target_mean": 0.7220406576439187,
+      "all_other_mean": 0.5852075070142746,
+      "matched_control_mean": 0.7017034071463125,
+      "smd_before": 0.49541391969933346,
+      "smd_after": 0.07363242707314757
+     }
+    }
+   }
+  },
+  "SLAE_only__chi3_occ_entropy_mean": {
+   "primary_NN4": {
+    "n_targets": 9,
+    "n_matched": 9,
+    "n_same_protein_exact_resname": 9,
+    "n_unique_controls": 9,
+    "mean_paired_diff": 0.06210687194851691,
+    "paired_bootstrap_ci95": [
+     -0.09921071558879568,
+     0.2659931453985798
+    ],
+    "median_paired_diff": -0.023749882042762405,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.9380801141292388,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.701702469965332,
+      "smd_before": 0.14740704404444185,
+      "smd_after": 0.26153473898352453
+     },
+     "rsa_median": {
+      "target_mean": 0.44879541986246113,
+      "all_other_mean": 0.40632542623837364,
+      "matched_control_mean": 0.4455682223995701,
+      "smd_before": 0.18314549745165962,
+      "smd_after": 0.013916806532805517
+     },
+     "CA_RMSF_A": {
+      "target_mean": 0.8712328149228006,
+      "all_other_mean": 0.9895989104552736,
+      "matched_control_mean": 0.949617025942158,
+      "smd_before": -0.17368272171472773,
+      "smd_after": -0.1150159008630021
+     },
+     "chi1_circvar": {
+      "target_mean": 0.2105409922423186,
+      "all_other_mean": 0.25758614093065263,
+      "matched_control_mean": 0.2113601918573733,
+      "smd_before": -0.2296906616860159,
+      "smd_after": -0.0039996154094737
+     },
+     "chi3_occ_entropy_mean": {
+      "target_mean": 0.8594976103658011,
+      "all_other_mean": 0.7487701832078819,
+      "matched_control_mean": 0.7973907384172841,
+      "smd_before": 0.46966791462537316,
+      "smd_after": 0.26343613123389403
+     }
+    }
+   },
+   "tight_sidechain_only": {
+    "n_targets": 9,
+    "n_matched": 9,
+    "n_same_protein_exact_resname": 9,
+    "n_unique_controls": 9,
+    "mean_paired_diff": 0.04902212929823028,
+    "paired_bootstrap_ci95": [
+     -0.12897799598612728,
+     0.2548456415317976
+    ],
+    "median_paired_diff": 0.00931267705673422,
+    "balance": {
+     "sidechain_heavy_RMSF_A": {
+      "target_mean": 1.9380801141292388,
+      "all_other_mean": 1.8048521921338154,
+      "matched_control_mean": 1.607202895498271,
+      "smd_before": 0.14740704404444185,
+      "smd_after": 0.36609167214747207
+     },
+     "chi3_occ_entropy_mean": {
+      "target_mean": 0.8594976103658011,
+      "all_other_mean": 0.7487701832078819,
+      "matched_control_mean": 0.8104754810675708,
+      "smd_before": 0.46966791462537316,
+      "smd_after": 0.20793512347359308
+     }
+    }
+   }
+  }
+ }
+}
