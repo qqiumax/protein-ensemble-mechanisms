@@ -21,6 +21,7 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 | N9 | N8 refine：离散 token 不稳定本身与 raw 连续 ENSEMBITS latent divergence BW_z 强相关；控制 BW_z 后 token block 对 E/A/C/D 只加 ~2–4% in-sample R²，LOPO 对 A/C 无增益，残余 token 增量仅 RNase/2pu9 的 SLAE/共享残差小量 | Tier 0 解释性（round10 旧数据复核） | token 指标主要是同一连续 latent dispersion 的离散影子/读数，不是独立于连续信号的大块量化污染；C–SLAE 共享更可能反映 SLAE 也部分跟踪 ENS 连续 latent 异质性 | 同编码器、E 由 BW_z 构造，重叠非独立物理验证；残余 RNase/2pu9 token 增量可能是真 tokenization 敏感或同编码器噪声 | 能确认 token 耦合主要随连续 BW_z；不能证明连续 BW_z 是纯物理，也不能定残余 token 成分因果 |
 | N10 | 现有全部 raw 描述符（暴露/骨架-侧链迁移率/DSSP/集体 Cα 模/骨架 H-bond/polar/packing 接触/χ1–χ3）对 D 的解释都很弱；对 D 的最大单变量 |ρ|≈.17，核心 raw block in-sample R² .054、LOPO −.082；C 的核心 raw block R² .114、LOPO +.042 小正 | D 不是任何已测常规结构/迁移率/接触轴；更像表示特异敏感/噪声或尚未测到的物理模态；C 有弱 raw 迁移/暴露成分但远小于 BW_z/token | D 的真实物理模态可能未被这些一维代理捕捉；残差化/同编码器差异；扩展扭转 n98 in-sample高但LOPO强负=过拟合 | 能确认 D 不被现有 raw descriptors 强解释；不能判 D 是噪声还是未测物理量；不应继续在这些 393 残基上堆特征组合 |
 | N11 | 重建 ENSEMBITS 字面输入描述符：raw BW_z 主要随 replica 间相对 backbone frame 旋转/平移/邻居二面角分离（ρ .887/.863/.802）；在螺旋内 E 随 replica 间分离（ρ .586/.587/.509）远强于 replica 内波动（.007/.125）；ENS-only 螺旋残基 between-replica 几何显著更高而 within-replica rotation/translation 与其它螺旋无差；A/C 也被同一显式 ENS 输入几何预测，D 不被预测 | Tier 0 解释性（round16 旧骨架重建，n393 in-sample） | ENSEMBITS 的 helix-selective 信号主要是“各 replica 采用不同但内部持续的局部螺旋骨架邻域几何”（persistent between-replica geometry），而非螺旋整体更柔；C/A 共享至少部分对应显式 ENS 骨架邻域几何，可能反映真实共享构象几何成分 | 三 replica 同起点/同力场，persistent replica 差异可能是采样/力场 replica drift，不能当功能 substate；RNase 大 between 比值含全局松弛替代；ENS 输入是自身体系，高相关部分由 BW_z 定义/自编码，非独立物理验证；D 仍不解释 | 能确认 ENS 的 helix 尾部锚定在字面输入几何且为 between-replica 结构；不能判功能、因果、机制，需独立轨迹/力场复现 |
+| N12 | 近似 SLAE 输入的全原子外环境径向指纹（8Å、元素分辨 C/N/O/S、邻居残基集合）相对总 dispersion 主要随常规迁移率/暴露（与 CA RMSF .885、sidechain RMSF .829、RSA .826），与 A 仅 +.179；SLAE-only 非独特环境极端，coil 暴露极性 A–env 相关弱且非特异。但 replica-persistent all-atom 环境 between/within 比随 raw BW_z +.751、E +.523、C +.457、A +.234；coil 内 A–env_bw_ratio +.367（三酶均正但中等）。增量模型中 env block 对 A LOPO −.004→+.072，但显式 ENS 几何 block +.249 更强且合并后未再提升（+.206）；D/E 的 env block 均不泛化 | Tier 0 解释性（round17 旧轨迹近似，n393/模型n377） | 没有发现独立、特异的 SLAE-only 暴露极性化学环境轴；粗略环境相对波动 mostly 常规 mobility/exposure。存在共享的 replica-persistent all-atom 环境差异（与 ENS raw/共享一致），及 coil 内轻微 generic 环境关联。SLAE A 的稳健显式几何相关主要仍是 ENS 邻域 own-dihedral/translation | 径向指纹丢失方向/角度/自身侧链内部形状，不等于真实 SLAE embedding；可能漏掉 rotamer/directional化学环境；coil SLAE-only n11 underpowered；同轨迹非独立数据；| 是否定“简单元素径向环境总量解释 SLAE-only 尾”的强版本；不能否定 SLAE 对方向性/自身侧链几何敏感，需内部侧链形状/扰动探针再查 |
 
 ---
 
@@ -250,6 +251,25 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - **共享 C 的物理意义变得更实了一些：** SLAE A 与 shared C 也能被同一显式 ENS 骨架邻域几何预测（R² .316/.308，LOPO +.268/+.236），说明共享部分至少部分落在真实可描述的 backbone ensemble geometry 上，不只是同编码器 token 影子。但 A 同时追踪 within-replica translation/dihedral，且两分数来自同一轨迹，不能说明 SLAE 的机制或因果；只能支持“显式 backbone 几何共享成分”。
 - **D 再次分离：** 输入几何模型对 D R².048、LOPO−.015，说明 D 不是 ENS 一般 backbone 邻域 dispersion 轴；仍是未解的表示特异分歧/其他模态。
 - **下一步：** 执行 rank2 SLAE 8Å 全原子局部环境 dispersion，看 coil/暴露极性尾是否对应侧链/全原子环境 remodel，及与显式 ENS backbone geometry 的增量/重叠；之后在独立轨迹/力场或 held-out 上检验 between-replica helix geometry 是否复现。Tier0 explanatory，in-sample，无功能/机制声明。
+
+## N12. SLAE/coil 侧深挖第一批：近似 8Å 全原子外环境径向指纹——没有独立特异的暴露极性化学环境轴，但 replica-persistent 全原子环境差异与 ENS 共享（round 17）
+
+来源：`results/representation_deep_dive/sla_env_geometry_summary.md/.json`、`sla_env_geometry_metrics.csv`、`sla_env_geometry_with_canonical.csv`，脚本 `scripts/audit_slae_local_environment.py`。只用已有 ATLAS P100 重原子坐标；无新 MD/训练/外部数据；n393 in-sample，Tier0 explanatory。指纹定义：每残基每帧，元素类型 C/N/O/S 分辨的 8Å 内外部重原子径向密度（0.5Å triangular bins，own residue excluded），加邻 residue 接触集合；是物理输入近似，不是 SLAE 学习 embedding。
+
+**Observation**
+- `sla_env_rel_total` 主要像常规迁移率/暴露：与 raw CA RMSF +.885、raw sidechain RMSF +.829、RSA +.826；与 SLAE A 仅 **+.179**（raw sidechain RMSF +.172）。按 SS helix .265/strand .239/coil .331；但 SLAE-only mean .297 vs other .286 很小（both-high更高 .337）；charged vs non-charged coils mean A .001 vs .005 无差别。coil 内 A–rel_total +.086；coil+exposed+polar −.109。没有支持“SLAE-only 尾=简单暴露极性径向环境波动特别强”。
+- **但 replica-persistent 全原子环境差异与 ENS 共享：** `sla_env_bw_ratio`（env between/within）与 raw BW_z **+.751**、ENS E **+.523**、shared C **+.457**、SLAE A +.234、D +.228；absolute env between RMS 与 BW_z+.638/E+.475/C+.442/A+.252。说明各 replica 的全原子环境确实存在持久差异，且高 ENS divergent 位点也有全原子环境差异（同轨迹，不是独立数据）。
+- **Coil 内 A 轻度追踪 persistent env ratio，但无 exposed-polar/charged 特异性：** A–env_bw_ratio all +.234；coil +.367（n179）；coil+exposed+polar +.276（n81）；SLAE-only 19 +.377，其中 SLAE-only coil n11 +.464。分蛋白 coil：DHFR +.235、RNase +.585、2pu9 +.323 均正但中等；coil exposed polar 不高于所有 coil。n11 亚组 underpowered/posthoc。
+- **增量模型**（protein FE + CA RMSF + raw sidechain RMSF + RSA + DSSP H/E，n377，标准化 OLS/HC3，LOPO）：
+  - SLAE A：baseline R².050/LOPO−.004；+env .201/+.072；+ENS explicit geometry .325/**+.249**；+both .347/+.206（env 在 ENS几何上无额外跨蛋白增益）。
+  - shared C：baseline .024/−.010；+env .346/+.068；+ENSgeo .313/+.199；both .433/+.142（env 不超 ENSgeo）。
+  - raw logBW：baseline .397/+.086；+env .660/**+.547**；+ENSgeo .521/+.157；both .674/+.514（环境相对波动强预测 raw BW，但 E residual baseline添加 env R².348 LOPO−.029、ENSgeo .141/−.007、both .360/−.045，均不泛化）。D +env .129 LOPO−.079 不泛化。
+  - A 的 +both 全模型：ENS own-dihedral RMS β+.520 p1.2e-12、relative translation RMS +.287 p=.0013 稳健；env rel-total/C 系数大且反号宽 CI（collinear，不显著），没有独立 env 效应超过 ENS 显式骨架邻域几何。
+
+**What it means**
+- 对“SLAE 偏 coil/暴露侧链化学环境”的强版本，用这个粗略全原子径向环境指纹没有得到独立支持：环境相对变化 mostly 常规 mobility/exposure，SLAE-only 不是独特的环境极端，coil exposed-polar 无特异关联。因此不能把 SLAE-only 简单解释成暴露带电侧链 rotamer 化学环境波动。
+- 有意义的新线索是 **replica-persistent all-atom 环境差异与 ENS raw/shared 信号相合**（env_bw_ratio–BW .751，–E .523，–C .457），加上 coil 内 A 的轻度 generic 关联（+.367）。这更像各 replica 存在持续局部重排（backbone+packing/env 共同），shared C 可能部分反映这种真实跨模态的 replica-persistent geometry；仍不能排除共同起点/力场采样偏移，且同一轨迹非独立验证。
+- **Limits：**径向指纹丢失方向/角度/原子对几何和自身侧链内部 shape，也不是学习到的 SLAE embedding；因此不能否定 SLAE 对方向性侧链 rotamer/局部化学环境的敏感。要真正检验需更贴近 SLAE 输入的内部侧链 pair-distance/directional shape dispersion，或用归档 checkpoint 做侧链扰动探针（rank3）。当前已否定的只是“简单元素径向环境总量足以解释 SLAE-only 尾”的强版本。Tier0 explanatory，无新数据，无机制声明。
 
 ## 2. 旧数据能回答 vs 不能回答
 

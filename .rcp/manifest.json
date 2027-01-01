@@ -712,19 +712,67 @@
     "note": "strict JSON verified; deterministic CSV hash stable"
   },
   {
+    "path": "05-analysis/scripts/audit_slae_local_environment.py",
+    "sha256": "ef2aab8018dabed802f43e38111d33476ae559a6cc4c25f3f6d01b6a5dbda224",
+    "bytes": 22599,
+    "source": "round17 coil/side-chain deep dive: approximate SLAE-input-matched 8A heavy-atom external environment radial fingerprint dispersion vs SLAE A/ENS scores",
+    "added": "2027-01-02T00:23:04",
+    "note": "Tier0 explanatory old P100 only; deterministic; approximate radial proxy not actual embedding"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/audit_slae_local_environment.log",
+    "sha256": "a23e07a6e545c6075b4d530b24d8d9232b01a86fd015cafe9ce8447a76877e90",
+    "bytes": 563,
+    "source": "run log audit_slae_local_environment.py",
+    "added": "2027-01-02T00:23:04",
+    "note": "exit0 deterministic_csv True elapsed ~54s"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_env_geometry_metrics.csv",
+    "sha256": "0fb491c33de4a0fda3435f122fab6cdc45ea8952ffb940c1de183961e6960cbd",
+    "bytes": 103939,
+    "source": "round17 per-residue approximate all-atom external environment dispersion metrics n393",
+    "added": "2027-01-02T00:23:04",
+    "note": "old P100 heavy atoms only; no new MD/training/external data"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_env_geometry_with_canonical.csv",
+    "sha256": "f8a5d4fa6bd1b03dad1e07be5a6c381ef8df7c5b6cd5caed6b2c7bffe50d049a",
+    "bytes": 500357,
+    "source": "round17 env metrics merged with canonical residuals, DSSP, explicit ENS input geometry",
+    "added": "2027-01-02T00:23:05",
+    "note": "n393 one-to-one merge validated"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_env_geometry_summary.md",
+    "sha256": "5ce5bc8aacf72dcca655419b2417d699f1968676d7d9baaeb4d195626247c82a",
+    "bytes": 10526,
+    "source": "round17 SLAE/coil environment audit summary and interpretation",
+    "added": "2027-01-02T00:23:05",
+    "note": "Tier0 explanatory approximate radial fingerprint; no specific SLAE-only exposed-polar axis; replica-persistent env shared with ENS; limits"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/sla_env_geometry_summary.json",
+    "sha256": "ef677248eafdb903a5da576a47c93d50ee188266f7a2d32fb5e56c9e02a9f99b",
+    "bytes": 15533,
+    "source": "machine-readable round17 env audit summary",
+    "added": "2027-01-02T00:23:05",
+    "note": "strict JSON verified; deterministic CSV hash stable"
+  },
+  {
     "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "37049430688943269421b22c3e6ea16f58cc4a374941839b61ea5d6480560280",
-    "bytes": 46750,
-    "source": "old-data nuance map N1-N11 incl round16 explicit ENSEMBITS input geometry",
-    "added": "2027-01-02T00:15:28",
-    "note": "N11 added helix between-replica persistent geometry; updated meaning"
+    "sha256": "9175ddd101dba8a206e424057c85451d50d24e8df34aa8776d6f0c4804fcf0d3",
+    "bytes": 52589,
+    "source": "old-data nuance map N1-N12 incl round17 SLAE env audit",
+    "added": "2027-01-02T00:23:05",
+    "note": "N12 added; Tier0 explanatory"
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "70b91d2e1509e260a17a4f2fe77b881838f5e91a1630c5a52c11c780e7b5c54e",
-    "bytes": 15092,
-    "source": "unified concise English current synthesis incl round16 input-geometry result and next rank2",
-    "added": "2027-01-02T00:15:28",
-    "note": "updated current stable conclusion + completed deep-dive item + MD snapshot"
+    "sha256": "063228bafe90dddece6afe2338adad14a5b9425f8cf2e231089e19430d08175a",
+    "bytes": 16961,
+    "source": "unified concise English synthesis updated with round17 approximate environment audit result",
+    "added": "2027-01-02T00:23:06",
+    "note": "current report; milestone-only cadence"
   }
 ]

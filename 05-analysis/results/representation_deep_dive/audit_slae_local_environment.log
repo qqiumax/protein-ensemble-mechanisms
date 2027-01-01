@@ -1,0 +1,10 @@
+3dau_A R 1 P100 env fingerprints done elapsed=7.2s
+3dau_A R 2 P100 env fingerprints done elapsed=14.3s
+3dau_A R 3 P100 env fingerprints done elapsed=21.2s
+7rsa_A R 1 P100 env fingerprints done elapsed=26.9s
+7rsa_A R 2 P100 env fingerprints done elapsed=32.1s
+7rsa_A R 3 P100 env fingerprints done elapsed=37.3s
+2pu9_A R 1 P100 env fingerprints done elapsed=42.6s
+2pu9_A R 2 P100 env fingerprints done elapsed=47.1s
+2pu9_A R 3 P100 env fingerprints done elapsed=52.4s
+wrote sla_env_geometry_metrics.csv, with_canonical.csv, summary.md/json elapsed=54.4s
