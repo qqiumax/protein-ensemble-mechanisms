@@ -166,5 +166,13 @@
     "stage": "",
     "decision": "round9旧数据nuance复查：连续C=(E+A)/2(SD.824)与D=E−A(SD1.124)正交；连续C/D对二级结构线性中性，helix/coil是尾部选择；token block解释C R².169 LOPO+.089远多于D R².060 LOPO+.015；C部分是同编码器token/量化耦合，D相对token-independent但可能是模态互补信息或表示噪声，未证机制；Tier0解释性",
     "why": "用户偏好旧数据nuance意义、保持探索开放；此检查有判别力且只用修正canonical数据，无新试验/外部下载"
+  },
+  {
+    "at": "2027-01-02T00:01:47",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round10 token方向细化：离散token不稳定主要随raw连续ENS latent divergence BW_z(rho+.443)，控制BW_z后token block仅增约2-4% in-sample R2、LOPO对A/C无增益；残余token增量仅RNase/2pu9 SLAE/C小量，DHFR无。C的token耦合主要是连续latent dispersion的离散影子而非独立大块量化污染，但同编码器重叠仍非独立物理验证；D相对token-independent未解。Tier0解释性",
+    "why": "围绕N8的token耦合意义做有判别力旧数据复核；区分量化边界伪影vs连续离散化影子；只用修正canonical数据"
   }
 ]

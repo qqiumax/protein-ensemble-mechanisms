@@ -18,6 +18,7 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 | N6 | 选择性组的原始“新表型”大多被常规结构/组成/迁移率解释 | 对照分析为 Tier 0；结论较稳的阴性/降级 | ENS-only/SLAE-only 很大程度是结构空间的阈值尾部，而非两个独立新物理类别 | 残余弱信号可能需前瞻匹配/扰动；带电富集可能是真实化学塑性基础也可能偶然（未校正） | 能排除多数强主张；不能证明完全没有弱增量，需前瞻设计 |
 | N7 | 已撤回/否决的线索（rDET 主信号、χ1 宽度、rotamer 转换率、DSSP 切换、极性网络/packing、ENS-only 骨架 H-bond 独立签名等） | 明确 withdrawn/not supported | 帮助界定解释边界，不得换名复活 | — | 已有修正数据/对照已否定其强表述 |
 | N8 | 连续 C=(E+A)/2 与 D=E−A 近似正交且方差不同；C 部分被 ENS 离散 token 不稳定解释，D 基本不被 token/常规结构解释；连续 C/D 与二级结构线性无关 | Tier 0 描述性/解释性（已修正旧数据复核，round9） | 共享轴 C 部分混入通用的 ENSEMBITS token/量化边界效应；分歧轴 D 才是相对 token-independent 的模型特异信息；四组是连续轴的尾部象限 | token 指标与 residual 同编码器、方向难分因果；D 的剩余可能只是噪声/表示特异结构敏感；单 checkpoint 无法拆分 | 能确认连续轴上 C 比 D 更 token-coupled、D 分辨率低但非 token-driven；不能证明 D 是真实物理信息 |
+| N9 | N8 refine：离散 token 不稳定本身与 raw 连续 ENSEMBITS latent divergence BW_z 强相关；控制 BW_z 后 token block 对 E/A/C/D 只加 ~2–4% in-sample R²，LOPO 对 A/C 无增益，残余 token 增量仅 RNase/2pu9 的 SLAE/共享残差小量 | Tier 0 解释性（round10 旧数据复核） | token 指标主要是同一连续 latent dispersion 的离散影子/读数，不是独立于连续信号的大块量化污染；C–SLAE 共享更可能反映 SLAE 也部分跟踪 ENS 连续 latent 异质性 | 同编码器、E 由 BW_z 构造，重叠非独立物理验证；残余 RNase/2pu9 token 增量可能是真 tokenization 敏感或同编码器噪声 | 能确认 token 耦合主要随连续 BW_z；不能证明连续 BW_z 是纯物理，也不能定残余 token 成分因果 |
 
 ---
 
@@ -194,6 +195,25 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - D（两模型分歧的对比轴）在旧数据里**几乎不被 ENS token divergence 解释（D–token 相关弱，全模型 CI 跨0；token block LOPO仅+.015），也不被常规结构（RSA/RMSF/DSSP）块强解释（combined LOPO负）**。它是更“token-independent / model-specific”的轴，可能携带互补模态信息（ENS 连续 latent 对骨架/CA 几何、SLAE 对高迁移侧链环境的不同敏感度），也可能只是表示特异噪声；D 标准差更大(1.124)说明模型特异性变异量大，但目前没有证据把它叫真实新物理信号。
 - 这给全项目的更精确框架：不是“Agreement = 真信号、Disagreement = 待开发机制”，而是 **C 是共享但部分量化耦合的轴；D 是正交的、相对不受 token 驱动但原因未明的模型分歧轴**。分级：底层共享连续残差相关仍为既有 Tier 1 **测量层**候选；这里的 token/结构解释都是 Tier 0 描述性复核，不升级为机制。
 
+## N9. Token 耦合的方向细化：离散 token 不稳定更像 raw 连续 latent divergence 的影子，而非独立的大块量化污染（round 10 旧数据复核）
+
+来源：`results/slae_panel/token_continuous_mediation.md/.json`，脚本 `scripts/token_continuous_mediation_audit.py`（只用修正 canonical 旧数据，无新试验/外部下载，Tier 0 解释性）。
+
+**Observation**
+- L0 full-token divergence 与 raw 连续 ENSEMBITS latent divergence **BW_z** 的 Spearman ρ=**+.443**（全 n=393）；与 E +.348、A +.272、C +.371、D +.088。与 raw 局部常规指标几乎无关（CA RMSF +.101、raw sidechain RMSF +.053、RSA −.095）——所以 token divergence 不是局部柔性的代理，而更像同一编码器连续 latent dispersion 的离散读数。
+- 分蛋白 L0div–BW_z：RNase A **+.609**、2pu9 **+.429**、DHFR **+.137**；与 C–token 耦合（+.548/+.481/+.182）的蛋白模式一致。DHFR 在 raw 连续层面和离散 token 层面都弱。
+- 以 protein FE 为基线，raw continuous BW_z 单独解释：E R²=.643（LOPO +.295）、C .470（LOPO +.211）、D .175（LOPO +.081）、A .109（LOPO +.045）。Token block 单独解释较少：E .187、C .178、A .089、D .053。
+- 在 BW_z 上再加整个 token block：E .643→.662（Δ+.019；LOPO +.295→+.309 Δ+.014）；A .109→.150（Δ+.041；LOPO +.045→+.033，反而更差）；C .470→.499（Δ+.029；LOPO +.211→+.206，无增益）；D .175→.207（Δ+.032；LOPO +.081→+.095 Δ+.014）。即 token 信息只增加约 2–4% in-sample R²，跨蛋白 LOPO 对 A/C 基本无增益。
+- 全模型标准化系数（BW_z+token block，n393）：BW_z 是主导预测子（对 E +.879、C +.725、D +.502、A +.316）。加 BW_z 后 E 的 token 系数基本消失（L0div +.042 p=.312；仅 L2div +.144 p=.0014 小量）；A 保留小残余 L0div +.176 p=.0051；C 保留 +.132 p=.0054；D token 系数方向不一致（L0div −.119 p=.065，L2div +.150 p=.025）。
+- 蛋白内加 token block 在 BW_z 之上的 adjusted ΔR²：E DHFR −.000/RNase +.014/2pu9 +.004；A −.016/+.057/+.073；C −.009/+.042/+.046；D −.008/+.020/+.018。残余 token 信息只在 RNase A/2pu9 的 SLAE/共享残差上出现小正增量，DHFR 为零或负。
+
+**Refined meaning（修正 N8 的“量化污染”措辞）**
+- 更准确：**token 不稳定的表观耦合主要是 raw 连续 latent dispersion 的离散影子**，而不是独立于连续信号的一大块量化伪影。因为 C 与 SLAE 残差都与 raw BW_z 正相关（C +.583、A +.254），离散 token 也会随之相关；这更像同一连续局部集合异质性在两种编码器输出层面的表现，而不是 token 单独污染了 C。
+- **仍不是纯物理证据**：BW_z、E 和离散 tokens 全来自同一 ENSEMBITS 编码器，E 还是从连续 BW_z 残差化来的；它们之间的高相关不能作为独立物理验证。可能的真实意义是：ENSEMBITS 连续 latent divergence 捕捉到某种局部集合异质性，SLAE 角向塑性也部分跟踪它；RNA/2pu9 还叠加小量 tokenization-sensitive 成分。物理本源仍未证。
+- **D 仍是相对 token-independent 的模型分歧轴**：D 与 token raw 相关弱（+.088），token 在 BW_z 之上 LOPO 仅 +.014，全模型无一致 token 方向；D 与 raw BW_z 的部分联系（R² .175、标准化 +.502）来自 D=E−A 且 E 由 BW_z 驱动，代数上可预期。D 的剩余方差仍需解释（互补模态信息 vs 表示噪声）。
+- **蛋白特异性加强**：DHFR 的 token 信息在 raw 连续 BW_z 之外几乎不贡献；RNase/2pu9 才有小残余 token 增量。三酶“Agreement”更稳妥的读法是 **测量层中等共享信号，由连续 latent dispersion 主导成分 + RNase/2pu9 少量 tokenization-sensitive 成分组成**，不是三个相同机制。
+- Tier 0 explanatory、in-sample、无新实验/外部下载；不升级为机制。因果方向（连续 latent vs token边界）在同编码器内不可由旧数据判定。
+
 ## 2. 旧数据能回答 vs 不能回答
 
 **能（已有统计支持）**
@@ -211,11 +231,12 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - DHFR 时间波是否独立复现（需完成新 MD frozen validation）。
 - ENSEMBITS/SLAE 预训练数据泄漏/折叠熟悉度对结果的定量影响（仅部分审计/无完整 SLAE overlap map）。
 - N8 中 token 不稳定与 C 的重叠方向/因果（同编码器，无法由旧数据分开）；D 的剩余方差是物理互补信号还是表示特异噪声。
+- N9 中 token 影子/残余 token 成分的因果方向（同编码器且 E 由 BW_z 构造）；只能确认重叠主要随连续 BW_z，不能把它当独立物理验证。
 
 ## 3. 建议的下一步（旧数据优先）
 
 1. **不再开新外部数据/大规模试验**；把本 memo 的 N1–N7 作为项目总解读基线，所有未来稿/汇报按此表述分级。
-2. **如果还要动旧数据**：只做能区分上述替代解释的有界复核。N8 已把连续 C/D 与结构/token 的关系定量化：结果进一步说明 C 部分 token-coupled、D token-independent 但弱可解释；后续若要继续，可围绕 D 的剩余方差是否对应已知结构模态/替代表示，或等待新数据/替代 checkpoint，而不是继续堆 p 值。
+2. **如果还要动旧数据**：只做能区分上述替代解释的有界复核。N8 已把连续 C/D 与结构/token 的关系定量化；N9 进一步说明 token 耦合主要是 raw 连续 BW_z 的影子、token block 在 BW_z 之上增量很小且仅 RNase/2pu9 有残余。下一步若要继续，可围绕 D 的剩余方差是否对应可识别的模态/替代表示，或写方法学/结果叙事；而不是继续堆 p 值或重复 token 相关。
 3. **等 DHFR 独立 MD 完成**：只按冻结 `dhfr_time_envelopes_v1` 规则跑完整轨迹；单 seed 不够，未完成绝不算验证。MD 的结果无论正负都会直接更新 N4/结论层级。
 4. 写作口径：主结论=测量层 moderate shared continuous residual + 表示/结构模态差异的描述；机制、功能、微环境 priming 暂全部留在 Tier 0/待验证或 withdrawn。
 
