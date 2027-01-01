@@ -664,11 +664,19 @@
     "note": "no new experiments/data; internal not submission-ready; working title/summary/R1-R6/discussion/figures/guardrails"
   },
   {
+    "path": "05-analysis/nuance_methods_claim_evidence_map.md",
+    "sha256": "0d37a821ac91dc35480a8f9ee38a95af40818816d61c6791f7e618f14d030d94",
+    "bytes": 14338,
+    "source": "round13 internal writing companion: terminology ledger, Methods skeleton, claim-evidence map, assumptions, pre-submission checklist from corrected old-data synthesis",
+    "added": "2027-01-02T00:06:50",
+    "note": "internal not submission-ready; no new experiments/analyses/citations; uses academic-writing core stance"
+  },
+  {
     "path": "CONCISE_REPORT.md",
-    "sha256": "4d862c43c3a1dd57f310c21723ec8d058261bac0c1b59f48bd1451379281f388",
-    "bytes": 20068,
-    "source": "concise status report corrected canonical incl round12 narrative draft pointer",
-    "added": "2027-01-02T00:05:30",
-    "note": "round12 header/summary updated"
+    "sha256": "c5a918e4c7116d98c5213b8849a4e6434c47eeb370b567538d409181a8ed010f",
+    "bytes": 20323,
+    "source": "concise status report corrected canonical incl round13 methods/evidence companion pointer",
+    "added": "2027-01-02T00:06:50",
+    "note": "round13 header updated"
   }
 ]

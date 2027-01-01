@@ -190,5 +190,13 @@
     "stage": "",
     "decision": "round12转向写作沉淀：将N1-N10整合为内部Results/Discussion英文叙事草稿（非投稿稿），主结论=中等测量层共享连续残差+结构表示差异+token-shadow+D未解；不再在这393残基堆特征；后续按用户反馈润色/补方法或等独立MD/新证据",
     "why": "N8-N10旧数据解读已相对充分；objective包含methods/writing方向；写作沉淀比继续钓鱼更有价值"
+  },
+  {
+    "at": "2027-01-02T00:06:51",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round13写作沉淀继续：补Methods骨架+术语表+claim-evidence map，明确哪些supported(Tier1测量层/Tier0描述)/哪些needs evidence(DHFR独立MD、D物理性质、文献定位)；不新增数据/分析/引用；下一步待用户反馈或独立证据",
+    "why": "旧数据解读和叙事稿已有；方法/证据对应表是把结论变得可复核、可写作且不过度声明的低风险高价值工作"
   }
 ]
