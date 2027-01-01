@@ -270,5 +270,13 @@
     "source": "CPU raw sidechain/all-heavy-atom RMSF per residue, original ATLAS full trajectories",
     "added": "2027-01-01T21:21:54",
     "note": ""
+  },
+  {
+    "path": "05-analysis/research_directions_shortlist.md",
+    "sha256": "d757cee0c8211149a101e750bd0859cdda0c1a20966b683b2eb4371ca1f680dd",
+    "bytes": 8026,
+    "source": "short list of all current research directions after GPT review; only disagreement/decoupling suggestions adopted per user",
+    "added": "2027-01-01T21:25:48",
+    "note": ""
   }
 ]

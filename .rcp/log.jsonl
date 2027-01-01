@@ -153,5 +153,10 @@
     "at": "2027-01-01T21:23:20",
     "stage": "S4",
     "msg": "Temporal disagreement Tier0: mean|D_t|.93-.96, ~40% window-residue >1sd. Persistent ENS/SLAE dominance plentiful. DHFR Gly121 SLAE-dominant14/17 strong early;Glu120 early SLAE then ENS-dominant from window9;Asn23/Asn37/Leu24/His124 switches. Hypothesis backbone-geometry vs sidechain-chemistry temporal handoff, not mechanism; overlaps3 replicas."
+  },
+  {
+    "at": "2027-01-01T21:25:49",
+    "stage": "S4",
+    "msg": "Read08-review/GPT-1-1.md. Adopted only disagreement suggestions: backbone-microenvironment decoupling C=(E+A)/2,D=E-A; four descriptive states; physical observables chi2/Hbonds/sidechain contacts for SLAE-dominant and dihedral/contacts/secondary structure/neighbor geometry for ENS-dominant; temporal lead-lag cross-correlation and exploratory predictive local rearrangement. Ignored GPT audit items B/W decomposition, blocked splits etc per user. Wrote research_directions_shortlist.md with all directions and how-to."
   }
 ]
