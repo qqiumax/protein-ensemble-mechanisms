@@ -373,5 +373,10 @@
     "at": "2027-01-02T01:02:50",
     "stage": "S4",
     "msg": "Re-registered run_frozen_dhfr_validation.py after transparent implementation bugfix; rcp check back0. Frozen rules untouched."
+  },
+  {
+    "at": "2027-01-02T01:03:47",
+    "stage": "S4",
+    "msg": "Round30 overnight exploratory raw correlates saved/registered. Discovery hints E residual waves differ from SLAE A mobility/drift; no confirmatory claim. MD79.2ns at01:03:32 done absent."
   }
 ]

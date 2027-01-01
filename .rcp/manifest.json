@@ -1046,5 +1046,45 @@
     "source": "frozen DHFR validator implementation bugfix 2027-01-02 round29: torsion atom-index mapping and terminal undefined NaN handling; frozen predictions/regions/windows/thresholds unchanged",
     "added": "2027-01-02T01:02:49",
     "note": "formal scoring still requires completed done.json triples; implementation unit-tested on discovery raw P100"
+  },
+  {
+    "path": "05-analysis/scripts/explore_dhfr_timewave_raw_correlates.py",
+    "sha256": "95b824c3b36a8e02f491b41c4f175b32c96e7861b30b035deb5687179aafc3ad",
+    "bytes": 7037,
+    "source": "round30 overnight exploratory concurrent raw correlates of discovery DHFR temporal waves",
+    "added": "2027-01-02T01:03:45",
+    "note": "Tier0 discovery-only n17 overlapping windows; no independent validation/mechanism"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_timewave_raw_correlates_discovery_windows.csv",
+    "sha256": "a37561da0436d27fc47d8b275883aee640f24271cce96f913d4e546b4d9616f9",
+    "bytes": 13748,
+    "source": "round30 merged raw regional window features and DHFR model residual region waves",
+    "added": "2027-01-02T01:03:46",
+    "note": "51 rows=17windows×3regions descriptive"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_timewave_raw_correlates_discovery_summary.md",
+    "sha256": "eb57586f75e517be7b2a82d7c016f08c283c5517d57aaa20ff2925545b3ea689",
+    "bytes": 4000,
+    "source": "round30 exploratory raw correlate summary/interpretation",
+    "added": "2027-01-02T01:03:46",
+    "note": "discovery-only hints; not confirmatory"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_timewave_raw_correlates_discovery_summary.json",
+    "sha256": "58856ea37448c9a30c82ccb5fe4004192f9375dfd1940354777d096dbf4d40a8",
+    "bytes": 5757,
+    "source": "machine-readable round30 raw correlates summary",
+    "added": "2027-01-02T01:03:46",
+    "note": "deterministic"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_timewave_raw_correlates_discovery.log",
+    "sha256": "c373c0057585a30cf0e4343871d5085da85e286f8542142ac1d95a871f5a7b57",
+    "bytes": 53,
+    "source": "run log explore_dhfr_timewave_raw_correlates.py",
+    "added": "2027-01-02T01:03:46",
+    "note": "exit0"
   }
 ]
