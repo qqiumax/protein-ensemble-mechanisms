@@ -102,5 +102,21 @@
     "source": "ledger updated after RNase A verified download/extraction",
     "added": "2027-01-01T14:11:22",
     "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/3dau_A_R2__P100__autoencoder.provenance.json",
+    "sha256": "6f4361b7a86f911e680aae9cfffe56ae07757eeba3a38d8b890cfb10c2c61dbc",
+    "bytes": 494,
+    "source": "SLAE base checkpoint P100 extraction R2",
+    "added": "2027-01-01T14:44:02",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/3dau_A_R3__P100__autoencoder.provenance.json",
+    "sha256": "c07f6dafb44265c22ef3f4b83277399bde51cb75dfe5c2fc970983c45ca14999",
+    "bytes": 493,
+    "source": "SLAE base checkpoint P100 extraction R3",
+    "added": "2027-01-01T14:44:02",
+    "note": ""
   }
 ]

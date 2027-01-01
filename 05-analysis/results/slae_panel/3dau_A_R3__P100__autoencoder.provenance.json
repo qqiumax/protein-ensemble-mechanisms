@@ -1,0 +1,18 @@
+{
+  "chain": "3dau_A",
+  "replica": 3,
+  "checkpoint": "autoencoder.ckpt",
+  "frames": 100,
+  "shape": [
+    100,
+    159,
+    128
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.7.1+cu118",
+  "median_encode_s": 4.420650601387024,
+  "max_peak_allocated_GB": 3.943119872,
+  "elapsed_s": 459.6627538204193,
+  "npz": "D:\\workspace\\research\\protein-ensemble-mechanisms\\05-analysis\\results\\slae_panel\\3dau_A_R3__P100__autoencoder.npz"
+}

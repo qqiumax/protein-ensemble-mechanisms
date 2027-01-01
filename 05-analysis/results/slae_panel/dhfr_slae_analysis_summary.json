@@ -1,0 +1,160 @@
+{
+  "n": 159,
+  "slae_angular_residual_model_R2": 0.6131210805599427,
+  "coefficients_logRMSF_chi1_haschi1_RSA": [
+    1.1436265759355861,
+    -1.7807434521944394,
+    0.9271595237029923,
+    -0.14102532743098606
+  ],
+  "spearman": {
+    "slae_disp": {
+      "BW_z": 0.27174886553618344,
+      "resid_z": 0.15812932887508957,
+      "CA_RMSF_A": 0.3311828278003344,
+      "chi1_zero_filled": -0.2804872825916377,
+      "rsa_median": -0.07264340708775485
+    },
+    "slae_relative_disp": {
+      "BW_z": 0.47446560783377123,
+      "resid_z": 0.1652585383329353,
+      "CA_RMSF_A": 0.7613744924767137,
+      "chi1_zero_filled": -0.15029136319545594,
+      "rsa_median": 0.5583558803372549
+    },
+    "slae_angular_disp": {
+      "BW_z": 0.4744685932648675,
+      "resid_z": 0.16930379746835442,
+      "CA_RMSF_A": 0.7512628373537139,
+      "chi1_zero_filled": -0.14746874557472517,
+      "rsa_median": 0.5525804130098152
+    },
+    "slae_radial_cv": {
+      "BW_z": 0.3859207069500836,
+      "resid_z": 0.12196381657511346,
+      "CA_RMSF_A": 0.6706114162885121,
+      "chi1_zero_filled": -0.13143713561376696,
+      "rsa_median": 0.43452890547404105
+    },
+    "slae_angular_resid_z": {
+      "BW_z": 0.2887479101982326,
+      "resid_z": 0.32141449725340343,
+      "CA_RMSF_A": 0.05350489610699786,
+      "chi1_zero_filled": -0.0058015365429351755,
+      "rsa_median": 0.08155962997397792
+    }
+  },
+  "slae_angular_disp_replica_pairwise_rho": [
+    0.9268002149510389,
+    0.9230236446142822,
+    0.9135628134702651
+  ],
+  "top_slae_angular_resid": [
+    {
+      "resid": 121,
+      "resname": "GLY",
+      "slae_angular_resid_z": 2.5682961618052365,
+      "resid_z": 0.985902623684008,
+      "CA_RMSF_A": 1.6069874321012672,
+      "rsa_median": 0.28263961657499653
+    },
+    {
+      "resid": 150,
+      "resname": "SER",
+      "slae_angular_resid_z": 2.2222454498065507,
+      "resid_z": 0.5515299701057775,
+      "CA_RMSF_A": 0.68528049298664,
+      "rsa_median": 0.20892332753827494
+    },
+    {
+      "resid": 143,
+      "resname": "ALA",
+      "slae_angular_resid_z": 1.9735578235061466,
+      "resid_z": 1.056906004868376,
+      "CA_RMSF_A": 1.187725564523708,
+      "rsa_median": 0.38885207262458116
+    },
+    {
+      "resid": 149,
+      "resname": "HIS",
+      "slae_angular_resid_z": 1.7184707456183421,
+      "resid_z": 0.3339121494459122,
+      "CA_RMSF_A": 1.126550416606986,
+      "rsa_median": 0.2899529195967175
+    },
+    {
+      "resid": 23,
+      "resname": "ASN",
+      "slae_angular_resid_z": 1.625974148632685,
+      "resid_z": 1.2059477697598093,
+      "CA_RMSF_A": 1.2718018633809978,
+      "rsa_median": 0.6169489347017728
+    },
+    {
+      "resid": 123,
+      "resname": "THR",
+      "slae_angular_resid_z": 1.6144998561849624,
+      "resid_z": 0.9949047769943508,
+      "CA_RMSF_A": 0.9908430045858667,
+      "rsa_median": 0.3206846769465957
+    },
+    {
+      "resid": 7,
+      "resname": "ALA",
+      "slae_angular_resid_z": 1.5633569332857777,
+      "resid_z": 0.9572666638497057,
+      "CA_RMSF_A": 0.4418387905007832,
+      "rsa_median": 0.19988844376201778
+    },
+    {
+      "resid": 148,
+      "resname": "SER",
+      "slae_angular_resid_z": 1.5530754341852198,
+      "resid_z": 0.7733271876816435,
+      "CA_RMSF_A": 2.3415964906560003,
+      "rsa_median": 0.4631136986517137
+    },
+    {
+      "resid": 144,
+      "resname": "ASP",
+      "slae_angular_resid_z": 1.5375963923131746,
+      "resid_z": 1.1872545029039354,
+      "CA_RMSF_A": 1.8281382694638255,
+      "rsa_median": 0.4550415658374318
+    },
+    {
+      "resid": 1,
+      "resname": "MET",
+      "slae_angular_resid_z": 1.5017386974224862,
+      "resid_z": 1.0759971770350094,
+      "CA_RMSF_A": 0.7277003634254801,
+      "rsa_median": 0.4391058002199446
+    },
+    {
+      "resid": 157,
+      "resname": "GLU",
+      "slae_angular_resid_z": 1.4597942389118235,
+      "resid_z": 0.11681239660195886,
+      "CA_RMSF_A": 0.4605296104437135,
+      "rsa_median": 0.24739807995623717
+    },
+    {
+      "resid": 25,
+      "resname": "PRO",
+      "slae_angular_resid_z": 1.405787960796299,
+      "resid_z": 0.6276400364707491,
+      "CA_RMSF_A": 0.8962600658328803,
+      "rsa_median": 0.4646147042200501
+    }
+  ],
+  "rdet_Glu80": [
+    {
+      "resid": 80,
+      "resname": "GLU",
+      "slae_angular_disp": 0.014362389069487983,
+      "slae_angular_resid_z": 0.16755283626609246,
+      "BW_z": 1.7332623490954289,
+      "resid_z": 0.4473903338446737
+    }
+  ]
+}

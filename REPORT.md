@@ -10,6 +10,7 @@
 - A smoother candidate emerged: replica divergence of the **pre-quantization 128-D ENSEMBITS latent**, `BW_z`. It is only weakly-to-moderately correlated with local flexibility/chemistry and retains a large residual component beyond conventional covariates.
 - On the first newly downloaded independent enzyme, E. coli DHFR, strict L0 rDET was extremely sparse (1/159) and did not coincide with high continuous divergence. Time-resolved `BW_z` residual revealed sequential envelopes over known dynamic loop regions (Met20-end, FG-core, C-terminal 142–150). These envelopes were robust to window length, overlapping windows and random-split seeds, but remain a single-protein Tier 0 lead.
 - The second new enzyme, bovine pancreatic RNase A (`7rsa_A`, 124 aa), strongly reproduced the discrete-rDET ↔ continuous-residual association (15/124 strict L0 rDET; residual z p≈8.7×10⁻⁵, Cliff's δ≈0.60). In contrast to DHFR, its protein-wide median `BW_z` increased progressively across windows, defining a second temporal regime rather than DHFR-like localized waves.
+- We also completed new SLAE P100 embeddings for all three DHFR replicas. SLAE angular-plasticity residuals correlated moderately with ENSEMBITS latent residuals across residues (Spearman ≈+0.32) and concentrated on the same Met20-end, FG-core and C-terminal regions. Time-resolved residual coupling strengthened from ≈+0.04 in the first window to ≈+0.37 around 56–65 ns, while the two readouts retained distinct temporal profiles. This is exploratory Tier 0 evidence that two independently pretrained representations see partially shared, partially complementary local plasticity.
 
 ## 2. Data analyzed
 
@@ -115,6 +116,17 @@ These regions overlap those highlighted in DHFR dynamics literature (Met20 activ
 ### 4.6 A contrasting temporal regime in the two flexible inherited proteins
 
 The same 20 ns sliding-window pipeline on `1utg_A` and `4xo1_A` did not produce stable global scales with localized wave envelopes. Their whole-protein median `BW_z` increased progressively over time (`1utg_A`: ~1.49 at window 1 to ~3.2 at windows 15–17; `4xo1_A`: ~1.65 to ~3.5), and residue rankings were highly persistent between adjacent windows (mean adjacent Spearman ~0.82–0.85) with the same top residues recurring. This suggests a different regime—global non-stationary conformational divergence/drift in highly flexible proteins—versus DHFR's stable median scale with localized loop-region time waves. It is an exploratory contrast, but it shows that a high `BW_z(r;τ)` must be interpreted together with the protein-wide temporal baseline and rank persistence, not as an automatic local switch.
+
+### 4.7 New SLAE embeddings on DHFR: shared and complementary residual information
+
+We encoded all 100 P100 frames for DHFR R1–R3 with the released SLAE base checkpoint `autoencoder.ckpt`. Each replica produced `(100,159,128)` finite residue embeddings. Encoding took 413/338/460 s for R1/R2/R3 (median 4.2/3.1/4.4 s per frame; peak allocated GPU memory 3.74–3.95 GB).
+
+- SLAE angular plasticity was highly reproducible across independent replicas (pairwise Spearman 0.927/0.923/0.914).
+- Raw angular plasticity correlated strongly with Cα RMSF (ρ≈0.751) and RSA (ρ≈0.553), as in the pilot. After within-protein regression on log RMSF, χ1/has-χ1 and RSA (R²≈0.613), the SLAE angular residual remained definable.
+- The SLAE angular residual-z correlated moderately with the ENSEMBITS full-trajectory residual-z across 159 residues (Spearman ≈+0.321; with `BW_z` ≈+0.289). Its highest residues included Gly121 (z≈2.57), Ser150, Ala143, His149, Asn23, Thr123, Ser148, Asp144, Met1 and Pro25—overlapping the Met20-end, FG-core and C-terminal regions highlighted by ENSEMBITS. Strict L0 rDET Glu80 was again unexceptional (SLAE residual-z ≈+0.17).
+- In matched 20 ns sliding windows, the two representation residuals were positively coupled overall (Spearman ≈+0.231 over 2703 window–residue values). The within-window coupling increased from ≈+0.04 in window 1 to ≈+0.37 around 56–65 ns and remained ≈+0.28–0.34 later. Yet the temporal profiles differed: SLAE residual was already high at FG Gly121 in early windows and stayed high, whereas ENSEMBITS FG-core residual peaked later; SLAE C-terminal residual peaked later than the ENSEMBITS C-terminal envelope.
+
+This is the first joint SLAE × ENSEMBITS result on a new enzyme. It is still Tier 0, single-protein and correlational, but it argues that the candidate is not merely an ENSEMBITS-internal circularity: two independently trained all-atom and backbone-ensemble representations converge on partly shared functional loop regions while retaining non-identical time behavior.
 
 ## 5. Evidence tier and limitations
 
