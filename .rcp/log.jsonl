@@ -138,5 +138,10 @@
     "at": "2027-01-01T20:47:02",
     "stage": "S4",
     "msg": "Expanded novelty search: all component neighborhoods active (TokenMD synonyms, PST benchmarks, AI dynamics survey, PLM allosteric residue prediction). Narrow methods-level novelty only. Drafted prioritized downstream uses: simulation QC, perturbation triage, external allosteric-label benchmarking, cryptic pockets/variant effects longer-term. Generated in-sample consensus tables: DHFR top Asp142/Gly121/Asp122/Ala143/Asn23/Ser150; RNase Gln101/Ser15/Gln28/Asp14;2pu9 active cluster survives token adjustment but cofactor-free caveat. Not validated predictors."
+  },
+  {
+    "at": "2027-01-01T21:19:05",
+    "stage": "S4",
+    "msg": "Off-trail Tier0 exploration: ENSEMBITS-SLAE residuals share only ~10-16% rank variance.393 residues:28 both-high,23 ENS-selective,19 SLAE-selective.ENS-only often buried/hydrophobic/backbone-special with stable tokens (DHFR Ile5/Ile94,2pu9 Met72/Arg75);SLAE-only exposed polar/charged (DHFR Arg52/Lys106,RNase Gln55/Gln60,2pu9 Arg38).Both-high flexible/exposed/token-unstable.Interpretation hypotheses only;no external validation."
   }
 ]

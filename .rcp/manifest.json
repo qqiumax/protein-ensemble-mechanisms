@@ -246,5 +246,13 @@
     "source": "concise English status report by evidence tier and next steps, 2027-01-01",
     "added": "2027-01-01T20:49:08",
     "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
+    "sha256": "e07e1d628e579608fcc01bd23c1d8e68c2a239240cabd0af04131af8d0df37d5",
+    "bytes": 10185,
+    "source": "Tier0 exploratory analysis of ENSEMBITS-SLAE residual discordance",
+    "added": "2027-01-01T21:19:05",
+    "note": ""
   }
 ]
