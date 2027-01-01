@@ -168,5 +168,10 @@
     "at": "2027-01-01T21:30:12",
     "stage": "S4",
     "msg": "Contiguous vs random split audit run briefly on GPU alongside MD. Contiguous W > random median in76-85% obs; absolute contiguous BW median lower than random ratio.80-.90. But residue rankings preserved: global Spearman DHFR.769,RNase.893,2pu9.849; within-window median.800/.873/.826. Absolute BW sampling-design dependent; relative ranking robust. Not residualized/trajectory independent; temporal amplitudes need caution."
+  },
+  {
+    "at": "2027-01-01T21:35:13",
+    "stage": "S4",
+    "msg": "CRITICAL CORRECTION: found chi1 circular variance bug in compute_flexibility_covariates.py (misread mdtraj axes). Fixed per-residue time-axis aggregation; recomputed all7 conventional covariates and3 new enzyme latent residual tables + SLAE residual analyses. Corrected full-trajectory SLAE x ENSEMBITS residual Spearman: DHFR.274 (was.321), RNase.390 (was.394),2pu9.374 (was.355), all still positive. Corrected bootstrap saved. Downstream token-adjusted, window joint/disagreement/temporal reports still STALE and need rebuild before citing exact values; Tier1 direction survives core full correlations but secondary numbers provisional."
   }
 ]

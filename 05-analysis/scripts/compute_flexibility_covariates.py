@@ -47,9 +47,12 @@ def main():
             sub = traj[idx]
             chi1_idx, chi1 = md.compute_chi1(sub)
             cv = np.full(L, np.nan)
-            for row, ang in zip(chi1_idx, chi1):
+            # mdtraj returns indices (n_chi,4) and angles (n_frames,n_chi).
+            # Compute the circular mean over TIME for each residue individually.
+            assert chi1.shape == (len(idx), len(chi1_idx))
+            for k, row in enumerate(chi1_idx):
                 ri = traj.topology.atom(int(row[0])).residue.index
-                cv[ri] = 1.0 - np.abs(np.exp(1j * ang).mean())
+                cv[ri] = 1.0 - np.abs(np.exp(1j * chi1[:, k]).mean())
             if (PHYS / f"{prot}_R{r}.npz").exists():
                 phys = np.load(PHYS / f"{prot}_R{r}.npz")
                 rsa = np.nanmedian(phys["rsa"][idx], axis=0)
