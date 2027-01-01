@@ -293,5 +293,10 @@
     "at": "2027-01-01T23:54:59",
     "stage": "S4",
     "msg": "Goal round8 done: wrote 05-analysis/nuance_interpretation.md consolidated old-data nuance map N1-N7 (Agreement moderate protein-dependent token coupling; helix vs coil structural-representational contrast; continuous latent != discrete token flipping but generic token coupling; protein-specific regimes; temporal region-dependent no simple priming; selective-group phenotypes mostly conventional structure tails; withdrawn ledger; can/cannot decide; next steps). Linked from REPORT/CONCISE headers; updated NEXT_ACTIONS/continuation_state ready_now empty optional only; no new experiments/external downloads; manifest updated check; commit/push."
+  },
+  {
+    "at": "2027-01-01T23:59:05",
+    "stage": "S4",
+    "msg": "Goal round9 done: continuous_scores_nuance_audit.py deterministic outputs md/json/log + N8 appended nuance memo. C/D orthogonal by construction; C SD.824 D1.124. Continuous C/D neutral to DSSP SS (Kruskal C.971 D.865 eta2<=.0003). C token-coupled (L0div Spearman+.371, token block R2.169 LOPO+.089) vs D weak (L0div+.088, token R2.060 LOPO+.015; combined LOPO-.006). Meaning shared C partly generic same-encoder token/quantization coupling; D more token-independent model-discordance axis unresolved modality info vs noise. Tier0 explanatory not mechanism. Docs/state/manifest updated check0; commit/push."
   }
 ]

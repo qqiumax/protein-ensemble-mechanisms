@@ -158,5 +158,13 @@
     "stage": "",
     "decision": "用户转向：停止开新试验/外部下载，优先解读旧数据nuances意义；已完成 consolidated nuance map N1-N7，主线收窄为测量层共享连续残差+ENS helix-rich vs SLAE/both coil-rich表示结构对照+连续latent与token解离；选择性组多为常规结构尾部；时间lag仅Tier0；机制未证",
     "why": "用户明确说与其开一堆新试验不如看老数据nuance意义；所有解读回到修正canonical已有统计，不复活撤回线索"
+  },
+  {
+    "at": "2027-01-01T23:59:05",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round9旧数据nuance复查：连续C=(E+A)/2(SD.824)与D=E−A(SD1.124)正交；连续C/D对二级结构线性中性，helix/coil是尾部选择；token block解释C R².169 LOPO+.089远多于D R².060 LOPO+.015；C部分是同编码器token/量化耦合，D相对token-independent但可能是模态互补信息或表示噪声，未证机制；Tier0解释性",
+    "why": "用户偏好旧数据nuance意义、保持探索开放；此检查有判别力且只用修正canonical数据，无新试验/外部下载"
   }
 ]

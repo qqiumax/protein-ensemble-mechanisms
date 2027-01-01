@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-01T23:57:00+08:00",
+  "updated": "2027-01-01T23:59:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先处理未完成事项或有价值的下一步，保持结论与证据强度相称；有实质更新时记录、验证并推送。探索方向不预设封闭清单。",
-  "current_phase": "S4-S5 old-data nuance interpretation baseline completed (round8): 05-analysis/nuance_interpretation.md written; no new experiments/external downloads per user. Agreement Tier1 measurement-level candidate; ENS-only helix-rich vs SLAE/both coil-rich structural-representational contrast; continuous latent != token flipping but generic token coupling; selective-group raw phenotypes largely conventional; DHFR MD at 71.95 ns/100 frozen validation pending.",
+  "current_phase": "S4-S5 ongoing old-data nuance interpretation (round9 continuous-axis check N8): C=(E+A)/2 and D=E-A orthogonal; continuous C/D linearly neutral to SS; shared C partly token-instability-coupled (R2 .169 LOPO+.089), discordant D largely not token/structure-explained (token R2 .060 LOPO+.015; combined LOPO negative). Previous baseline nuance map N1-N7 stands; exploration open. DHFR MD ~72ns pending.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -19,12 +19,12 @@
     {
       "id": "open_ended_nuance_followup",
       "rank": 1,
-      "note": "围绕旧数据 nuance 继续推进：选择最能澄清信号意义的问题做有界分析/复核/综合/写作；不预设具体封闭任务。若出现值得的新实验或外部验证问题，可评估后提出。"
+      "note": "围绕旧数据 nuance 继续推进：选有判别力的问题做有界分析/复核/综合/写作；例如 D 轴剩余方差是否对应可识别结构模态，或 C token耦合的因果/方向。不预设封闭清单；必要时可评估新验证/数据问题。"
     }
   ],
   "incomplete_promises": [],
   "done_this_round": [
-    "goal round8: wrote 05-analysis/nuance_interpretation.md consolidated old-data nuance map N1-N7 with observation numbers, meaning, alternatives, tier, decisive tests, can/cannot decide, next steps; linked from REPORT/CONCISE headers; no new experiments or external downloads"
+    "goal round9: wrote scripts/continuous_scores_nuance_audit.py -> results/slae_panel/continuous_scores_interpretation.md/.json/.log deterministic; appended N8 to nuance_interpretation.md; updated REPORT/CONCISE headers and NEXT_ACTIONS/state; no new experiments/external data"
   ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",

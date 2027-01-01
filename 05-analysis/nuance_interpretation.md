@@ -17,6 +17,7 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 | N5 | 时间分歧大、区域依赖；探索性 DHFR lag 是 ENS→SLAE 而非普适 SLAE-first | Tier 0 描述性、假设生成 | 若真实，耦合是双向/区域/时间依赖，而非单向“化学环境先动”因果链 | 重叠窗/20ns平滑/5ns步长估计噪声；同三条发现轨迹；per-residue 事后选择；多重比较 | 非重叠敏感性保留定性现象，排除“纯重叠伪影”；不能建立先后/因果，需独立轨迹 |
 | N6 | 选择性组的原始“新表型”大多被常规结构/组成/迁移率解释 | 对照分析为 Tier 0；结论较稳的阴性/降级 | ENS-only/SLAE-only 很大程度是结构空间的阈值尾部，而非两个独立新物理类别 | 残余弱信号可能需前瞻匹配/扰动；带电富集可能是真实化学塑性基础也可能偶然（未校正） | 能排除多数强主张；不能证明完全没有弱增量，需前瞻设计 |
 | N7 | 已撤回/否决的线索（rDET 主信号、χ1 宽度、rotamer 转换率、DSSP 切换、极性网络/packing、ENS-only 骨架 H-bond 独立签名等） | 明确 withdrawn/not supported | 帮助界定解释边界，不得换名复活 | — | 已有修正数据/对照已否定其强表述 |
+| N8 | 连续 C=(E+A)/2 与 D=E−A 近似正交且方差不同；C 部分被 ENS 离散 token 不稳定解释，D 基本不被 token/常规结构解释；连续 C/D 与二级结构线性无关 | Tier 0 描述性/解释性（已修正旧数据复核，round9） | 共享轴 C 部分混入通用的 ENSEMBITS token/量化边界效应；分歧轴 D 才是相对 token-independent 的模型特异信息；四组是连续轴的尾部象限 | token 指标与 residual 同编码器、方向难分因果；D 的剩余可能只是噪声/表示特异结构敏感；单 checkpoint 无法拆分 | 能确认连续轴上 C 比 D 更 token-coupled、D 分辨率低但非 token-driven；不能证明 D 是真实物理信息 |
 
 ---
 
@@ -174,6 +175,25 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - 全局 helix 连续残差偏置或 helix 特异 token-instability 伪影：不支持。
 - 任何机制/功能/因果/治疗/疾病/biomarker 声明：均无证据，最多 Tier 0 假说/测量层候选。
 
+## N8. 连续分数 C 与 D 的几何：Agreement 与 Disagreement 是两条正交轴（round 9 旧数据复核）
+
+来源：`results/slae_panel/continuous_scores_interpretation.md/.json`，脚本 `scripts/continuous_scores_nuance_audit.py`（只用修正 canonical 旧数据；无新试验/外部下载；in-sample 三酶 Tier 0）。
+
+**Observation**
+- 由 E（ENS resid_z）与 A（SLAE angular resid_z）构造 C=(E+A)/2、D=E−A；D 与 canonical D 完全一致（max abs diff<1e-12）。E、A 的 SD 均 .997（蛋白内标准化，均值0）；C 的 SD **0.824**，D 的 SD **1.124**。C 与 D 的 Pearson≈0（4.9e-17）、Spearman −0.0014。代数上当 Var(E)=Var(A)，Cov(C,D)=(Var(E)−Var(A))/4≈0，所以正交是构造使然，不是新发现；但意义是：共享成分与分歧成分**不是一根轴的两端**，残基可在两者上独立取值，四个二值组只是连续象限的阈值尾部。
+- 连续 C/D 与二级结构几乎无关：按 helix/strand/coil，C 均值 +.012/−.022/+.004，D −.010/+.011/+.001；Kruskal p C=.971、D=.865，eta²≤.0003；H_occ Spearman C −.003、D −.033。结合 round4/5 的 ENS-only helix-rich（OR5.07），**helix/coil 是尾部选择现象**，不是连续共享或分歧分数随螺旋占据率线性漂移。
+- Token耦合主要在共享轴 C：Spearman C vs L0 full-token divergence **+.371**、L1 div +.233、L2 div +.260、L0 agreement −.167；D 对应只有 **+.088**、+.132、+.144、+.057。原始 BW_z 对 C +.583 > D +.399（E +.719、A +.254）。C 与 raw sidechain RMSF 弱正 +.101，D 弱负 −.121；RSA/Cα RMSF/χ1 相关都小（|ρ|≤.11）。
+- 分蛋白：C–L0 divergence 在 RNase **+.548**、2pu9 **+.481**、DHFR **+.182**；D–L0 divergence RNase +.230、DHFR +.034、2pu9 −.003。D 与 sidechain RMSF 在三酶均弱负（−.101/−.161/−.147），但幅度小。
+- 方差分块（n=377 complete，标准化 C_z/D_z，OLS 含 protein FE，LOPO = leave-one-protein-out CV R²）：
+  - C_z：protein FE only R²=.000；structure block（RSA、Cα RMSF、raw sidechain RMSF、DSSP H/E）R²=.024, LOPO −.010；**token block R²=.169, adjusted .151, LOPO +.089**；structure+token R²=.195, LOPO +.078。
+  - D_z：structure block R²=.030, LOPO −.011；token block R²=.060, LOPO +.015；combined R²=.081, LOPO −.006。
+  - 全模型中 L0 full-token divergence 是 C 的主导 token 相关（标准化 β +.412 SD/SD，CI +.279,+.545；D +.109，CI −.022,+.241）；D 的最大条件系数是 Cα RMSF +.321 与 raw sidechain RMSF −.336（两 mobility 协变量相关，仅弱条件关联，不可因果解读；总体 R²小、LOPO ≤.015）。
+
+**What it means**
+- “Agreement Tier 1 candidate”的共享 C 是中等强度，但**其方差有相当部分（token block ~17% in-sample，跨蛋白预测 R²~9%）与 ENSEMBITS 自身离散 token 不稳定性/量化边界重合**，尤其在 RNase/2pu9。这个重叠不是“C 是物理信号”的独立证据，反而限定它：C 里混着同编码器通用量化耦合，不只是纯物理想象。
+- D（两模型分歧的对比轴）在旧数据里**几乎不被 ENS token divergence 解释（D–token 相关弱，全模型 CI 跨0；token block LOPO仅+.015），也不被常规结构（RSA/RMSF/DSSP）块强解释（combined LOPO负）**。它是更“token-independent / model-specific”的轴，可能携带互补模态信息（ENS 连续 latent 对骨架/CA 几何、SLAE 对高迁移侧链环境的不同敏感度），也可能只是表示特异噪声；D 标准差更大(1.124)说明模型特异性变异量大，但目前没有证据把它叫真实新物理信号。
+- 这给全项目的更精确框架：不是“Agreement = 真信号、Disagreement = 待开发机制”，而是 **C 是共享但部分量化耦合的轴；D 是正交的、相对不受 token 驱动但原因未明的模型分歧轴**。分级：底层共享连续残差相关仍为既有 Tier 1 **测量层**候选；这里的 token/结构解释都是 Tier 0 描述性复核，不升级为机制。
+
 ## 2. 旧数据能回答 vs 不能回答
 
 **能（已有统计支持）**
@@ -190,11 +210,12 @@ Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修
 - 三酶以外的普遍性（n=3，选择基于 annotation-rich）。
 - DHFR 时间波是否独立复现（需完成新 MD frozen validation）。
 - ENSEMBITS/SLAE 预训练数据泄漏/折叠熟悉度对结果的定量影响（仅部分审计/无完整 SLAE overlap map）。
+- N8 中 token 不稳定与 C 的重叠方向/因果（同编码器，无法由旧数据分开）；D 的剩余方差是物理互补信号还是表示特异噪声。
 
 ## 3. 建议的下一步（旧数据优先）
 
 1. **不再开新外部数据/大规模试验**；把本 memo 的 N1–N7 作为项目总解读基线，所有未来稿/汇报按此表述分级。
-2. **如果还要动旧数据**：只做能区分上述替代解释的有界复核——例如把连续分数 C,D（不做二值组）与结构/二级结构/token 的关系定量化；或对 N1 做 per-protein token nuisance 分解图；结果只进 nuance map，不作为新的阳性 P 値堆。
+2. **如果还要动旧数据**：只做能区分上述替代解释的有界复核。N8 已把连续 C/D 与结构/token 的关系定量化：结果进一步说明 C 部分 token-coupled、D token-independent 但弱可解释；后续若要继续，可围绕 D 的剩余方差是否对应已知结构模态/替代表示，或等待新数据/替代 checkpoint，而不是继续堆 p 值。
 3. **等 DHFR 独立 MD 完成**：只按冻结 `dhfr_time_envelopes_v1` 规则跑完整轨迹；单 seed 不够，未完成绝不算验证。MD 的结果无论正负都会直接更新 N4/结论层级。
 4. 写作口径：主结论=测量层 moderate shared continuous residual + 表示/结构模态差异的描述；机制、功能、微环境 priming 暂全部留在 Tier 0/待验证或 withdrawn。
 

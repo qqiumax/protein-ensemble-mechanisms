@@ -552,19 +552,51 @@
     "note": "exit0 deterministic_json True"
   },
   {
+    "path": "05-analysis/scripts/continuous_scores_nuance_audit.py",
+    "sha256": "7c4a34fa016347d8c255cc31a88e3ee7ef00fae5afd7cc424a0e033cf9c09b9d",
+    "bytes": 17515,
+    "source": "round9 old-data nuance follow-up: continuous C/D geometry, SS neutrality, token/structure variance blocks",
+    "added": "2027-01-01T23:59:04",
+    "note": "Tier0 explanatory; corrected canonical old data only; no new experiments/external data; deterministic"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/continuous_scores_interpretation.md",
+    "sha256": "ab5b8a5ba34997d0532d58b2cbbad382afe203b9d33bc366a331ef044ad1d6b0",
+    "bytes": 11617,
+    "source": "round9 continuous C=(E+A)/2 and D=E−A interpretation summary",
+    "added": "2027-01-01T23:59:04",
+    "note": "C/D orthogonal axes; C more token-coupled; D more token-independent; SS neutrality; LOPO R2; Tier0"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/continuous_scores_interpretation.json",
+    "sha256": "5abc36c45b8e7983af65cb23827b38df962e08901e2c9a5df90f682b04aa4434",
+    "bytes": 13146,
+    "source": "machine-readable round9 continuous scores summary",
+    "added": "2027-01-01T23:59:04",
+    "note": "deterministic outputs verified hash stable"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/continuous_scores_interpretation.log",
+    "sha256": "ab0e2b0d25294209119b078bfe7a858e3ae853eebdaaf77d3b602628846a2ca7",
+    "bytes": 49,
+    "source": "run log continuous_scores_nuance_audit.py",
+    "added": "2027-01-01T23:59:04",
+    "note": "exit0 deterministic_json True"
+  },
+  {
     "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "a195299b333d32596f77b45ba4325b303fee3148a14cc5cd312d1fb6ffa7391b",
-    "bytes": 26110,
-    "source": "goal round8 consolidated old-data nuance interpretation map (N1-N7) under user redirect to meaning over new trials",
-    "added": "2027-01-01T23:54:58",
-    "note": "corrected canonical old data only; no new experiments/external downloads; includes observation/tier/meaning/alternatives/decisive tests/can-cannot decide"
+    "sha256": "e4248e6eec044d96895837ed1752e728ea9e375ef92464322983f3f4c015787e",
+    "bytes": 31149,
+    "source": "consolidated old-data nuance map N1-N8 (round8 baseline + round9 continuous-axis N8)",
+    "added": "2027-01-01T23:59:05",
+    "note": "N8 added: C/D orthogonal, SS tail phenomenon, C partly token-coupled, D relatively token-independent unresolved"
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "f99de247ec99334986758c73599ba666dfe069d73dbcfc060da91be29aab4ed9",
-    "bytes": 17302,
-    "source": "concise English status report corrected canonical incl round5 helix audit and round8 old-data nuance baseline link",
-    "added": "2027-01-01T23:54:58",
-    "note": "8th round: header links nuance map; content current"
+    "sha256": "257df552bc41011062120a52c3422ec5d8a33a786d441809b239e4d96ac21b1a",
+    "bytes": 18149,
+    "source": "concise status report corrected canonical incl round9 continuous-axis nuance baseline",
+    "added": "2027-01-01T23:59:05",
+    "note": "round9 header/summary updated"
   }
 ]
