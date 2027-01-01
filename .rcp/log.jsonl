@@ -118,5 +118,10 @@
     "at": "2027-01-01T16:51:07",
     "stage": "S4",
     "msg": "Completed exact-ID audit of MISATO record7711953 split lists train13765+val1595+test1612=16972 unique PDB IDs. Zero hits for targets2QEV,3MX7,1UTG,4XO1,3DAU,7RSA,2PU9,1HUF or alternatives1RX2/1RX7/1RX9. Thus exact-ID overlap with both ENSEMBITS corpora BioEmu-CATH+MISATO absent; homolog mapping and SLAE CATH training remain unaudited."
+  },
+  {
+    "at": "2027-01-01T18:12:02",
+    "stage": "S4",
+    "msg": "Tier1 promotion (measurement-level candidate only): continuous ENSEMBITS latent residual cross-modally replicated via SLAE in3 new nonhomologous enzymes; full residual Spearman0.321/0.355/0.394 CIs exclude0, all51 windows positive. DHFR time waves stillTier0 awaiting independent MD;2pu9 functional clue downgraded. MD seed01 still running concurrently while SLAE GPU jobs completed."
   }
 ]

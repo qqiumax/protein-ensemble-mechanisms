@@ -1,0 +1,99 @@
+{
+  "candidate": "continuous ENSEMBITS latent divergence residual after conventional covariates",
+  "cross_model": "SLAE base autoencoder residue-embedding angular plasticity after same conventional covariates",
+  "proteins": {
+    "3dau_A": {
+      "n_residues": 159,
+      "full_resid_spearman": {
+        "n": 159,
+        "spearman": 0.32141449725340343,
+        "residue_bootstrap_95CI": [
+          0.17532118124969168,
+          0.4529318417153956
+        ]
+      },
+      "full_BWz_spearman": {
+        "n": 159,
+        "spearman": 0.2887479101982326,
+        "residue_bootstrap_95CI": [
+          0.13983329625122576,
+          0.4290780768333115
+        ]
+      },
+      "slae_angular_disp_replica_pairwise_rho": [
+        0.9268002149510389,
+        0.9230236446142822,
+        0.9135628134702651
+      ],
+      "window_overall_spearman": 0.2313195389354844,
+      "n_window_residue_rows": 2703,
+      "per_window_min_max": [
+        0.04102877955576785,
+        0.3738177692858849
+      ],
+      "n_positive_windows": 17
+    },
+    "2pu9_A": {
+      "n_residues": 110,
+      "full_resid_spearman": {
+        "n": 110,
+        "spearman": 0.35491287784865766,
+        "residue_bootstrap_95CI": [
+          0.15848223769655503,
+          0.5249494331235188
+        ]
+      },
+      "full_BWz_spearman": {
+        "n": 110,
+        "spearman": 0.3747762775285711,
+        "residue_bootstrap_95CI": [
+          0.186901000138445,
+          0.5488331352073815
+        ]
+      },
+      "slae_angular_disp_replica_pairwise_rho": [
+        0.856961882649956,
+        0.8032865225525776,
+        0.7264296823929851
+      ],
+      "window_overall_spearman": 0.2496886897253151,
+      "n_window_residue_rows": 1870,
+      "per_window_min_max": [
+        0.08200978292721413,
+        0.4398845885084417
+      ],
+      "n_positive_windows": 17
+    },
+    "7rsa_A": {
+      "n_residues": 124,
+      "full_resid_spearman": {
+        "n": 124,
+        "spearman": 0.39384421715184886,
+        "residue_bootstrap_95CI": [
+          0.2305486047004891,
+          0.534610916170446
+        ]
+      },
+      "full_BWz_spearman": {
+        "n": 124,
+        "spearman": 0.3790590086546026,
+        "residue_bootstrap_95CI": [
+          0.2093230891879306,
+          0.5279015422861377
+        ]
+      },
+      "slae_angular_disp_replica_pairwise_rho": [
+        0.7250165224232887,
+        0.6312321007081038,
+        0.7441510621557827
+      ],
+      "window_overall_spearman": 0.29094454047563184,
+      "n_window_residue_rows": 2108,
+      "per_window_min_max": [
+        0.2063697875688434,
+        0.5012682926829267
+      ],
+      "n_positive_windows": 17
+    }
+  }
+}

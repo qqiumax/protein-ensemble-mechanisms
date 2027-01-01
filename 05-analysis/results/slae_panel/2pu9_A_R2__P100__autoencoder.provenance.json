@@ -1,0 +1,18 @@
+{
+  "chain": "2pu9_A",
+  "replica": 2,
+  "checkpoint": "autoencoder.ckpt",
+  "frames": 100,
+  "shape": [
+    100,
+    110,
+    128
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.7.1+cu118",
+  "median_encode_s": 0.5844175815582275,
+  "max_peak_allocated_GB": 2.654618624,
+  "elapsed_s": 90.93691611289978,
+  "npz": "D:\\workspace\\research\\protein-ensemble-mechanisms\\05-analysis\\results\\slae_panel\\2pu9_A_R2__P100__autoencoder.npz"
+}

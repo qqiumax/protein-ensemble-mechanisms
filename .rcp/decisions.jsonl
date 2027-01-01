@@ -86,5 +86,13 @@
     "stage": "",
     "decision": "冻结DHFR时间包络预测v1，暂停用更多探索替代确认",
     "why": "最漂亮结果有事后选区/同数据复用风险；真正证明需独立轨迹/力场按冻结区段窗口和定量对比预注册检验"
+  },
+  {
+    "at": "2027-01-01T18:12:01",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "连续ENSEMBITS latent残差候选升级为Tier1候选信号（测量层）",
+    "why": "三非同源新酶DHFR/2pu9/RNase：独立预训练SLAE正交残差与ENSEMBITS残差全轨迹Spearman+0.321/+0.355/+0.394且bootstrap CI排除0，全部51个滑窗正耦合；满足预设稳定/反混杂/正交/多蛋白四项。仅Tier1候选，非Tier2非机制；rDET→BWz同编码器循环不作升级证据，DHFR时间波与2pu9功能仍Tier0"
   }
 ]

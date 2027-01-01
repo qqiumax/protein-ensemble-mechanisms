@@ -198,5 +198,21 @@
     "source": "CPU-only cross-protein raw phi/psi circular variance vs latent residual audit",
     "added": "2027-01-01T16:41:16",
     "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_three_enzymes_report.md",
+    "sha256": "424a564828c78ad055ab091ad46fd3fe488d85527729a08b0ff5a46f9f1018d7",
+    "bytes": 5211,
+    "source": "three-enzyme SLAE x ENSEMBITS residual convergence evidence and Tier1 candidate decision",
+    "added": "2027-01-01T18:12:08",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/analyze_slae_chain_full.py",
+    "sha256": "666652e63e70d4091c81ee75a386ddf379faae1c9300381ef165c0de80e2fe46",
+    "bytes": 3142,
+    "source": "generic SLAE P100 full-trajectory residual analysis",
+    "added": "2027-01-01T18:12:08",
+    "note": ""
   }
 ]

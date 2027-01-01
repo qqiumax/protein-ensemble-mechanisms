@@ -1,0 +1,83 @@
+{
+  "3dau_A": {
+    "n_residue_types": 20,
+    "kruskal_H": 10.155960695489,
+    "p_residue_type": 0.9489930283547707,
+    "eta2_residue_type": 0.06896862959146834,
+    "terminal_resid_z": {
+      "1": 1.076,
+      "159": 0.064
+    },
+    "mean_resid_z_top3_types": [
+      {
+        "resname": "ASP",
+        "n": 13,
+        "mean": 0.448
+      },
+      {
+        "resname": "HIS",
+        "n": 5,
+        "mean": 0.383
+      },
+      {
+        "resname": "CYS",
+        "n": 2,
+        "mean": 0.307
+      }
+    ]
+  },
+  "7rsa_A": {
+    "n_residue_types": 19,
+    "kruskal_H": 26.606297695852504,
+    "p_residue_type": 0.08668178144725198,
+    "eta2_residue_type": 0.20586567579849266,
+    "terminal_resid_z": {
+      "1": -1.555,
+      "124": -0.439
+    },
+    "mean_resid_z_top3_types": [
+      {
+        "resname": "PHE",
+        "n": 3,
+        "mean": 0.815
+      },
+      {
+        "resname": "HIS",
+        "n": 4,
+        "mean": 0.761
+      },
+      {
+        "resname": "SER",
+        "n": 15,
+        "mean": 0.724
+      }
+    ]
+  },
+  "2pu9_A": {
+    "n_residue_types": 20,
+    "kruskal_H": 11.69613303293869,
+    "p_residue_type": 0.8625220913521519,
+    "eta2_residue_type": 0.11492427247122634,
+    "terminal_resid_z": {
+      "1": 0.839,
+      "110": 0.317
+    },
+    "mean_resid_z_top3_types": [
+      {
+        "resname": "CYS",
+        "n": 7,
+        "mean": 0.579
+      },
+      {
+        "resname": "MET",
+        "n": 5,
+        "mean": 0.571
+      },
+      {
+        "resname": "SER",
+        "n": 4,
+        "mean": 0.368
+      }
+    ]
+  }
+}

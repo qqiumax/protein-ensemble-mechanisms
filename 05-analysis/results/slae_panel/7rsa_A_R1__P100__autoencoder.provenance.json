@@ -1,0 +1,18 @@
+{
+  "chain": "7rsa_A",
+  "replica": 1,
+  "checkpoint": "autoencoder.ckpt",
+  "frames": 100,
+  "shape": [
+    100,
+    124,
+    128
+  ],
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "torch": "2.7.1+cu118",
+  "median_encode_s": 0.3918178081512451,
+  "max_peak_allocated_GB": 2.900891136,
+  "elapsed_s": 57.42527914047241,
+  "npz": "D:\\workspace\\research\\protein-ensemble-mechanisms\\05-analysis\\results\\slae_panel\\7rsa_A_R1__P100__autoencoder.npz"
+}
