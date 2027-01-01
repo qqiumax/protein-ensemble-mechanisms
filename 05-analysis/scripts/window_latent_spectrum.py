@@ -78,16 +78,20 @@ def main():
         W = np.mean(np.linalg.norm(H[..., 0, :] - H[..., 1, :], axis=-1), axis=(0, 1))
         Hs = H.transpose(0, 1, 3, 2, 4).reshape(3, 2 * args.splits, L, 128)
         B = np.zeros(L)
+        pair_dist = {}
         for a, b in ((0, 1), (0, 2), (1, 2)):
             diff = Hs[a][:, None, :, :] - Hs[b][None, :, :, :]
-            B += np.linalg.norm(diff, axis=-1).mean(axis=(0, 1))
+            d_ab = np.linalg.norm(diff, axis=-1).mean(axis=(0, 1))
+            pair_dist[f"B_R{a+1}_R{b+1}"] = d_ab
+            B += d_ab
         B /= 3.0
         rmsf = np.mean(rmsfs, axis=0)
         start_ns, end_ns = start + 1, start + P
         for i in range(L):
             rows.append({"chain": args.chain, "window": w + 1, "start_ns": start_ns, "end_ns": end_ns, "window_ns": P,
                          "residue_index": i, "resid": int(resids[i]), "resname": str(resnames[i]),
-                         "B_z": B[i], "W_z": W[i], "BW_z": B[i] / W[i] if W[i] > 0 else np.nan, "CA_RMSF_A": rmsf[i]})
+                         "B_z": B[i], "B_R1_R2": pair_dist["B_R1_R2"][i], "B_R1_R3": pair_dist["B_R1_R3"][i], "B_R2_R3": pair_dist["B_R2_R3"][i],
+                         "W_z": W[i], "BW_z": B[i] / W[i] if W[i] > 0 else np.nan, "CA_RMSF_A": rmsf[i]})
         wmeta.append({"window": w + 1, "start_ns": start_ns, "end_ns": end_ns, "median_BW_z": float(np.median(B / W)), "median_RMSF_A": float(np.median(rmsf))})
         print(args.chain, "window", w + 1, f"{start_ns}-{end_ns} ns", "median BW", round(float(np.median(B / W)), 3), "elapsed", round(time.time() - t0, 1), flush=True)
     df = pd.DataFrame(rows)
