@@ -137,6 +137,18 @@ This is the first joint SLAE × ENSEMBITS result on a new enzyme. It is still Ti
 - Windows are arbitrary and exploratory; overlapping windows are correlated. The temporal ordering itself is a hypothesis, not yet replicated in an independent trajectory or force field.
 - ATLAS is CC-BY-NC 4.0; data are not redistributed in this repository.
 
+### 5.1 Self-audit of homology and circularity
+
+A dedicated audit is in `05-analysis/self_audit_homology_circularity.md`. Key points:
+
+- The six analyzed proteins share 0–11.5% pairwise global sequence identity and belong to distinct ECOD families; DHFR–RNase A cross-enzyme replication is therefore not same-family homology. They are nevertheless classical PDB folds, not a random unseen-fold sample.
+- Pretraining overlap is **unresolved**. SLAE trained on a sequence-augmented CATH set; ENSEMBITS trained on BioEmu-CATH + MISATO. Exact/homolog overlap of the ATLAS chains with those training manifests has not been audited because the manifests are not in the local inference releases.
+- The rDET→`BW_z` association is partly circular: both come from the same encoder. It establishes that continuous latent divergence is the smoother underlying readout, not independent validation. Residuals after regression are orthogonal to included covariates by construction; “not explained by these covariates” does not equal “new physical mechanism”.
+- The SLAE × ENSEMBITS residual correlation is cross-representation (different pretraining and input modalities) and therefore less circular, but both read the same trajectory frames and could encode shared physical motion.
+- DHFR loop regions were named after seeing the residual peaks and then tested in the same trajectories/windows: post-hoc selection risk. Seed/window robustness tests numerical stability, not independent biological replication. Reported p-values are exploratory and unadjusted.
+
+The defensible current claim is a **measurement-level Tier 0 signal candidate**: ENSEMBITS continuous latent divergence is reproducible and partially shared with SLAE residual plasticity, with coherent DHFR time/structural correlates. A new biological mechanism, general temporal law, or causality is not yet established.
+
 ## 6. Next steps
 
 1. Complete RNase A (`7rsa_A`) and the remaining frozen 24-protein panel; test whether discrete tokens, continuous `BW_z`, and residual components generalize.

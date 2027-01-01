@@ -96,14 +96,6 @@
     "note": ""
   },
   {
-    "path": "04-data/README.md",
-    "sha256": "c949783c2a526de15c2e34751f5b774b3d4c56f5bae2c7f194d28483204fd0a3",
-    "bytes": 6049,
-    "source": "ledger updated after RNase A verified download/extraction",
-    "added": "2027-01-01T14:11:22",
-    "note": ""
-  },
-  {
     "path": "05-analysis/results/slae_panel/3dau_A_R2__P100__autoencoder.provenance.json",
     "sha256": "6f4361b7a86f911e680aae9cfffe56ae07757eeba3a38d8b890cfb10c2c61dbc",
     "bytes": 494,
@@ -117,6 +109,22 @@
     "bytes": 493,
     "source": "SLAE base checkpoint P100 extraction R3",
     "added": "2027-01-01T14:44:02",
+    "note": ""
+  },
+  {
+    "path": "04-data/raw/atlas/archives/2pu9_A_protein.zip",
+    "sha256": "81570429321a889a45fe13f7ebee67f41337138ea3477459639a33d37e1add2d",
+    "bytes": 241632588,
+    "source": "ATLAS v2 REST protein/2pu9_A; 241632588 bytes; resumable parallel Range download; assembled and SHA256 recorded 2027-01-01",
+    "added": "2027-01-01T14:46:38",
+    "note": ""
+  },
+  {
+    "path": "04-data/README.md",
+    "sha256": "191683e0c4a7abd69717948c4399a41159e77316bf22bd2f30ceea3dcce9e4c5",
+    "bytes": 6295,
+    "source": "ledger updated: 2pu9_A archive completed; self-audit added",
+    "added": "2027-01-01T14:46:38",
     "note": ""
   }
 ]
