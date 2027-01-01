@@ -243,5 +243,10 @@
     "at": "2027-01-01T22:50:37",
     "stage": "S4",
     "msg": "Overwrote remaining memos/reports with corrected χ1 canonical values: tier1_downstream_uses, novelty_scan, research_directions_agree_disagree, cross_model_three_enzymes_report. Included rotamer transition/DSSP negative/weak results. All listed numeric docs now current; NEXT_ACTIONS ready numeric cleanup checked."
+  },
+  {
+    "at": "2027-01-01T22:51:18",
+    "stage": "S4",
+    "msg": "Temporal disagreement non-overlap sensitivity check completed. Coarse windows W1/5/9/13/17 mean|D| DHFR.991 RNase.943 2pu9.927, ENS-dom fractions.482/.513/.502, >1 fractions.409/.400/.375 similar full17. DHFR Gly121 early SLAE-neg persists, Glu120 sequence-2.71,-2.11,+1.08,+2.60,+1.11 SLAE->ENS persists, Asn37 early ENS fades,His124 early SLAE->late ENS. Qualitative only; no independent trajectories/lag significance."
   }
 ]
