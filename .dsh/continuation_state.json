@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T01:12:00+08:00",
+  "updated": "2027-01-02T03:26:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Overnight rounds31-32: MD still ~79.3ns/100 running; raw targets/protocol/validator readiness tested. No further blind predictive fishing; exploratory next-window region effects negligible. Wait for independent MD completion; morning brief first strongest result.",
+  "current_phase": "OVERNIGHT MILESTONE: first independent DHFR MD seed20271101 COMPLETED status ok at2027-01-02 03:22:47, production100ns (100000ps), wall43592.7s~12.11h, rate198.2ns/day, DCD verified1000frames/23995atoms/7359res(159 protein). Second seed20271102 started in queue. FORMAL FROZEN VALIDATION NOT YET ELIGIBLE: only one trajectory complete; validator requires completed independent triples/conditions and frozen≥6cohorts; no model BW_z waves or frozen contrast scored on single seed; no confirmation claim. Validator implementation audit fixed chi1 per-residue aggregation, torsion atom->residue mapping/terminal NaN, Kabsch alignment before RMSF (raw DCD unaligned gave artifact13.5A; aligned mean0.803A matching discovery). load_run success upon completed seed; unit tests pass; frozen rules untouched. Note first_run_completion_and_validator_fixes.md committed.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -17,14 +17,19 @@
   ],
   "ready_now": [
     {
-      "id": "monitor_independent_MD_and_validation",
+      "id": "await_more_completed_seeds",
       "rank": 1,
-      "note": "Passive until done.json; formal validator requires completed triples/conditions; single seed descriptive only. Physical correlations in validator (contact range, phi/psi divergence) now test discovery hypotheses in independent MD."
+      "note": "Passively monitor sequential seeds; formal frozen validator only when completed independent triples/conditions exist. Second seed20271102 running (~12h). Do not score single seed or partial."
+    },
+    {
+      "id": "morning_brief",
+      "rank": 2,
+      "note": "Morning first-result summary: first independent trajectory completed successfully and validator ready, but formal frozen temporal validation not yet eligible with one seed; clearly say no confirmation, next seeds running."
     }
   ],
   "incomplete_promises": [],
   "done_this_round": [
-    "goal round30 overnight: wrote/ran explore_dhfr_timewave_raw_correlates.py -> prediction_pilot/dhfr_timewave_raw_correlates_discovery_windows.csv, summary.md/.json, log; exploratory Tier0 concurrent correlates only; no new MD/models/scoring incomplete MD"
+    "round33-37 overnight long wait: first independent DHFR MD seed20271101 completed 100ns status ok; verified DCD1000frames; audited/fixed frozen validator chi1 aggregation/torsion mapping/terminal NaN/RMSF Kabsch alignment; load_run verified; wrote first_run_completion_and_validator_fixes.md; no frozen score/model wave computed on single seed; no confirmation claim"
   ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",
@@ -82,5 +87,18 @@
   "morning_brief_priority": "1) DHFR independent MD frozen validation outcome if complete/replicated enough; clearly state single-seed/cohort limitations. 2) Any new predictive/mechanistic result; 3) no false claims.",
   "validator_implementation_fix": "2027-01-02 round29: run_frozen_dhfr_validation.py load_run now returns phi_res/psi_res mapped atom->protein residue index; torsion_divergence uses them; assert finite defined entries>=157 instead of all159 because terminals undefined by construction. Frozen prediction/rules untouched. Unit test on discovery raw P100 passes.",
   "round31_overnight_notes": "Tried Zenodo V1 experimental S2 supplementary zip (41MB record10977725): HTTP429 rate-limited, no data downloaded; temp failed response removed. Exploratory (not saved as result) replica-level next-window regional Ridge/OLS on discovery DHFR: baseline current raw + global drift predicts future raw region CA RMSF R2~.81; adding same-region E ΔR2~.0065 (p.0075), C .0088(p.0072),D .0037(p.0165), A .0034(p.136); phi/psi/global RMSD future ΔR2≤.002. Effects tiny/discovery-overlapping windows, not treated as validated predictive signal; aligns with earlier future-flexibility null. No new artifact/claim. MD79.3ns/100 at01:04:17 still running.",
-  "validator_unit_tests": "2027-01-02 round32: torsion mapping/NaN fix tested on discovery; signflip_one_sided([1]*4)=.0625=1/16; ([1]*6)=.015625=1/64; [1,1,1,1,1,-1]=.109375; holm_adjust equal3 p1/64 ->.046875 all. MD done.json writer status=ok fields compatible validator. No frozen rule changes."
+  "validator_unit_tests": "2027-01-02 round32: torsion mapping/NaN fix tested on discovery; signflip_one_sided([1]*4)=.0625=1/16; ([1]*6)=.015625=1/64; [1,1,1,1,1,-1]=.109375; holm_adjust equal3 p1/64 ->.046875 all. MD done.json writer status=ok fields compatible validator. No frozen rule changes.",
+  "first_independent_run_completion": {
+    "seed": 20271101,
+    "done_status": "ok",
+    "done_mtime": "2027-01-02T03:22:47+08:00",
+    "production_ps": 100000,
+    "wall_s": 43592.668,
+    "ns_per_day": 198.198,
+    "dcd_frames": 1000,
+    "protein_residues": 159,
+    "formal_validation_eligible": false,
+    "reason": "single trajectory; requires completed triples/conditions/multi-cohort; no scoring performed"
+  },
+  "next_seed": "20271102 running sequentially; done absent"
 }

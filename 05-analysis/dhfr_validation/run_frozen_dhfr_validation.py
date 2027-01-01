@@ -48,13 +48,31 @@ def load_run(d):
     pidx = np.arange(9, 1000, 10)  # frames at trajectory times 1..100 ns (10th,20th,...1000th)
     coords = bb[pidx].copy()
     tp = t[pidx]
-    ca = coords[:, :, 1, :].astype(float)
+    # Implementation fix 2027-01-02 round33: raw new-MD DCD is not pre-fitted. Compute
+    # CA RMSF after Kabsch-superposing each P100 frame to the first P100 frame, matching
+    # the ATLAS _fit.xtc convention used to derive discovery CA_RMSF_A. ENSEMBITS
+    # descriptors are SE(3)-invariant, but RMSF residualization is frame dependent.
+    ca_raw = coords[:, :, 1, :].astype(float)
+    ref_ca = ca_raw[0]; mu_ref = ref_ca.mean(axis=0)
+    aligned_ca = np.empty_like(ca_raw)
+    for fi in range(ca_raw.shape[0]):
+        P = ca_raw[fi]; mu_p = P.mean(axis=0); H = (P - mu_p).T @ (ref_ca - mu_ref)
+        U, S, Vt = np.linalg.svd(H); ds = np.sign(np.linalg.det(Vt.T @ U.T)); R = Vt.T @ np.diag([1.0, 1.0, ds]) @ U.T
+        aligned_ca[fi] = (R @ (P - mu_p).T).T + mu_ref
+    ca = aligned_ca
     rmsf = np.sqrt(((ca - ca.mean(0)) ** 2).sum(-1).mean(0))
     # chi1 circular variance on identical P100 frames
     ci, chi = md.compute_chi1(tp)
     cv = np.full(159, np.nan)
-    for row, ang in zip(ci, chi):
-        cv[int(row[0])] = 1.0 - np.abs(np.exp(1j * ang).mean())
+    # Implementation fix 2027-01-02 round33: ci is (n_chi,4) atom-index tuples and
+    # chi is (n_frames,n_chi) angles. Aggregate each torsion across frames and map
+    # its central CA atom to the 0-based protein residue index. Torsion-less residues stay NaN.
+    _chi_atoms = list(tp.topology.atoms)
+    _chi_res = np.array([_chi_atoms[int(row[1])].residue.index for row in ci], dtype=int)
+    assert len(_chi_res) == chi.shape[1]
+    for k, ri in enumerate(_chi_res):
+        ang = chi[:, k]
+        cv[ri] = 1.0 - np.abs(np.exp(1j * ang).mean())
     sasa = md.shrake_rupley(tp, mode="residue", n_sphere_points=960) * 100.0
     norm_names = {"HID":"HIS","HIE":"HIS","HIP":"HIS","CYX":"CYS"}
     names = [norm_names.get(r.name, r.name) for r in tp.topology.residues]

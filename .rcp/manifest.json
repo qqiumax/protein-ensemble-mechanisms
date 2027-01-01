@@ -1040,14 +1040,6 @@
     "note": "exit0 ~9s"
   },
   {
-    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
-    "sha256": "4dd4cc84a35a4a82544f1dc8dfc53f7cd088f1af6dc3a6bfe8da95bc1948c991",
-    "bytes": 13791,
-    "source": "frozen DHFR validator implementation bugfix 2027-01-02 round29: torsion atom-index mapping and terminal undefined NaN handling; frozen predictions/regions/windows/thresholds unchanged",
-    "added": "2027-01-02T01:02:49",
-    "note": "formal scoring still requires completed done.json triples; implementation unit-tested on discovery raw P100"
-  },
-  {
     "path": "05-analysis/scripts/explore_dhfr_timewave_raw_correlates.py",
     "sha256": "95b824c3b36a8e02f491b41c4f175b32c96e7861b30b035deb5687179aafc3ad",
     "bytes": 7037,
@@ -1086,5 +1078,21 @@
     "source": "run log explore_dhfr_timewave_raw_correlates.py",
     "added": "2027-01-02T01:03:46",
     "note": "exit0"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
+    "sha256": "ba73fc2cee3e8095254deb87479f41b047bdd41f6bb74a9dda1d59aa2794acfb",
+    "bytes": 14998,
+    "source": "frozen DHFR validator implementation fixes rounds29+33: torsion atom->residue mapping, terminal NaN, chi1 per-residue time aggregation, Kabsch alignment before RMSF; frozen rules unchanged",
+    "added": "2027-01-02T03:25:09",
+    "note": "unit-tested on discovery/completed seed; formal scoring still requires completed eligible cohorts"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/first_run_completion_and_validator_fixes.md",
+    "sha256": "6b1826e455af8246e313b691d51f35733fcfec1bf31de4628c4ad8f6b18520eb",
+    "bytes": 5220,
+    "source": "overnight first independent DHFR MD seed20271101 completion record and validator readiness/bugfix log",
+    "added": "2027-01-02T03:25:09",
+    "note": "NOT frozen confirmation; single seed not eligible; no model wave scored; next seeds running"
   }
 ]

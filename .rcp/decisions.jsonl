@@ -278,5 +278,13 @@
     "stage": "",
     "decision": "round30 overnight exploratory discovery-only: DHFR模型时间波并非单一物理现象。SLAE A区域波更贴近raw局部柔性/全局drift：Cterm A–raw CA RMSF+.93,Rg+.94,globalRMSD+.89; Met20 A–raw CA RMSF+.59,phi+.60,psi+.70,globalRMSD+.05。ENS E不同：Met20 E–raw CA RMSF−.47,Rg−.64,contact distances−.45~−.57；FG后期E/D与global RMSD+.73,Rg+.79,Met20–FG contact distance+.77正相关。提示ENS residual wave不只是mobility，SLAE A波多反映常规局部柔性与漂移。仅发现集17重叠窗、drift混杂、无独立验证/机制；等待独立MD验证physical correlations。Tier0 exploratory，不称预测/机制。",
     "why": "用户想用时间波预测/解释行为；先检查发现集raw concurrent correlates以形成可验证假说，独立MD未完成不越界"
+  },
+  {
+    "at": "2027-01-02T03:25:09",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "overnight milestone: first independent DHFR seed20271101 completed100ns status ok (wall12.11h,198.2ns/day), DCD1000frames verified. Formal frozen validation not yet eligible: one seed cannot form independent triple/BW contrast per frozen≥6cohorts/conditions; no model residual wave/score run on single seed, no confirmation. Validator audited fixed chi1 aggregation atom->res/torsion indexing/terminal NaN/RMSF Kabsch alignment (unaligned artifact13.5A->aligned.803A). Next sequential seeds running; morning brief honestly states completion/readiness not validation.",
+    "why": "first independent run done overnight; user wants morning first result; must not fabricate confirmation from single seed"
   }
 ]
