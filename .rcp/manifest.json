@@ -160,14 +160,6 @@
     "note": ""
   },
   {
-    "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
-    "sha256": "0743042f96558fffd1efef0e65d29d2c9b74deb867676964be6e014fc4f9c824",
-    "bytes": 7012,
-    "source": "OpenMM CUDA independent E.coli DHFR MD runner; benchmark 224.9 ns/day",
-    "added": "2027-01-01T15:13:14",
-    "note": ""
-  },
-  {
     "path": "05-analysis/dhfr_validation/run_cuda_sequential_queue.py",
     "sha256": "4e2e3c0570149ac7be695eee0b1759373b17f1e9eb36ac5413a4c04fcb561df9",
     "bytes": 2342,
@@ -181,6 +173,14 @@
     "bytes": 12318,
     "source": "completion-gated frozen DHFR validation analysis runner; syntax checked; refuses partial trajectory",
     "added": "2027-01-01T15:20:17",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
+    "sha256": "5f17a88973069296b276b690e3428a9dc58a9ef3c09b98df961a311fbb801b9e",
+    "bytes": 7326,
+    "source": "runner updated with optional charmm36 preset; amber14 branch running queue unaffected",
+    "added": "2027-01-01T15:22:31",
     "note": ""
   }
 ]

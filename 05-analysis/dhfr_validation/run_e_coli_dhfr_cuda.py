@@ -39,6 +39,8 @@ def main():
     ap.add_argument("--dcd-ps", type=float, default=100.0)
     ap.add_argument("--platform", default="CUDA")
     ap.add_argument("--precision", default="mixed")
+    ap.add_argument("--ff-preset", choices=["amber14", "charmm36"], default="amber14",
+                    help="amber14 = amber14-all.xml + amber14/tip3pfb.xml; charmm36 = charmm36.xml + charmm36/water.xml")
     args = ap.parse_args()
     out = Path(args.outdir).resolve(); out.mkdir(parents=True, exist_ok=True)
     done = out / "done.json"
@@ -60,7 +62,8 @@ def main():
     log("input atoms", modeller.topology.getNumAtoms(), "deleting", len(delete))
     if delete:
         modeller.delete(delete)
-    ff = ForceField("amber14-all.xml", "amber14/tip3pfb.xml")
+    ff_files = ["amber14-all.xml", "amber14/tip3pfb.xml"] if args.ff_preset == "amber14" else ["charmm36.xml", "charmm36/water.xml"]
+    ff = ForceField(*ff_files)
     modeller.addHydrogens(ff, pH=7.0)
     log("protein atoms after H", modeller.topology.getNumAtoms())
     modeller.addSolvent(ff, model="tip3p", padding=args.padding_nm * unit.nanometer,
@@ -109,7 +112,7 @@ def main():
     wall = time.time() - t0; prod_wall = time.time() - production_t0
     rec = {"status": "ok", "openmm": openmm.version.version, "platform": args.platform, "precision": args.precision,
            "input_pdb": str(args.pdb), "seed": args.seed, "temperature_K": args.temperature,
-           "padding_nm": args.padding_nm, "ionic_molar": args.ionic_molar, "forcefield": ["amber14-all.xml", "amber14/tip3pfb.xml"],
+           "padding_nm": args.padding_nm, "ionic_molar": args.ionic_molar, "forcefield_preset": args.ff_preset, "forcefield": ff_files,
            "integrator": "LangevinMiddleIntegrator", "dt_ps": DT_PS, "n_atoms": n_atoms, "n_residues": n_res,
            "equil_ps": args.equil_ps, "production_ps": args.production_ps, "equil_wall_s": equilibration_wall,
            "production_wall_s": prod_wall, "total_wall_s": wall, "ns_per_day_production": args.production_ps / 1000.0 / (prod_wall / 86400.0),

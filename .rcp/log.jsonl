@@ -93,5 +93,10 @@
     "at": "2027-01-01T15:19:01",
     "stage": "S4",
     "msg": "Per user request switched from six concurrent CUDA MD workers to sequential single-worker queue seeds20271101-06. Concurrent sub-ns partials stopped/deleted (<0.4ns, not results). New queue pwsh-8ce4e59446b24c9d active seed20271101, CUDA, single DHFR worker, ~221 ns/day, memory639MiB, GPU79%, temp43C, state advancing; final analysis only after completion."
+  },
+  {
+    "at": "2027-01-01T15:22:31",
+    "stage": "S4",
+    "msg": "Prepared second E.coli DHFR start structure for future condition: 1RX7 protein-only heavy atoms 1268/159 residues sha256 5256996b...; CA RMSD to3dau start1.367A largest among1RX2/1RX7/1RX9. Added syntax-checked charmm36 preset to runner; not launched, amber14 sequential queue sole GPU worker. seed01 at production930ps speed220ns/day."
   }
 ]
