@@ -656,11 +656,19 @@
     "note": "round11 added N10; updated can/cannot and next steps; avoid more in-sample feature stacking"
   },
   {
+    "path": "05-analysis/nuance_results_discussion_draft.md",
+    "sha256": "07701dfe918f8e98ac0578555830e6a7a067533b8ba577c3bf8cb220ba718626",
+    "bytes": 15792,
+    "source": "round12 internal Results/Discussion narrative draft distilling N1-N10 from corrected old data",
+    "added": "2027-01-02T00:05:29",
+    "note": "no new experiments/data; internal not submission-ready; working title/summary/R1-R6/discussion/figures/guardrails"
+  },
+  {
     "path": "CONCISE_REPORT.md",
-    "sha256": "8ee7aad5e3821d538bfac361d24a59dd16dfd58e47221d7f9d23a5eebe64c5e9",
-    "bytes": 19751,
-    "source": "concise status report corrected canonical incl round11 D-axis raw bound",
-    "added": "2027-01-02T00:03:55",
-    "note": "round11 header/summary updated"
+    "sha256": "4d862c43c3a1dd57f310c21723ec8d058261bac0c1b59f48bd1451379281f388",
+    "bytes": 20068,
+    "source": "concise status report corrected canonical incl round12 narrative draft pointer",
+    "added": "2027-01-02T00:05:30",
+    "note": "round12 header/summary updated"
   }
 ]

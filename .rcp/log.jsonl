@@ -308,5 +308,10 @@
     "at": "2027-01-02T00:03:56",
     "stage": "S4",
     "msg": "Goal round11 done: d_axis_raw_explainability_audit.py deterministic -> md/json/log; N10 added nuance memo. Max D raw |rho|≤.17; core raw block D R2.054 adj.023 LOPO−.082, C R2.114 LOPO+.042; mobility block D R2.027 LOPO+.012; extended chi1-3 n98 D LOPO−.374 overfit. D not explained by measured raw descriptors; open rep-specific sensitivity/noise vs unmeasured mode vs residualization artifact. N8-N10 old-data interpretation largely complete; avoid further in-sample stacking; next writing/new evidence decision. Docs/state/manifest updated check0; commit/push."
+  },
+  {
+    "at": "2027-01-02T00:05:30",
+    "stage": "S4",
+    "msg": "Goal round12 done: wrote 05-analysis/nuance_results_discussion_draft.md internal English Results/Discussion narrative from N1-N10 (working title, summary, R1-R6, discussion, figure candidates, guardrails, sources). No new experiments/data. REPORT/CONCISE linked; NEXT_ACTIONS/state updated; manifest check. DHFR MD 73.35ns/100 at00:05:21 done absent. commit/push."
   }
 ]
