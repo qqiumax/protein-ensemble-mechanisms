@@ -178,5 +178,10 @@
     "at": "2027-01-01T21:36:08",
     "stage": "S4",
     "msg": "CORRECTED Tier1 recheck: using fixed chi1 covariates, full residual Spearman SLAE-ENS .274/.390/.374 (DHFR/RNase/2pu9); nine-token adjusted partial .274 [CI.135-.416] p.00048, .220 [.048-.379] p.0141, .248 [.067-.409] p.0091. All positive CIs exclude0. DHFR window region trajectories after corrected covs still show Met20-end early/mid peak2.65, FG-core late peak2.52,Cterm early sustained1.7. Core Tier1 candidate remains supported post-correction; agreement/disagreement exact secondary numbers still need rebuild."
+  },
+  {
+    "at": "2027-01-01T22:17:30",
+    "stage": "S4",
+    "msg": "Corrected chi1 joint window SLAE-ENSEMBITS rebuilt: overall Spearman DHFR.195,RNase.286,2pu9.234; all17 windows positive each; ranges DHFR.034-.350,RNase.197-.473,2pu9.108-.417. Earlier window values(.231/.291/.250) superseded."
   }
 ]
