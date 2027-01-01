@@ -1094,5 +1094,21 @@
     "source": "overnight first independent DHFR MD seed20271101 completion record and validator readiness/bugfix log",
     "added": "2027-01-02T03:25:09",
     "note": "NOT frozen confirmation; single seed not eligible; no model wave scored; next seeds running"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_independent_seed20271101_raw_regional_windows.csv",
+    "sha256": "1341d2426553bf2c5e9c8e56f06a6a238945944cba17d9ed38fc2c66bb101809",
+    "bytes": 8031,
+    "source": "round34 raw model-free regional dynamics windows of first completed independent seed20271101",
+    "added": "2027-01-02T03:26:24",
+    "note": "descriptive only; no model waves/frozen scoring; single trajectory"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_independent_seed20271101_raw_regional_summary.log",
+    "sha256": "4eeb0d8be56bd45bfbbc39f8c6aa43875ebc6c6c3912a2b03445e15ee761108b",
+    "bytes": 2795,
+    "source": "round34 raw descriptive comparison new seed vs discovery mean log",
+    "added": "2027-01-02T03:26:25",
+    "note": "single seed descriptive; not confirmation"
   }
 ]

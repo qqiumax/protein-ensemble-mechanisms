@@ -1,0 +1,20 @@
+new columns ['window', 'start_ns', 'end_ns', 'region', 'raw_CA_RMSF_A', 'raw_phi_circvar_mean', 'raw_psi_circvar_mean', 'contact_Met20_end--Cterm_mean_A', 'contact_Met20_end--Cterm_min_A', 'contact_Met20_end--FG_core_mean_A', 'contact_Met20_end--FG_core_min_A', 'contact_FG_core--Cterm_mean_A', 'contact_FG_core--Cterm_min_A']
+new rows 51
+== Met20_end
+ raw_CA_RMSF_A                          new mean/min/max 0.766/0.617/0.922 disc mean 0.791 rho(new,disc) +0.054 new first->last 0.757->0.648 disc 0.819->0.862
+ raw_phi_circvar_mean                   new mean/min/max 0.041/0.021/0.065 disc mean 0.061 rho(new,disc) +0.596 new first->last 0.035->0.027 disc 0.057->0.066
+ raw_psi_circvar_mean                   new mean/min/max 0.023/0.015/0.036 disc mean 0.025 rho(new,disc) +0.132 new first->last 0.018->0.015 disc 0.024->0.028
+ contact_Met20_end--Cterm_mean_A        new mean/min/max 4.918/4.453/5.715 disc mean 6.308 rho(new,disc) -0.784 new first->last 5.571->4.553 disc 4.822->7.880
+ contact_Met20_end--FG_core_mean_A      new mean/min/max 8.730/7.870/9.710 disc mean 9.673 rho(new,disc) +0.637 new first->last 7.900->8.687 disc 9.263->10.030
+== FG_core
+ raw_CA_RMSF_A                          new mean/min/max 0.966/0.715/1.202 disc mean 1.037 rho(new,disc) -0.537 new first->last 1.001->0.771 disc 1.312->1.029
+ raw_phi_circvar_mean                   new mean/min/max 0.076/0.053/0.116 disc mean 0.133 rho(new,disc) +0.324 new first->last 0.060->0.053 disc 0.138->0.203
+ raw_psi_circvar_mean                   new mean/min/max 0.073/0.018/0.152 disc mean 0.131 rho(new,disc) +0.510 new first->last 0.018->0.055 disc 0.127->0.203
+ contact_Met20_end--FG_core_mean_A      new mean/min/max 8.730/7.870/9.710 disc mean 9.673 rho(new,disc) +0.637 new first->last 7.900->8.687 disc 9.263->10.030
+ contact_FG_core--Cterm_mean_A          new mean/min/max 12.028/11.258/12.667 disc mean 12.219 rho(new,disc) -0.735 new first->last 11.423->12.415 disc 11.958->12.078
+== Cterm
+ raw_CA_RMSF_A                          new mean/min/max 0.728/0.634/0.916 disc mean 1.321 rho(new,disc) -0.360 new first->last 0.785->0.791 disc 0.946->1.917
+ raw_phi_circvar_mean                   new mean/min/max 0.027/0.017/0.036 disc mean 0.076 rho(new,disc) -0.449 new first->last 0.025->0.025 disc 0.061->0.132
+ raw_psi_circvar_mean                   new mean/min/max 0.019/0.017/0.023 disc mean 0.076 rho(new,disc) -0.723 new first->last 0.022->0.017 disc 0.053->0.128
+ contact_Met20_end--Cterm_mean_A        new mean/min/max 4.918/4.453/5.715 disc mean 6.308 rho(new,disc) -0.784 new first->last 5.571->4.553 disc 4.822->7.880
+ contact_FG_core--Cterm_mean_A          new mean/min/max 12.028/11.258/12.667 disc mean 12.219 rho(new,disc) -0.735 new first->last 11.423->12.415 disc 11.958->12.078
