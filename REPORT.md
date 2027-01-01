@@ -2,6 +2,8 @@
 
 Date: 2027-01-01 (post χ1-correction). This supersedes pre-correction numeric summaries. Note: goal's "Tier 1 candidate" is project-defined measurement-level candidate status, not biological mechanism proof.
 
+**Old-data interpretation baseline (goal round 8, user redirect to nuances over new trials):** `05-analysis/nuance_interpretation.md` consolidates what the corrected old data mean, alternative artefacts, evidence tiers and what old data can/cannot decide. Main reading: moderate cross-model continuous-residual convergence at measurement level; strongest structural nuance ENS-only helix-rich vs SLAE-only/both coil-rich with continuous latent ≠ token flipping; selective-group raw phenotypes largely conventional structure/composition tails; temporal lead/lag Tier 0 only; mechanism unproven. New experiments/external downloads paused by user.
+
 ## 1. What we did
 
 - S4: verified/extracted ATLAS DHFR 3dau_A, RNase A 7rsa_A, FTR catalytic chain 2pu9_A; computed ENSEMBITS tokens and continuous latents, conventional covariates, SLAE embeddings for all three (R1–R3), raw geometry/rotamer/contact/DSSP audits, metadata/homology audits and partial pretraining-ID audit.

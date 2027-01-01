@@ -150,5 +150,13 @@
     "stage": "",
     "decision": "round5 helix分层表征敏感性：ENS-only helix富集为描述性membership(12/18 vs95/336 OR5.07 p=.0012)，但无全局连续残差helix偏置(校正H_occ效应ENS+.014 p=.914/SLAE−.049 p=.657/D+.063 p=.658)，也无helix特异token不稳定伪影：helical ENS-only token稳定点估计(agreement.833 vs.681, divergence.333 vs.463, CIs含0)，token–残差耦合两模型两strata相似(Fisher z p≥.19; interaction null)。单checkpoint无法消融encoder特异latent敏感性，保留未检验假设；Tier0",
     "why": "ready rank1执行；区分全局helix bias、helix特异token伪影与未检验的encoder特异连续latent敏感性；小n多比较勿过度解释"
+  },
+  {
+    "at": "2027-01-01T23:54:59",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "用户转向：停止开新试验/外部下载，优先解读旧数据nuances意义；已完成 consolidated nuance map N1-N7，主线收窄为测量层共享连续残差+ENS helix-rich vs SLAE/both coil-rich表示结构对照+连续latent与token解离；选择性组多为常规结构尾部；时间lag仅Tier0；机制未证",
+    "why": "用户明确说与其开一堆新试验不如看老数据nuance意义；所有解读回到修正canonical已有统计，不复活撤回线索"
   }
 ]

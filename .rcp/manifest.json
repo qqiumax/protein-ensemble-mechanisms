@@ -512,14 +512,6 @@
     "note": "round5 results added under B1; all prior withdrawals preserved"
   },
   {
-    "path": "CONCISE_REPORT.md",
-    "sha256": "2182525c970edd57a57ef60d092c3ec46537c38723734dd001725238756c13f0",
-    "bytes": 16721,
-    "source": "concise English status report corrected canonical incl round5 helix-stratified representation audit",
-    "added": "2027-01-01T23:46:24",
-    "note": "round5 paragraph+rejected bullet; MD snapshot70.70ns"
-  },
-  {
     "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
     "sha256": "d4cb0d2528ced5e0dd7fad65c9b9b06e82ee3bd44a2d1e65ce55ea425d68ffda",
     "bytes": 40698,
@@ -558,5 +550,21 @@
     "source": "run log helix_stratified_representation_audit.py",
     "added": "2027-01-01T23:46:25",
     "note": "exit0 deterministic_json True"
+  },
+  {
+    "path": "05-analysis/nuance_interpretation.md",
+    "sha256": "a195299b333d32596f77b45ba4325b303fee3148a14cc5cd312d1fb6ffa7391b",
+    "bytes": 26110,
+    "source": "goal round8 consolidated old-data nuance interpretation map (N1-N7) under user redirect to meaning over new trials",
+    "added": "2027-01-01T23:54:58",
+    "note": "corrected canonical old data only; no new experiments/external downloads; includes observation/tier/meaning/alternatives/decisive tests/can-cannot decide"
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "f99de247ec99334986758c73599ba666dfe069d73dbcfc060da91be29aab4ed9",
+    "bytes": 17302,
+    "source": "concise English status report corrected canonical incl round5 helix audit and round8 old-data nuance baseline link",
+    "added": "2027-01-01T23:54:58",
+    "note": "8th round: header links nuance map; content current"
   }
 ]

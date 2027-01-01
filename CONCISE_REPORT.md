@@ -2,6 +2,8 @@
 
 **Date:** 2027-01-01 (after χ1 axis-bug correction). **Status:** interim, exploratory, not peer reviewed. No result is Tier 2 or proves a biological mechanism. “Tier 1 candidate” is the project's measurement-level candidate status.
 
+**Old-data nuance baseline:** `05-analysis/nuance_interpretation.md` (goal round 8) is the consolidated interpretation of existing corrected data: moderate measurement-level continuous residual convergence; ENS-only helix-rich vs SLAE-only/both coil-rich structural-representational contrast; continuous latent dissociates from discrete token flipping but generic token-boundary coupling remains; protein-specific regimes; temporal lead/lag Tier 0 only; selective-group raw phenotypes mostly conventional structure/composition tails. New trials/external downloads paused by user.
+
 ## What was done
 
 - ATLAS v2 backbone/continuous analyses for DHFR (`3dau_A`), RNase A (`7rsa_A`), FTR catalytic chain (`2pu9_A`); ENSEMBITS tokens and pre-quantization latents; conventional covariates; SLAE embeddings for all three enzymes (R1–R3); raw φ/ψ, χ1–χ3, sidechain RMSF, DSSP, contacts, hydrogen-bond occupancy in DHFR; homology/construct audits; partial pretraining-ID audit.

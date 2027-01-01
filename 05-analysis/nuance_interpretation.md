@@ -1,0 +1,208 @@
+# 旧数据 nuance 解读图（nuance interpretation map）
+
+Date: 2027-01-01（用户转向后；goal round 8）. 范围：**只解读已修正 canonical 旧数据与既有统计**，不开新试验、不下载外部数据、不为凑阳性再切新亚组。所有数字来自 `REPORT.md`、`CONCISE_REPORT.md`、`results/slae_panel/*_summary.json/.md` 与 `research_directions_agree_disagree.md`；superseded 数值不复引。Tier 1 是本项目自定义的“测量层候选”，不是机制或独立实验证明；Tier 2/机制尚未达到。
+
+## 0. 一句话总览
+
+现有数据最稳妥的产出不是“发现了机制”，而是三件分层的东西：**(i) 一个中等强度、跨三酶的测量层共享连续残差**；**(ii) 一个清晰的结构—表示层对照——ENSEMBITS 连续 latent 的极端偏 helix/骨架几何，SLAE 角向塑性的极端偏 coil/暴露极性侧链环境，且连续 latent 残差不等于离散 token 翻转**；**(iii) 一批被对照解释为常规结构/柔性/组成效应或被撤回的“机制候选”**。因此可辩护的主线应向“测量信号及其表示/结构来源”收窄，而不是继续把 ENS-only/SLAE-only 当独立疾病样表型挖机制。
+
+## 1. Nuance ledger（先看这张表）
+
+| # | Nuance | 证据强度 / Tier | 最可能的意义 | 主要替代解释 | 旧数据能否判定 |
+|---|---|---|---|---|---|
+| N1 | Agreement 共享连续残差跨三酶为正，但仅中等且 token 耦合按蛋白不同 | Tier 1 测量层候选；物理意义 Tier 0 | 两独立预训练表示对同一轨迹的局部集合异质性有部分共同读数 | 同一轨迹共同驱动；同编码器 token 边界；RNA/2pu9 部分 token 不稳定 | 能确认“正相关、过 token 调整仍正”；不能定物理来源 |
+| N2 | ENS-only 强 helix-rich；SLAE-only/both-high coil-rich | Tier 0 描述性，统计很干净（OR5.07 p=.0012） | ENS 连续 latent 极端富集于螺旋骨架集合几何；SLAE 富集于卷曲/暴露极性侧链环境——两种表示的模态差异 | 编码器对螺旋骨架的结构偏置/训练分布；阈值尾部选择；回归残差化定义 | 能确认结构组成差异且非全局残差偏置；不能分“真实模态互补 vs 编码器偏置” |
+| N3 | 螺旋整体 token 更不稳定，但 helical ENS-only 高连续残差却是 token-stable 点估计；token–残差耦合两模型通用 | Tier 0 描述性；部分 CI 跨 0 | 有用信号在 pre-quantization 连续 latent，而非离散 token flipping；token 边界耦合对两模型都普遍存在 | token 指标噪声/蛋白依赖；n=12 不精确；ENS-only 定义本身按连续残差选；both-high 两 token 指标矛盾 | 能确认“不是简单 token 翻转”；不能证明残差纯物理或排除量化边界 |
+| N4 | 三个蛋白的 regime 与 token 耦合异质 | Tier 0；DHFR 时间波为待验证 lead | “三酶复现”更像同一测量层的可重复性，而非同一机制的三个实例；DHFR 可能是相对干净的局部骨架动态，RNase 混入全局松弛，2pu9 混入缺辅因子伪影 | 三者可能都是真实但不同的动力学；RNase 全局漂移也可能有物理意义；n=3 无法定义普遍性 | 能确认异质性存在；不能仅凭旧数据决定各自物理/功能解释 |
+| N5 | 时间分歧大、区域依赖；探索性 DHFR lag 是 ENS→SLAE 而非普适 SLAE-first | Tier 0 描述性、假设生成 | 若真实，耦合是双向/区域/时间依赖，而非单向“化学环境先动”因果链 | 重叠窗/20ns平滑/5ns步长估计噪声；同三条发现轨迹；per-residue 事后选择；多重比较 | 非重叠敏感性保留定性现象，排除“纯重叠伪影”；不能建立先后/因果，需独立轨迹 |
+| N6 | 选择性组的原始“新表型”大多被常规结构/组成/迁移率解释 | 对照分析为 Tier 0；结论较稳的阴性/降级 | ENS-only/SLAE-only 很大程度是结构空间的阈值尾部，而非两个独立新物理类别 | 残余弱信号可能需前瞻匹配/扰动；带电富集可能是真实化学塑性基础也可能偶然（未校正） | 能排除多数强主张；不能证明完全没有弱增量，需前瞻设计 |
+| N7 | 已撤回/否决的线索（rDET 主信号、χ1 宽度、rotamer 转换率、DSSP 切换、极性网络/packing、ENS-only 骨架 H-bond 独立签名等） | 明确 withdrawn/not supported | 帮助界定解释边界，不得换名复活 | — | 已有修正数据/对照已否定其强表述 |
+
+---
+
+## N1. Agreement：中等共享信号 + 蛋白依赖的 token 耦合
+
+**Observation（修正 canonical）**
+- 全轨迹 SLAE 角向残差 vs ENSEMBITS 连续 latent 残差 Spearman：DHFR **+0.274** (bootstrap 95% CI 0.126–0.407)、RNase A **+0.390** (0.233–0.531)、`2pu9_A` **+0.374** (0.185–0.532)。
+- 九项 L0/L1/L2 token rarity/不稳定指标调整后偏相关：**+0.274** (0.135–0.416)、**+0.220** (0.048–0.379)、**+0.248** (0.067–0.409)，CI 均排除 0。
+- 17 个重叠 20ns 窗的总残差相关：+0.195/+0.286/+0.234；51/51 蛋白×窗为正（窗重叠、残差非独立，仅描述）。
+- 但共享的只是残差 rank 方差的一小部分：各蛋白残差 ρ（未校正共变前 raw-vs-raw 也是 .474/.435/.407）对应的校正后共享比例约 **7.5%/15.2%/14.0%**（ρ² 近似，见 disagreement report §1）。大部分残差方差是模型各自特异。
+- Token 耦合显著按蛋白不同：L0 token rarity 与 ENS 残差相关 DHFR **+0.030**、RNase **+0.541**、`2pu9_A` **+0.373**；L0 half-modal frequency 与 ENS 残差 −0.116/−0.558/−0.288。RNase/2pu9 偏相关衰减更明显，DHFR 几乎不变（.274→.274）。
+
+**What it could mean**
+- 支持一个真实的、**测量层的共享连续异质性成分**：两模型独立预训练、都读相同轨迹，对某些局部集合几何/侧链环境变化给出同向的残差排序。它更像是“对局部构象异质性的敏感度有共同成分”，而不是“柔性”的同义词：连续残差不是 raw RMSF/χ1/RSA/粗 φψ 方差的简单复述。
+- 但“共享”不等于“同一个物理量”。在 RNase/2pu9 里，同编码器 token rarity/不稳定性贡献更重；DHFR 里这一部分弱。可解读为三种不同的混合比例，或不同构象 regime 下连续 latent 与量化边界耦合程度不同。
+
+**Alternatives / limits**
+- 两模型读同一批轨迹，共同驱动是必然的；这不是独立数据复验。
+- 两个表示都不是完全 token-independent；RNase/2pu9 的共享信号部分可能是同一个 ENSEMBITS tokenizer 的边界/稀有 token 效应，而 SLAE 残差与它共变。
+- 只有三个非同源酶、n=3 蛋白，不能定义“蛋白组普遍规律”；bootstrap 重采样的是残基，不是独立蛋白。
+
+**Decisive tests / what old data already says**
+- 旧数据已确认：正相关跨三酶、token 调整后仍为正、51/51 窗同向——因此“只是噪声/只是 token”不成立为完整解释。
+- 旧数据不能定物理来源或机制；需要一个 frozen、held-out 的非同源 panel 或独立实验/替代表示。当前结论只应写为 **Tier 1 测量层候选**。
+
+---
+
+## N2. 最有信息量的结构 nuance：ENS-only 偏 helix，SLAE-only/both-high 偏 coil
+
+**Observation（P100 R1–R3，DSSP simplified，393 残基）**
+- Mean helix occupancy：ENS-only **0.652**（median 0.952, n=18）、SLAE-only **0.213** (n=19)、both-high **0.225** (n=20)、other **0.283** (n=336)。
+- Mean coil occupancy：ENS-only **0.218**、SLAE-only **0.565**、both-high **0.677**、other **0.450**。Strand：0.130/0.222/0.097/0.267。
+- Helix-dominant（H_occ≥0.5）比例：ENS-only **12/18=66.7%** vs other **95/336=28.3%**，Fisher OR **5.07**, p=.00116；SLAE-only 4/19=21.1% OR .68 p=.606；both-high 5/20=25% OR .85 p=1。
+- 但**没有全局连续残差 helix 偏置**：SS 类 ENS resid 均值 helix +.007 / coil +.005 / strand −.017；SLAE +.017/+.004/−.028；D −.010/+.001/+.011。校正连续 H_occ 的 OLS：ENS +.014 [−.240,+.268] p=.914；SLAE −.049 [−.263,+.166] p=.657；D +.063 [−.214,+.339] p=.658。H_occ 与残差 Spearman 也只有 −.005/−.012/−.033。
+- 尾部频率只轻微偏移：helix ENS>1 19.0% vs coil16.2%/strand16.3%；helix SLAE>1 12.1% vs coil20.7%/strand10.2%。
+
+**What it could mean**
+- 这是目前最清晰的“**两种表示在看不同结构环境**”的旧数据证据。ENSEMBITS 连续 latent 的残差极值（高 ENS、低 SLAE）最容易出现在 alpha-helix 的骨架集合几何差异上；SLAE 角向塑性的极值（高 SLAE、低 ENS）更多出现在 coil 的暴露极性/带电侧链化学环境。两者都可能报告“局部异质性”，但结构基底的侧重不同。
+- “不是全局偏置”很重要：并不是螺旋里 ENS 残差普遍更高；而是**联合阈值（ENS>1 且 SLAE<0）的尾部更常在螺旋出现**。可能是两类表示对螺旋/卷曲骨架几何的自由度敏感性不同，也可能是分组阈值把连续残差分布切成四类造成的人为离散化。
+
+**Alternatives**
+- **表示/编码器偏置**：单一 ENSEMBITS checkpoint 可能对 alpha-helix 的微小骨架差异更敏感（或训练分布偏置）；没有第二个/打乱/欠训练 checkpoint，无法排除。
+- **结构本身的物理差异**：螺旋骨架氢键网络刚性、螺旋束堆积的集体微动可能真实产生 ENS 连续 latent 差异而不引起 SLAE 大角向变化；coil 侧链暴露更易有 rotamer/化学环境塑性，SLAE 更敏感。这是可检验假说，不是已证机制。
+- **阈值/残差化伪影**：四状态阈值 z>1、<0 是描述性；把连续 C,D 截成组会放大尾部的小偏移。HELIX/PRO 等残基类型、RSA、Cα RMSF、侧链迁移率不是全部混杂（部分已校正），但二级结构本身未被原协变量覆盖。
+
+**Decisive tests / limits**
+- 旧数据已显示：加入 helix+strand 占据率后，上一轮 ENS-only backbone N–O H-bond 度数系数从 +.429 p=.038 翻成 −.269 p=.197——表面“骨架网络协调”只是螺旋富集。**不要把 N2 写成“ENS-only 有更强 H-bond 网络”**；那是已撤回的。
+- 旧数据能做的进一步只是描述性分层（如螺旋内具体位置/末端/长度）；容易变成钓鱼。真正区分“表示偏置 vs 物理模态差异”需要替代 checkpoint/扰动消融（当前不可得）或 prospective frozen held-out 测试。
+- 建议写法：Tier 0 描述性结构—表示层发现；可假设“ENS 更偏螺旋骨架集合几何、SLAE 更偏 coil 化学环境”，不得写功能/机制。
+
+---
+
+## N3. 连续 latent 与离散 token 的分离：残差不是 token flipping，但也不是纯物理
+
+**Observation**
+- 整体螺旋的 ENSEMBITS 离散 token 确实更不稳定：L0 full-token divergence helix **.491** vs coil .380/strand .429；L1 half agreement .356 vs .411/.423；L2 .152 vs .260/.238。H_occ 与 L0 agreement ρ−.114、L0 divergence +.110、L2 agreement −.158。
+- 但把范围限定在 helix-dominant 内：ENS-only (n=12) L0 half agreement **.833** vs other-group helices (n=95) .681，差 **+0.152 [−0.030,+.309]**；L0 full divergence .333 vs .463，差 **−0.130 [−.401,+.163]**；L1 agreement +.173 [−.044,+.397]；L2 +.122 [−.014,+.282]——**所有 token 差异 CI 都跨 0，点估计方向是更稳定/更少分歧**。
+- 同时 helical ENS-only 有高连续 ENS latent 残差（+1.479 vs other helix −.261；差 +1.740 [+1.425,+2.113]；这是分组定义 + 真实尾部）、低 SLAE（−.757 vs −.052）、大 D（+2.236 vs −.209）。
+- Token–残差耦合对两模型都为正且**两个二级结构层相似**：L0 divergence vs ENS 残差 ρ +.383 helix / +.335 nonhelix；SLAE +.314/+.261；D +.135/+.071；Fisher z 全部 p≥.19。OLS 交互（L0divergence×连续 H_occ）ENS +.063 p=.778；SLAE +.006 p=.978；D +.057 p=.831。L0 divergence 主效应 ENS +.740 [+.500,+.980] p<.0001；SLAE +.601 [+.339,+.863] p<.0001。
+- Both-high helix (n=5) L0 agreement .840 但 full-token divergence 1.0（两个 token 指标不一致）；SLAE-only helix 只有 n=4（agreement .150/divergence 1.0），不可解释。
+
+**What it could mean**
+- 有用信号在 **pre-quantization 的连续 latent**：helical ENS-only 残基可以在离散 token 相对稳定（没有 flipping）时仍显示高连续 latent 残差。支持把连续 latent 作为主读数、把严格离散 rDET 降为辅助——这也与修正后 rDET 稀疏、与连续 latent 部分同编码器循环的阴性结果一致。
+- 但 token divergence 与两模型连续残差都有**通用正耦合**：在离散 token 边界不稳定处，两模型的连续残差都倾向升高。这像同编码器量化边界/局部构象不稳定性的共同影响，不是 helix 特异，也不是 ENS 独有。连续残差不是 token-free 的纯物理量。
+
+**Alternatives / limits**
+- L0 agreement 与 full divergence 是不同指标，在 both-high helix 上直接矛盾（高 agreement 但同时 divergence=1.0），提示 token 指标 noisy、受 split/定义影响；n=5/12/4 很小，CIs 都宽。
+- ENS-only 的成员定义本身用连续 ENS 残差>1，因此“高连续残差”部分是选择效应；token-stable 点判断是相对 other helices，不能过度推广。
+- 没有替代 tokenizer/encoder 消融，无法把“连续 latent 真信号”与“编码器量化前敏感性”完全分开。
+
+**Decisive tests / old-data stance**
+- 旧数据已能把“离散 token flipping”降为次要解释：不是主信号来源。
+- 下一代决定性检验是替代 checkpoint/扰动/不同 tokenizer，或独立 panel 上连续残差是否先于/独立于 token 不稳定性；当前不应再写“连续残差纯物理”。
+
+---
+
+## N4. 蛋白特异 regime：三酶复现 ≠ 同一机制三份拷贝
+
+**Observation**
+- Agreement 三酶均正，但 token 耦合按蛋白明显不同：DHFR 弱、RNase/2pu9 强（N1）。结构组成上 ENS-only 在三个蛋白中均偏 helix-dominant：DHFR **3/8**、RNase **5/6**、`2pu9_A` **4/4**（对应 other：30/139=.216、20/105=.190、45/92=.489）；均值受 RNase 高螺旋占据影响，但方向三蛋白一致。RNase/2pu9 的共享残差 token 衰减大。
+- RNase：全局 latent 漂移跟随 raw Cα RMSD ≈.97、global φ/ψ ≈.80；可能是全局模拟松弛而非局部功能信号（旧结论标为 rejected as novelty）。
+- `2pu9_A`：高 cluster 位于 cofactor-free/free-thiol 区；蛋白只有 free CYS、无 FeS/二硫几何，Cys50–Cys80 SG>3Å 全帧；R3 cluster collapse 是伪影替代解释；其高残差 cluster 的天然 redox/FeS 机制主张降级/否决。
+- DHFR：有发现集区域时间波（Met20-end、FG-core、C-term），是三者中最像局部集体动态的；但仍是 Tier 0，独立新 MD 正在跑，未完成。
+
+**What it could mean**
+- “Agreement 在三酶复现”是**同一测量层的可重复性**：两个表示对局部异质性的敏感度有共同成分。但这共同成分的物理来源可以逐蛋白不同：DHFR 可能是局部骨架动态/采样，RNase 可能混入全局松弛/漂移，2pu9 可能混入缺辅因子簇的局部不稳定。把它们平均当成“同一个机制三份证据”会过度解释。
+- DHFR 的 Temporal wave 是当前最值得保留的“可能真实局部现象”，因为它有时间区域结构而不是全局单调漂移；但待独立验证。
+
+**Alternatives**
+- 三者也可能都有真实动力学：RNase 全局呼吸/结构域运动、2pu9 缺辅因子下的蛋白固有柔性都可能真实；但“真实”不等于“天然功能机制”。旧数据只能标注替代解释，不能定论。
+- n=3 非同源蛋白不能定义普遍性/分布；选择偏差（annotation-rich named enzymes, contact ligand/ion flags）也要记住。
+
+**Decisive tests**
+- DHFR frozen `dhfr_time_envelopes_v1` 独立 MD（seed20271101 进行中；≥6 cohorts 正式 power 等条件）；RNase 需要 apo/holo 或独立力场/实验对照区分全局松弛；2pu9 需要 holo/oxidized 条件检验 cluster 伪影。旧数据不支持再声称 redox 机制。
+- 现阶段结论按蛋白分开写，不要汇总成单一机制句。
+
+---
+
+## N5. 时间分歧：结构化但在旧数据里不能推因果先后
+
+**Observation**
+- 修正后 mean|D_t|（17 重叠窗）：DHFR **0.979**、RNase **0.954**、2pu9 **0.945**；ENS-dominant 比例 48.7%/51.2%/50.6%；|D_t|>1 约 40.3%/41.3%/40.1%；persistent ENS 53/52/44；persistent SLAE 60/48/46；intermittent 72/47/41。
+- 非重叠敏感性（仅 W1/5/9/13/17 五个粗窗）仍保留：mean|D| 0.991/0.943/0.927；ENS-dom fractions .482/.513/.502；>1 fractions .409/.400/.375。说明现象不是纯重叠造成的数值伪重复（但仍同三条轨迹）。
+- DHFR 例子：Gly121 SLAE-dominant 14/17 windows，早期强负（w1 −2.40→w6 −4.24），w12–14 暂反转正；Glu120 早期 SLAE（w1 −2.71→w8 −0.36）到 w9 起 ENS 正（最高 +2.60）；Asn37 早期强 ENS 后消退；Asn23/Leu24/His124 等也有随时间切换。
+- 探索性 DHFR lag 交叉相关（5ns步长，重叠窗，lag+ = SLAE leading ENS）：Met20-end22–26 负 lag 更强（lag−4 +.854, −3 +.830 vs lag0 +.119），C-term142–150 负 lags +.668/.754/.749 vs lag0 +.486 → 描述方向 ENS 领先 SLAE；FG119–123 无清晰领先（负 lags −.33~0，正 lag .13–.14）；per-residue posthoc 正lag相关>0.5/0.6 候选 42/159 是 selection-biased。
+
+**What it could mean**
+- 两模型对“局部异质性在哪里”的判断随 100ns 时间显著漂移；若超出估计噪声，说明 backbone geometric 表示与 all-atom chemical-environment 表示的响应并不同步，可能是双向/区域依赖的，而非单向“微环境 priming → 骨架变化”。“ENS→SLAE”的负 lag 方向若真实，同样可以解释为 backbone 集合几何变化后伴随侧链环境重排；但当前不能声称。
+- 也可能只是时间窗有限、每条轨迹仅三段、窗口重叠导致估计相关性噪声；per-residue 事后挑选很容易产生看似强的 lag。
+
+**Alternatives / limits**
+- 17 个20ns窗步长5ns高度重叠；5ns lag 步长相对20ns窗宽只有4个lag/窗宽，且窗间大量重叠，有效独立时间点极少；mean|D_t| 在非重叠粗窗保留说明不是纯重叠伪影，但不证明动力学真实或可重复。
+- 每个蛋白只有 R1–R3 三条发现轨迹，ENSEMBITS/SLAE 读的是同一批轨迹；没有独立轨迹的 temporal disagreement 复现。
+- 独立 DHFR MD 将首次检验的是冻结的区域时间包络 primary contrasts；D_t 时间分歧/lead-lag 不是该冻结主终点，若要在新 MD 上看只能算单独标注的探索性扩展，不能冒充 frozen confirmation。
+
+**Old-data stance**
+- 可写：时间分歧大且区域依赖，非重叠粗窗下仍存在；Gly121/Glu120 等是描述性例子；没有普适 SLAE-first。
+- 不可写：微环境 priming、因果先后、普适时间波律、ENS 先动机制。等独立 MD。
+
+---
+
+## N6. 选择性组：大多是结构空间尾部，而非独立新表型
+
+**Observation（修正后/对照后）**
+- 组定义 z>1/<0 是描述性阈值；修正后分组 both-high20/ENS-only18/SLAE-only19/other336。
+- ENS-only 原始“侧链安静”：未校正 raw sidechain RMSF −0.118 Å（perm p=.533）；校正/匹配后 ENS-only −0.068 [−0.161,+0.026] p=.156；matched +0.028 [−0.093,+0.160]。RSA/CA 校正后也 CI 跨0。唯一留下的稳定描述是 helix-rich（N2）。
+- SLAE-only 原始“侧链迁移率更高”：matched +0.311 [+0.068,+0.602] 但全同型对照 +0.204 [−0.074,+.557]、OLS 校正 +.122 [−.026,+.270] p=.105（估计器依赖）；RSA 超额校正后塌到 +.001。
+- SLAE-only 带电残基富集：9/19=47.4% vs other 77/336=22.9%，Fisher OR3.03 p=.0249，within-protein permutation p=.0262（未校正、小 n；ENS-only 5/18=27.8% 不富集）。这是一条组成线索，而非机制。
+- χ2/χ3 较长扭转幅度/占据：pooled SLAE-only 偏高，但 matched controls 未完全平衡 mobility，校正 raw sidechain RMSF 后 χ2 幅度系数从 +.120→+.043 CI[−.035,+.121] p=.28；χ3 残基类型校正后已零；残余相关弱（χ2 ENS−.021/SLAE+.141；χ3 −.176/+.063）。χ1 幅度不升高（ENS .169/SLAE .179/both .257/other .195）。
+- 侧链极性伙伴数无 SLAE-only 增强（adjusted −.054 [−.341,+.232] p=.711）；packing 原始 SLAE 偏少但校正 RSA/迁移率后塌到0；ENS-only backbone N–O 度数校正后正，但加 DSSP helix/strand 后消失（已撤回，见 N2）。
+- 已撤回/否决还有：严格 rDET 主信号（稀疏：DHFR1/159、RNase15/124、2pu9 9/110）、rotamer 转换率、DSSP switching、χ1 宽度、2pu9 redox/FeS、高 BW=功能机制、tokens alone、continuous residual 纯常规柔性等。
+
+**What it could mean**
+- ENS-only/SLAE-only 更像是**回归残差空间的两端尾部**，和二级结构/组成/暴露/迁移率高度缠绕；把它们实体化成两个“表型”或找机制，很可能只是在重描述 alpha-helix vs coil/极性侧链的常规结构差异。
+- 例外线索是 SLAE-only 带电富集（以及 coil-rich），它提示 SLAE 角向塑性可能对暴露带电侧链的 rotamer/化学环境更敏感——这是合理的表示层解释，但组成与结构本身已能解释大部分，未证独特化学机制。
+
+**Strategic implication**
+- 应把主要叙述转向**连续分数 C=(E+A)/2 与 D=E−A（即 ENS 残差 − SLAE 残差）**（避免任意二值阈值造成人为类别）和 N1/N2/N3 的测量/表示问题；不要再用 ENS-only/SLAE-only 二值标签做机制故事。
+- 若继续旧数据，只做有判别力的检验（例如 token-adjusted/连续分数与结构的定量关系）；不再切新的二值亚组钓鱼。
+
+---
+
+## N7. 已撤回/否决线索清单（防止换名复活）
+
+- Strict discrete rDET 作为主信号：稀疏（DHFR1/159、RNase15/124、2pu9 9/110），与连续 latent 部分同编码器循环。
+- High BW/高残差自动=功能/新机制：RNase 全局漂移随 raw RMSD/globalφψ，可能松弛。
+- 2pu9 cluster 证明天然 redox/FeS：只有 free CYS、无 FeS/二硫几何；R3 collapse 伪影替代。
+- tokens 单独解释全部残差：token 调整后偏相关仍正；但 RNase/2pu9 衰减显著。
+- χ1 宽度升高解释 SLAE-only：撤回（修正后 ENS .169/SLAE .179）。
+- χ2/χ3 较长扭转差异为独立组特异增量：未建立（校正后塌/衰减）。
+- SLAE-only 原始侧链迁移率普适升高：估计器依赖、非普适。
+- rotamer transition frequency、DSSP switching 解释选择性残差：不支持。
+- ENS-only 原始 quiet sidechain 签名 robust：不 robust。
+- ENS-only backbone N–O 协调独立高阶签名：撤回（α-helix 富集解释）。
+- 全局 helix 连续残差偏置或 helix 特异 token-instability 伪影：不支持。
+- 任何机制/功能/因果/治疗/疾病/biomarker 声明：均无证据，最多 Tier 0 假说/测量层候选。
+
+## 2. 旧数据能回答 vs 不能回答
+
+**能（已有统计支持）**
+- 两表示存在中等强度、跨三酶、经 token 调整后仍正的连续残差正相关（测量层）。
+- 修正后残差与常规 RMSF/χ1/RSA/raw φψ 不等价；但残差并非纯物理、token 边界有贡献。
+- 结构与组成：ENS-only helix-rich；SLAE-only/both coil-rich；SLAE-only 名义带电富集；这些是描述性结构差异。
+- 螺旋整体 token 更不稳定，helical ENS-only 点估计较稳；token–残差耦合通用。
+- 时间分歧大、区域依赖；非重叠敏感性保留定性；无普适单向 lead。
+- 多个早期机制候选被对照/校正解释或撤回。
+
+**不能（旧数据永远不能单独判定）**
+- 因果方向/功能意义/机制/治疗靶点。
+- 编码器结构偏置 vs 真实物理模态差异（缺替代 checkpoint/扰动/独立数据）。
+- 三酶以外的普遍性（n=3，选择基于 annotation-rich）。
+- DHFR 时间波是否独立复现（需完成新 MD frozen validation）。
+- ENSEMBITS/SLAE 预训练数据泄漏/折叠熟悉度对结果的定量影响（仅部分审计/无完整 SLAE overlap map）。
+
+## 3. 建议的下一步（旧数据优先）
+
+1. **不再开新外部数据/大规模试验**；把本 memo 的 N1–N7 作为项目总解读基线，所有未来稿/汇报按此表述分级。
+2. **如果还要动旧数据**：只做能区分上述替代解释的有界复核——例如把连续分数 C,D（不做二值组）与结构/二级结构/token 的关系定量化；或对 N1 做 per-protein token nuisance 分解图；结果只进 nuance map，不作为新的阳性 P 値堆。
+3. **等 DHFR 独立 MD 完成**：只按冻结 `dhfr_time_envelopes_v1` 规则跑完整轨迹；单 seed 不够，未完成绝不算验证。MD 的结果无论正负都会直接更新 N4/结论层级。
+4. 写作口径：主结论=测量层 moderate shared continuous residual + 表示/结构模态差异的描述；机制、功能、微环境 priming 暂全部留在 Tier 0/待验证或 withdrawn。
+
+## 4. 证据来源（canonical old artifacts）
+
+- `REPORT.md` / `CONCISE_REPORT.md` / `05-analysis/STATUS_REPORT.md`。
+- `05-analysis/research_directions_agree_disagree.md`、`research_directions_shortlist.md`。
+- `05-analysis/results/slae_panel/cross_model_three_enzymes_report.md`、`cross_model_disagreement_report.md`（§1–§11）、`cross_model_disagreement_summary.json`、`cross_model_temporal_disagreement_summary.json`。
+- `sidechain_torsion_audit.md/.json`、`matched_control_reanalysis.md/.json`、`hbond_contact_group_summary.md/.json`、`backbone_geometry_collective_summary.md/.json`、`helix_stratified_representation_summary.md/.json`。
+- `05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json`（frozen before validation data；发现集 base commit edcac8c）。
+- `05-analysis/discovery_log.md`（append-only 历史含 superseded 行；仅作历史，不复引旧数值）。

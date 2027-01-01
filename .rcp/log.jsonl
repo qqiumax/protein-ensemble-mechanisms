@@ -288,5 +288,10 @@
     "at": "2027-01-01T23:46:26",
     "stage": "S4",
     "msg": "Goal round5 done: helix_stratified_representation_audit.py deterministic -> helix_stratified_representation_summary.md/json/log. ENS-only helix-dominant12/18 vs other95/336 OR5.07 p=.00116; SLAE4/19 p=.606 both5/20 p=1. No global continuous residual helix bias adjusted H_occ OLS ENS+.014 p=.914, SLAE-.049 p=.657,D+.063 p=.658. Helix tokens overall more unstable L0div.491 vs coil.380/strand.429 BUT helical ENS-only L0 agreement.833 vs other helix.681 diff+.152 CI[-.030,+.309], divergence.333 vs.463 diff-.130 CI[-.401,+.163], L1/L2 diffs CIs include0. Token–residual coupling generic: L0div vs ENS ρ+.383 helix/+.335 nonhelix, SLAE+.314/+.261,D+.135/+.071 Fisher z p≥.19; OLS L0div main ENS+.740/SLAE+.601 positive both, interaction with H_occ null p=.778/.978/.831. Verdict no support global helix bias/helix-specific token-instability artifact; high continuous ENS residual with stable tokens compatible with but not proof of representation-specific sensitivity; single checkpoint no ablation. Docs section11/reports/state/manifest updated check0; commit/push."
+  },
+  {
+    "at": "2027-01-01T23:54:59",
+    "stage": "S4",
+    "msg": "Goal round8 done: wrote 05-analysis/nuance_interpretation.md consolidated old-data nuance map N1-N7 (Agreement moderate protein-dependent token coupling; helix vs coil structural-representational contrast; continuous latent != discrete token flipping but generic token coupling; protein-specific regimes; temporal region-dependent no simple priming; selective-group phenotypes mostly conventional structure tails; withdrawn ledger; can/cannot decide; next steps). Linked from REPORT/CONCISE headers; updated NEXT_ACTIONS/continuation_state ready_now empty optional only; no new experiments/external downloads; manifest updated check; commit/push."
   }
 ]
