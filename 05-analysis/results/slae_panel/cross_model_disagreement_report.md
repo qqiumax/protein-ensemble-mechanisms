@@ -85,6 +85,23 @@ Consensus-high therefore partly selects **flexible, exposed, token-unstable regi
 4. **Disagreement can be information rather than failure.** Treat it as complementary signal vs model-specific artifact hypotheses to discriminate; do not call one model “better” from this analysis alone.
 5. **Validate externally.** All current groups are in-sample discovery on three enzymes, selected with descriptive z thresholds; no statistical enrichment, functional label, or independent protein confirmation yet. This off-trail direction is Tier 0 exploratory.
 
+## 6. Direct raw sidechain-mobility test supports the two selective physical signatures
+
+Added after the first pass: from original ATLAS full trajectories (all heavy atoms, no encoder), we computed per-residue sidechain heavy-atom RMSF about each atom's trajectory mean, averaged over R1–R3. This is a raw mobility measurement, not model output. File: `raw_sidechain_mobility.csv`; merged table: `cross_model_disagreement_with_sidechain_mobility.csv`.
+
+| Group | n with sidechain | Mean Cα RMSF Å | Mean sidechain-heavy RMSF Å | Mean (sidechain−Cα) RMSF Å |
+|---|---:|---:|---:|---:|
+| Both-high | 28 | 1.108 | 1.857 | 0.749 |
+| ENS-only | 22 | 0.880 | **1.222** | **0.389** |
+| SLAE-only | 19 | 0.847 | **1.813** | **0.965** |
+| Other | 308 | 0.914 | 1.368 | 0.458 |
+
+ENS-only residues have lower sidechain mobility than ordinary residues despite high ENSEMBITS latent residual; SLAE-only residues have sidechain mobility comparable to both-high loops while their Cα RMSF remains low/ordinary and ENSEMBITS latent residual is low. SLAE-only includes e.g. DHFR Arg33 sidechain RMSF≈2.54 Å, Arg52≈3.08 Å, RNase Arg39≈3.90 Å, Gln55≈1.68 Å; ENS-only includes DHFR Ile5/Ile91/Ile94≈0.65 Å, Ala52≈1.09 Å, etc.
+
+Across 377 residues with sidechains, raw sidechain-heavy RMSF correlates only +0.059 with ENSEMBITS residual-z but **+0.257 with SLAE residual-z**; sidechain-minus-Cα RMSF correlates +0.094 with ENS residual-z and **+0.329 with SLAE residual-z**, and −0.187 with signed ENS−SLAE discordance. Within each protein, SLAE residual-z still correlates positively with raw sidechain RMSF after partialling rank Cα RMSF and χ1 circular variance (Spearman rank-residual ρ: DHFR +0.438, RNase +0.391, `2pu9_A` +0.219; n=100/100/96 non-glycine/proline-with-χ1 entries).
+
+**Updated physical reading:** the ENS-selective group is not simply generic local flexibility hidden from SLAE; its raw sidechains are relatively quiet, supporting a backbone/packing-geometry origin (or ENS-specific sensitivity). The SLAE-selective group is not an artefact of angle normalization alone: those residues have elevated raw sidechain displacement while their backbone/Cα and ENSEMBITS latent are quiet. This is direct original-coordinate support that the two representations can disagree in a physically meaningful, modality-specific way. It still does not establish function or superiority; exposed sidechain motion can be functionally inert, and ENS-only geometry could include model-specific sensitivity. Raw sidechain RMSF is itself conventional and does not replace external validation.
+
 ## Reproducibility files
 
 - Per-residue table: `05-analysis/results/slae_panel/cross_model_disagreement_per_residue.csv`

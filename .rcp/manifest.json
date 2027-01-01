@@ -254,5 +254,21 @@
     "source": "Tier0 exploratory analysis of ENSEMBITS-SLAE residual discordance",
     "added": "2027-01-01T21:19:05",
     "note": ""
+  },
+  {
+    "path": "05-analysis/research_directions_agree_disagree.md",
+    "sha256": "a4a88b7a3e269b9d20ced44176a976c21bc6f1f02de19e3de0d0a18fa4c6585e",
+    "bytes": 8742,
+    "source": "tracked research directions for cross-representation agreement (Tier1 candidate) and disagreement (Tier0 exploratory)",
+    "added": "2027-01-01T21:21:54",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/raw_sidechain_mobility.csv",
+    "sha256": "3b499e92a3df12eecd22170b3f91cc7e29f26226564b7cc64915824ba6a69f86",
+    "bytes": 20179,
+    "source": "CPU raw sidechain/all-heavy-atom RMSF per residue, original ATLAS full trajectories",
+    "added": "2027-01-01T21:21:54",
+    "note": ""
   }
 ]
