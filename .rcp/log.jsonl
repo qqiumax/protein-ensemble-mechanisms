@@ -133,5 +133,10 @@
     "at": "2027-01-01T20:43:55",
     "stage": "S4",
     "msg": "Preliminary bounded novelty scan while MD runs: found closely related TokenMD arXiv2511.10056 showing static structure-token semantic redundancy/synonyms recapitulate flexibility, and ENSEMBITS paper already validates ensemble tokenizer flexibility. Broad claims 'tokens encode flexibility' not novel. Plausible narrower methods novelty is controlled cross-model continuous residual convergence in three nonhomologous enzymes with token controls; not established priority, not mechanism."
+  },
+  {
+    "at": "2027-01-01T20:47:02",
+    "stage": "S4",
+    "msg": "Expanded novelty search: all component neighborhoods active (TokenMD synonyms, PST benchmarks, AI dynamics survey, PLM allosteric residue prediction). Narrow methods-level novelty only. Drafted prioritized downstream uses: simulation QC, perturbation triage, external allosteric-label benchmarking, cryptic pockets/variant effects longer-term. Generated in-sample consensus tables: DHFR top Asp142/Gly121/Asp122/Ala143/Asn23/Ser150; RNase Gln101/Ser15/Gln28/Asp14;2pu9 active cluster survives token adjustment but cofactor-free caveat. Not validated predictors."
   }
 ]

@@ -222,5 +222,21 @@
     "source": "bounded preliminary novelty scan for continuous ENSEMBITS residual / SLAE cross-model convergence",
     "added": "2027-01-01T20:43:54",
     "note": ""
+  },
+  {
+    "path": "05-analysis/tier1_downstream_uses.md",
+    "sha256": "cce6ca471238749eb4cc6eae1c126eb07b25b1c73996811300772b0a5743a113",
+    "bytes": 10419,
+    "source": "prioritized downstream applications and validation plan for Tier1 continuous residual candidate",
+    "added": "2027-01-01T20:47:02",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/results/slae_panel/tier1_consensus_scores_three_discovery_enzymes.csv",
+    "sha256": "c6baba7e43370801cf687129c99d69997430410396014ae74b5440877b057c70",
+    "bytes": 67163,
+    "source": "in-sample cross-model consensus residue scores, hypothesis-generating only",
+    "added": "2027-01-01T20:47:02",
+    "note": ""
   }
 ]
