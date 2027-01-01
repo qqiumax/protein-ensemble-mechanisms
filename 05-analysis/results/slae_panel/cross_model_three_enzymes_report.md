@@ -24,6 +24,26 @@ For every 20 ns overlapping window (17 per protein), SLAE embeddings were recomp
 
 The coupling is positive at every time window in all three proteins. Window-row correlations are descriptive (overlapping windows/residues are not independent), but the direction and magnitude are consistent across proteins and time.
 
+## Token-rarity / token-instability control (added after initial Tier assessment)
+
+Continuous latent residuals are not independent of the discrete tokens from the same encoder. Using all existing P100 token files, we measured each residue's full-token rarity and its half-split modal frequency / normalized entropy / unique-token count at L0, L1 and L2. Associations with ENSEMBITS continuous residual-z were:
+
+- DHFR: weak (absolute Spearman ≤0.23 across token metrics; L0 rarity +0.015, L0 half modal frequency −0.109).
+- `2pu9_A`: moderate (L0 rarity +0.389, L0 modal frequency −0.306, L0 entropy +0.317).
+- RNase A: substantial (L0 rarity +0.542, L0 modal frequency −0.563, L0 entropy +0.527).
+
+Thus in RNase A (and partly 2pu9) the continuous residual partly tracks rare/unstable discrete tokens from the same encoder, as expected for two outputs of one model. This is not an external biological confound, but it means the continuous signal is not fully separable from token instability.
+
+We therefore computed rank-based partial Spearman correlations between SLAE angular residual-z and ENSEMBITS residual-z after regressing out token metrics. Controlling each token metric individually left every correlation positive (range +0.229 to +0.398). Controlling all nine L0/L1/L2 metrics jointly gave:
+
+| Protein | Original cross-model Spearman | Partial Spearman after all 9 token metrics |
+|---|---:|---:|
+| DHFR | +0.321 | **+0.339** |
+| `2pu9_A` | +0.355 | **+0.213** |
+| RNase A | +0.394 | **+0.234** |
+
+The cross-model convergence is attenuated in RNase/2pu9 but not eliminated; DHFR is essentially unchanged. All partial correlations remain positive and moderate. Token metrics are same-encoder variables and cannot independently confirm a biological mechanism; they quantify residual coupling to quantization boundaries. Full-file token metrics are in `ensembits_token_nuisance_check.json` and partial correlations in `cross_model_partial_token_controls.json`.
+
 ## Where the signals converge
 
 - DHFR: SLAE residual highlights Gly121, Thr123, Ser148–150, His149, Ala143, Asn23 and others overlapping the Met20-end/FG/C-terminal ENSEMBITS regions; temporal profiles differ in detail, so the representations are complementary rather than identical.
@@ -39,4 +59,4 @@ The project's methods require four conditions for Tier 1:
 3. At least one relatively independent orthogonal readout agrees: met for the continuous residual candidate by independently pretrained SLAE residual plasticity, as explicitly allowed by the project criteria (SLAE orthogonal residual).
 4. At least two proteins/independent datasets same direction with effect sizes/CIs: met in three different non-homologous enzymes, full-trajectory Spearman 0.321/0.355/0.394 with CIs excluding zero, and all 51 window correlations positive.
 
-**Decision:** the **continuous ENSEMBITS latent residual candidate** can be promoted from Tier 0 to **Tier 1 — candidate signal** for measurement-level cross-representation convergence. This is not Tier 2 and does not say mechanism, causality or function. The rDET→`BW_z` association remains partly circular and is not used for this promotion. DHFR temporal-wave confirmation, 2pu9 redox function, and model-overlap/fold-familiarity risks remain separate open issues.
+**Decision:** the **continuous ENSEMBITS latent residual candidate** can be promoted from Tier 0 to **Tier 1 — candidate signal** for measurement-level cross-representation convergence. This is not Tier 2 and does not say mechanism, causality or function. The effect is moderate and partly shared with token instability in RNase/2pu9 (partial cross-model ρ≈0.21–0.34 after nine token controls), so the promotion is for a candidate signal, not a pure token-independent quantity. The rDET→`BW_z` association remains partly circular and is not used for this promotion. DHFR temporal-wave confirmation, 2pu9 redox function, and model-overlap/fold-familiarity risks remain separate open issues.

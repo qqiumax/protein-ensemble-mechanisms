@@ -123,5 +123,10 @@
     "at": "2027-01-01T18:12:02",
     "stage": "S4",
     "msg": "Tier1 promotion (measurement-level candidate only): continuous ENSEMBITS latent residual cross-modally replicated via SLAE in3 new nonhomologous enzymes; full residual Spearman0.321/0.355/0.394 CIs exclude0, all51 windows positive. DHFR time waves stillTier0 awaiting independent MD;2pu9 functional clue downgraded. MD seed01 still running concurrently while SLAE GPU jobs completed."
+  },
+  {
+    "at": "2027-01-01T18:13:54",
+    "stage": "S4",
+    "msg": "Token nuisance follow-up to Tier1: continuous ENSEMBITS residual partly tracks same-encoder token rarity/instability especially RNase(L0 rarity.542, modal-.563) and2pu9(.389,-.306), weak DHFR. SLAE-ENSEMBITS residual partial correlations after all9 token metrics: DHFR.339 unchanged,2pu9.213,RNase.234 still positive moderate. Tier1 candidate remains but moderate partly token-coupled, not pure token-independent/mechanism."
   }
 ]
