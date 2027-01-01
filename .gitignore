@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Public raw trajectories/archives: not redistributed in git
+04-data/raw/
+*.zip
+*.xtc
+*.trr
+*.tpr
+*.dcd
+*.xtc.parts/
+*.parts/
+*.tail
+
+# Large derived arrays / model outputs (tables, QC and provenance JSON remain tracked)
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+05-analysis/pilot_2027-01-01/descriptors/
+
+# Machine-local environment snapshot (recreate with rcp probe)
+.rcp/env.json

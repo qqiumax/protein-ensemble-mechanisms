@@ -1,0 +1,109 @@
+{
+  "schema": 2,
+  "project": "protein-ensemble-mechanisms",
+  "created": "2027-01-01T12:06:44",
+  "updated": "2027-01-01T12:45:19",
+  "profile": "standard",
+  "deliverable": "manuscript",
+  "deadline": null,
+  "channels": [
+    "T0"
+  ],
+  "stages": {
+    "S0": {
+      "status": "done",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [
+        ".rcp/state.json"
+      ],
+      "reason": ""
+    },
+    "S1": {
+      "status": "done",
+      "updated": "2027-01-01T12:23:59",
+      "artifacts": [
+        "01-topic/topic.md"
+      ],
+      "reason": ""
+    },
+    "S2": {
+      "status": "done",
+      "updated": "2027-01-01T12:25:15",
+      "artifacts": [
+        "02-literature/literature.md"
+      ],
+      "reason": ""
+    },
+    "S3": {
+      "status": "done",
+      "updated": "2027-01-01T12:37:15",
+      "artifacts": [
+        "03-methods/methods.md"
+      ],
+      "reason": ""
+    },
+    "S4": {
+      "status": "doing",
+      "updated": "2027-01-01T12:45:19",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S5": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S6": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S7": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S8": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S9": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    },
+    "S10": {
+      "status": "pending",
+      "updated": "2027-01-01T12:06:44",
+      "artifacts": [],
+      "reason": ""
+    }
+  },
+  "gates": {
+    "G1": {
+      "stage": "S1",
+      "at": "2027-01-01T12:24:06",
+      "by": "user",
+      "note": "用户认可两个候选信号并说继续：发现优先，先追可重复的残基级信号，再生成机制假说"
+    },
+    "G2": {
+      "stage": "S3",
+      "at": "2027-01-01T12:41:18",
+      "by": "user",
+      "note": "用户同意总体验证思路但要求放松：允许按新nuance切换token level/时间窗/稳定性定义，所有尝试登记，证据按Tier0/1/2升级，不把探索结果写成机制"
+    }
+  },
+  "lock": {
+    "at": "2027-01-01T12:41:18",
+    "reason": "用户同意总体验证思路但要求放松：允许按新nuance切换token level/时间窗/稳定性定义，所有尝试登记，证据按Tier0/1/2升级，不把探索结果写成机制",
+    "files": {
+      "03-methods/methods.md": "9cd2f4e861b9a8ad33e1e6ca238dc7ef15bf2c29361c7b359a92cb830986573e"
+    }
+  }
+}

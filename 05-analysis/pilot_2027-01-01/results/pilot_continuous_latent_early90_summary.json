@@ -1,0 +1,16 @@
+{
+  "2qev_A": {
+    "spearman_early90_vs_full100": 0.3621240749488269,
+    "top10pct_n": 15,
+    "top10pct_overlap": 4,
+    "rdet_full100_in_early_top10pct": [
+      60
+    ]
+  },
+  "3mx7_A": {
+    "spearman_early90_vs_full100": 0.2600074083220151,
+    "top10pct_n": 9,
+    "top10pct_overlap": 2,
+    "rdet_full100_in_early_top10pct": []
+  }
+}

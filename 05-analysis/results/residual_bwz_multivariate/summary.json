@@ -1,0 +1,101 @@
+{
+  "n_residues": 365,
+  "model_r2": {
+    "M0_protein_intercepts_only": 0.5812160733030123,
+    "M0_plus_log_RMSF": 0.6050578974042966,
+    "M2_plus_chi1_RSA": 0.6137550646548448
+  },
+  "coefficients": {
+    "M2": {
+      "protein_intercepts": [
+        1.1602364665391327,
+        0.7003235822841762,
+        0.5799999294505624,
+        1.359513851236616
+      ],
+      "log_RMSF": 0.19655692765380522,
+      "chi1_zero_filled": -1.5198045147038706,
+      "has_chi1": 0.8484037881577998,
+      "rsa_median": -0.09749468132637698
+    }
+  },
+  "proteins": {
+    "1utg_A": {
+      "n": 70,
+      "n_rdet": 7,
+      "mean_RMSF": 1.7301786599757998,
+      "mean_chi1_nonmissing": 0.596020525846726,
+      "mean_RSA": 0.39095473505714284,
+      "global_only_R2": 0.0,
+      "rho_BWz_with_chi1": 0.005967276318508548,
+      "rho_BWz_with_RSA": 0.23509754177237338,
+      "M2_resid_rdet_median_z": 0.5797470319795245,
+      "M2_resid_other_median_z": -0.3082984485992231,
+      "M2_resid_rdet_mean_z": 0.9550732859895401,
+      "M2_resid_other_mean_z": -0.10611925399883777,
+      "M2_resid_cliffs_delta": 0.63718820861678,
+      "MW_one_sided_p": 0.0021473550927066597,
+      "rdet_in_M2_resid_top10pct": 2,
+      "n_top10pct": 7
+    },
+    "2qev_A": {
+      "n": 145,
+      "n_rdet": 3,
+      "mean_RMSF": 0.9765469889471833,
+      "mean_chi1_nonmissing": 0.5691222270329793,
+      "mean_RSA": 0.29344875271334764,
+      "global_only_R2": 0.0,
+      "rho_BWz_with_chi1": -0.2808411033429998,
+      "rho_BWz_with_RSA": 0.06895180773878293,
+      "M2_resid_rdet_median_z": 1.4641297133801452,
+      "M2_resid_other_median_z": -0.05645613689113388,
+      "M2_resid_rdet_mean_z": 1.3259849312457324,
+      "M2_resid_other_mean_z": -0.028013766153078854,
+      "M2_resid_cliffs_delta": 0.7511737089201878,
+      "MW_one_sided_p": 0.01005546177959971,
+      "rdet_in_M2_resid_top10pct": 1,
+      "n_top10pct": 15
+    },
+    "3mx7_A": {
+      "n": 90,
+      "n_rdet": 3,
+      "mean_RMSF": 0.7853891568577096,
+      "mean_chi1_nonmissing": 0.5980811182657877,
+      "mean_RSA": 0.3426714558315182,
+      "global_only_R2": 0.0,
+      "rho_BWz_with_chi1": -0.10667080152972302,
+      "rho_BWz_with_RSA": 0.07805901963205333,
+      "M2_resid_rdet_median_z": 1.3548259974763006,
+      "M2_resid_other_median_z": -0.27896357792593035,
+      "M2_resid_rdet_mean_z": 1.5641507941591584,
+      "M2_resid_other_mean_z": -0.05393623428135036,
+      "M2_resid_cliffs_delta": 0.8390804597701149,
+      "MW_one_sided_p": 0.003455907388491658,
+      "rdet_in_M2_resid_top10pct": 1,
+      "n_top10pct": 9
+    },
+    "4xo1_A": {
+      "n": 60,
+      "n_rdet": 7,
+      "mean_RMSF": 2.33861097139512,
+      "mean_chi1_nonmissing": 0.5474888483683269,
+      "mean_RSA": 0.44356343973333334,
+      "global_only_R2": 0.0,
+      "rho_BWz_with_chi1": -0.12229579370092442,
+      "rho_BWz_with_RSA": 0.10808557932759101,
+      "M2_resid_rdet_median_z": 0.5586842031801478,
+      "M2_resid_other_median_z": -0.20497992005079055,
+      "M2_resid_rdet_mean_z": 0.69412089596077,
+      "M2_resid_other_mean_z": -0.09167634474953563,
+      "M2_resid_cliffs_delta": 0.38005390835579517,
+      "MW_one_sided_p": 0.054065693592440026,
+      "rdet_in_M2_resid_top10pct": 2,
+      "n_top10pct": 6
+    }
+  },
+  "pooled": {
+    "spearman_M2_resid_with_logRMSF": 0.026474311675299775,
+    "spearman_M2_resid_with_chi1": 0.021116266647543964,
+    "spearman_M2_resid_with_RSA": 0.010960385451984822
+  }
+}

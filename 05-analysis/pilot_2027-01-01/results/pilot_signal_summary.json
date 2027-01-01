@@ -1,0 +1,127 @@
+{
+  "n_rows": 705,
+  "proteins": {
+    "2qev_A": {
+      "n_residues": 145,
+      "n_replicas": 3,
+      "L0_same_all3": 82,
+      "L0_pairwise_agreement": 0.6850574712643679,
+      "L1_pairwise_agreement": 0.3862068965517242,
+      "L2_pairwise_agreement": 0.22758620689655173,
+      "spearman_across_residue_means": {
+        "slae_disp__vs__ca_rmsf_A": {
+          "spearman_rho": 0.28203826169107227,
+          "p_uncorrected": 0.0005885428875051563,
+          "n_residues": 145
+        },
+        "slae_disp__vs__chi1_circvar": {
+          "spearman_rho": 0.3155525629995387,
+          "p_uncorrected": 0.00020407868079897411,
+          "n_residues": 134
+        },
+        "slae_disp__vs__chi2_circvar": {
+          "spearman_rho": 0.3585787339093634,
+          "p_uncorrected": 0.00014912206406461476,
+          "n_residues": 107
+        },
+        "slae_disp__vs__slae_mean_norm": {
+          "spearman_rho": 0.440780979373327,
+          "p_uncorrected": 2.8807457517084952e-08,
+          "n_residues": 145
+        },
+        "ca_rmsf_A__vs__chi1_circvar": {
+          "spearman_rho": 0.5497549844761157,
+          "p_uncorrected": 6.004282107127157e-12,
+          "n_residues": 134
+        }
+      },
+      "cross_replica_reproducibility": {
+        "ca_rmsf_A": {
+          "pairwise_spearman": [
+            0.8568375059045819,
+            0.8853487639741772,
+            0.8662297276019525
+          ],
+          "mean": 0.8694719991602372
+        },
+        "chi1_circvar": {
+          "pairwise_spearman": [
+            0.6842005511290665,
+            0.7204952680207983,
+            0.5773463509520069
+          ],
+          "mean": 0.6606807233672906
+        },
+        "slae_disp": {
+          "pairwise_spearman": [
+            0.7587269721303731,
+            0.7738860022043773,
+            0.8109077310659738
+          ],
+          "mean": 0.7811735684669081
+        }
+      }
+    },
+    "3mx7_A": {
+      "n_residues": 90,
+      "n_replicas": 3,
+      "L0_same_all3": 64,
+      "L0_pairwise_agreement": 0.7888888888888889,
+      "L1_pairwise_agreement": 0.4962962962962963,
+      "L2_pairwise_agreement": 0.32222222222222224,
+      "spearman_across_residue_means": {
+        "slae_disp__vs__ca_rmsf_A": {
+          "spearman_rho": 0.06735811005473927,
+          "p_uncorrected": 0.5281714981415057,
+          "n_residues": 90
+        },
+        "slae_disp__vs__chi1_circvar": {
+          "spearman_rho": 0.36196301564722616,
+          "p_uncorrected": 0.001417889145140508,
+          "n_residues": 75
+        },
+        "slae_disp__vs__chi2_circvar": {
+          "spearman_rho": 0.3354978354978355,
+          "p_uncorrected": 0.012279490030898605,
+          "n_residues": 55
+        },
+        "slae_disp__vs__slae_mean_norm": {
+          "spearman_rho": 0.5142610198789973,
+          "p_uncorrected": 2.1642659146414087e-07,
+          "n_residues": 90
+        },
+        "ca_rmsf_A__vs__chi1_circvar": {
+          "spearman_rho": 0.5138833570412518,
+          "p_uncorrected": 2.412343587408054e-06,
+          "n_residues": 75
+        }
+      },
+      "cross_replica_reproducibility": {
+        "ca_rmsf_A": {
+          "pairwise_spearman": [
+            0.8966127505453348,
+            0.9330123060460138,
+            0.9380499650162571
+          ],
+          "mean": 0.9225583405358685
+        },
+        "chi1_circvar": {
+          "pairwise_spearman": [
+            0.7361593172119487,
+            0.691379800853485,
+            0.6572972972972974
+          ],
+          "mean": 0.694945471787577
+        },
+        "slae_disp": {
+          "pairwise_spearman": [
+            0.8288677614520311,
+            0.8539572786763798,
+            0.7999917685310943
+          ],
+          "mean": 0.8276056028865018
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "2qev_A_R1": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A_prod_R1_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\2qev_A_R1__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 145,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      145,
+      3,
+      3
+    ]
+  },
+  "2qev_A_R2": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A_prod_R2_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\2qev_A_R2__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 145,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      145,
+      3,
+      3
+    ]
+  },
+  "2qev_A_R3": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A_prod_R3_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\2qev_A\\2qev_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\2qev_A_R3__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 145,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      145,
+      3,
+      3
+    ]
+  },
+  "3mx7_A_R1": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A_prod_R1_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\3mx7_A_R1__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 90,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      90,
+      3,
+      3
+    ]
+  },
+  "3mx7_A_R2": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A_prod_R2_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\3mx7_A_R2__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 90,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      90,
+      3,
+      3
+    ]
+  },
+  "3mx7_A_R3": {
+    "source_trajectory": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A_prod_R3_fit.xtc",
+    "source_topology": "D:\\workspace\\research\\microenv-precursor-transitions\\04-data\\raw\\atlas\\extracted\\3mx7_A\\3mx7_A.pdb",
+    "source_slae_baseline": "D:\\workspace\\research\\microenv-precursor-transitions\\05-analysis\\results\\embeddings\\3mx7_A_R3__baseline__base.npz",
+    "n_frames": 90,
+    "n_residues": 90,
+    "frames_sha256_consistent_with_slae_frames": true,
+    "first_frame": 100,
+    "last_frame": 990,
+    "first_time_ps": 1000.0,
+    "last_time_ps": 9900.0,
+    "interval_ps": 100.0,
+    "units": "Angstrom; atom order N, CA, C",
+    "shape": [
+      90,
+      90,
+      3,
+      3
+    ]
+  }
+}

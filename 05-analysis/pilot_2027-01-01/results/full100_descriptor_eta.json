@@ -1,0 +1,158 @@
+{
+  "2qev_A": {
+    "n": 3,
+    "rdet_eta": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "eta2_full100": 0.021447723731398582,
+        "between_over_within": 0.06509584188461304
+      },
+      {
+        "resid": 102,
+        "resname": "THR",
+        "eta2_full100": 0.034336403012275696,
+        "between_over_within": 0.1056053414940834
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "eta2_full100": 0.030322708189487457,
+        "between_over_within": 0.09287464618682861
+      }
+    ],
+    "median_rdet": 0.030322708189487457,
+    "median_other": 0.021750032901763916,
+    "mwu_p": 0.14826782047748566,
+    "top10_eta": [
+      {
+        "resid": 141,
+        "resname": "LYS",
+        "eta2_full100": 0.06697013974189758
+      },
+      {
+        "resid": 20,
+        "resname": "CYS",
+        "eta2_full100": 0.06092585250735283
+      },
+      {
+        "resid": 143,
+        "resname": "LEU",
+        "eta2_full100": 0.060225993394851685
+      },
+      {
+        "resid": 140,
+        "resname": "ASP",
+        "eta2_full100": 0.0579494833946228
+      },
+      {
+        "resid": 48,
+        "resname": "TYR",
+        "eta2_full100": 0.05331610515713692
+      },
+      {
+        "resid": 139,
+        "resname": "TYR",
+        "eta2_full100": 0.051856085658073425
+      },
+      {
+        "resid": 84,
+        "resname": "GLN",
+        "eta2_full100": 0.05041251331567764
+      },
+      {
+        "resid": 44,
+        "resname": "LEU",
+        "eta2_full100": 0.04855375364422798
+      },
+      {
+        "resid": 115,
+        "resname": "GLU",
+        "eta2_full100": 0.046750135719776154
+      },
+      {
+        "resid": 103,
+        "resname": "THR",
+        "eta2_full100": 0.0464923232793808
+      }
+    ]
+  },
+  "3mx7_A": {
+    "n": 3,
+    "rdet_eta": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "eta2_full100": 0.01975802704691887,
+        "between_over_within": 0.05986415222287178
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "eta2_full100": 0.04615458473563194,
+        "between_over_within": 0.14371204376220703
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "eta2_full100": 0.03856206312775612,
+        "between_over_within": 0.1191229298710823
+      }
+    ],
+    "median_rdet": 0.03856206312775612,
+    "median_other": 0.012730725109577179,
+    "mwu_p": 0.0030473272781819105,
+    "top10_eta": [
+      {
+        "resid": 1,
+        "resname": "MET",
+        "eta2_full100": 0.06159302592277527
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "eta2_full100": 0.04615458473563194
+      },
+      {
+        "resid": 2,
+        "resname": "THR",
+        "eta2_full100": 0.04441691190004349
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "eta2_full100": 0.03856206312775612
+      },
+      {
+        "resid": 46,
+        "resname": "PHE",
+        "eta2_full100": 0.03420199453830719
+      },
+      {
+        "resid": 41,
+        "resname": "ARG",
+        "eta2_full100": 0.028292018920183182
+      },
+      {
+        "resid": 44,
+        "resname": "TRP",
+        "eta2_full100": 0.027307746931910515
+      },
+      {
+        "resid": 37,
+        "resname": "LYS",
+        "eta2_full100": 0.02624616213142872
+      },
+      {
+        "resid": 40,
+        "resname": "ILE",
+        "eta2_full100": 0.024453645572066307
+      },
+      {
+        "resid": 31,
+        "resname": "VAL",
+        "eta2_full100": 0.02364538423717022
+      }
+    ]
+  }
+}

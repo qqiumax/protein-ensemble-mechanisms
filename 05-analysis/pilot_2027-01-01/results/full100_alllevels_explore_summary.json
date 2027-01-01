@@ -1,0 +1,220 @@
+{
+  "2qev_A": {
+    "L0": {
+      "ge100": {
+        "internal": 67,
+        "stable_and_divergent": 3
+      },
+      "ge90": {
+        "internal": 70,
+        "stable_and_divergent": 3
+      },
+      "ge80": {
+        "internal": 77,
+        "stable_and_divergent": 7
+      },
+      "ge70": {
+        "internal": 83,
+        "stable_and_divergent": 12
+      },
+      "ge60": {
+        "internal": 87,
+        "stable_and_divergent": 15
+      },
+      "ge50": {
+        "internal": 96,
+        "stable_and_divergent": 23
+      },
+      "strict_resids_indices": [
+        59,
+        101,
+        128
+      ],
+      "mean_frac_per_rep": [
+        0.8089655172413794,
+        0.8317241379310344,
+        0.8406896551724138
+      ],
+      "n_full_divergent": 56
+    },
+    "L1": {
+      "ge100": {
+        "internal": 12,
+        "stable_and_divergent": 1
+      },
+      "ge90": {
+        "internal": 18,
+        "stable_and_divergent": 3
+      },
+      "ge80": {
+        "internal": 22,
+        "stable_and_divergent": 6
+      },
+      "ge70": {
+        "internal": 22,
+        "stable_and_divergent": 6
+      },
+      "ge60": {
+        "internal": 28,
+        "stable_and_divergent": 10
+      },
+      "ge50": {
+        "internal": 39,
+        "stable_and_divergent": 18
+      },
+      "strict_resids_indices": [
+        19
+      ],
+      "mean_frac_per_rep": [
+        0.5682758620689654,
+        0.5717241379310344,
+        0.6117241379310344
+      ],
+      "n_full_divergent": 109
+    },
+    "L2": {
+      "ge100": {
+        "internal": 3,
+        "stable_and_divergent": 0
+      },
+      "ge90": {
+        "internal": 7,
+        "stable_and_divergent": 0
+      },
+      "ge80": {
+        "internal": 13,
+        "stable_and_divergent": 5
+      },
+      "ge70": {
+        "internal": 16,
+        "stable_and_divergent": 6
+      },
+      "ge60": {
+        "internal": 17,
+        "stable_and_divergent": 6
+      },
+      "ge50": {
+        "internal": 19,
+        "stable_and_divergent": 8
+      },
+      "strict_resids_indices": [],
+      "mean_frac_per_rep": [
+        0.41655172413793096,
+        0.4103448275862069,
+        0.43310344827586206
+      ],
+      "n_full_divergent": 122
+    }
+  },
+  "3mx7_A": {
+    "L0": {
+      "ge100": {
+        "internal": 54,
+        "stable_and_divergent": 3
+      },
+      "ge90": {
+        "internal": 58,
+        "stable_and_divergent": 3
+      },
+      "ge80": {
+        "internal": 61,
+        "stable_and_divergent": 3
+      },
+      "ge70": {
+        "internal": 64,
+        "stable_and_divergent": 3
+      },
+      "ge60": {
+        "internal": 66,
+        "stable_and_divergent": 4
+      },
+      "ge50": {
+        "internal": 68,
+        "stable_and_divergent": 4
+      },
+      "strict_resids_indices": [
+        28,
+        44,
+        46
+      ],
+      "mean_frac_per_rep": [
+        0.8888888888888888,
+        0.8533333333333333,
+        0.9133333333333333
+      ],
+      "n_full_divergent": 17
+    },
+    "L1": {
+      "ge100": {
+        "internal": 17,
+        "stable_and_divergent": 2
+      },
+      "ge90": {
+        "internal": 22,
+        "stable_and_divergent": 3
+      },
+      "ge80": {
+        "internal": 28,
+        "stable_and_divergent": 3
+      },
+      "ge70": {
+        "internal": 33,
+        "stable_and_divergent": 5
+      },
+      "ge60": {
+        "internal": 36,
+        "stable_and_divergent": 6
+      },
+      "ge50": {
+        "internal": 43,
+        "stable_and_divergent": 8
+      },
+      "strict_resids_indices": [
+        6,
+        44
+      ],
+      "mean_frac_per_rep": [
+        0.7133333333333334,
+        0.7177777777777777,
+        0.7611111111111111
+      ],
+      "n_full_divergent": 42
+    },
+    "L2": {
+      "ge100": {
+        "internal": 7,
+        "stable_and_divergent": 2
+      },
+      "ge90": {
+        "internal": 9,
+        "stable_and_divergent": 3
+      },
+      "ge80": {
+        "internal": 13,
+        "stable_and_divergent": 4
+      },
+      "ge70": {
+        "internal": 18,
+        "stable_and_divergent": 7
+      },
+      "ge60": {
+        "internal": 21,
+        "stable_and_divergent": 9
+      },
+      "ge50": {
+        "internal": 26,
+        "stable_and_divergent": 12
+      },
+      "strict_resids_indices": [
+        28,
+        44
+      ],
+      "mean_frac_per_rep": [
+        0.5533333333333333,
+        0.5322222222222222,
+        0.5433333333333333
+      ],
+      "n_full_divergent": 65
+    }
+  }
+}

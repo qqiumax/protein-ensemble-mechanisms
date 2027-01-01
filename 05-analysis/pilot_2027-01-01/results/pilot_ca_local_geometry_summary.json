@@ -1,0 +1,102 @@
+{
+  "2qev_A": {
+    "n_valid": 137,
+    "n_rdet_valid": 3,
+    "median_BW_other": 0.5763887937796033,
+    "rdet_BW_energy": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "BW_energy": 0.21090843169608736
+      },
+      {
+        "resid": 102,
+        "resname": "THR",
+        "BW_energy": 1.422770577574887
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "BW_energy": 1.1371316250419006
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.33554935356137594,
+    "top5_BW_energy_resids": [
+      {
+        "resid": 43,
+        "resname": "ALA",
+        "BW_energy": 6.586504841228951
+      },
+      {
+        "resid": 46,
+        "resname": "PHE",
+        "BW_energy": 5.173742184984903
+      },
+      {
+        "resid": 47,
+        "resname": "VAL",
+        "BW_energy": 4.421246674064945
+      },
+      {
+        "resid": 44,
+        "resname": "LEU",
+        "BW_energy": 3.9915746353504296
+      },
+      {
+        "resid": 40,
+        "resname": "VAL",
+        "BW_energy": 3.734879467943939
+      }
+    ]
+  },
+  "3mx7_A": {
+    "n_valid": 82,
+    "n_rdet_valid": 3,
+    "median_BW_other": 0.46423944034447484,
+    "rdet_BW_energy": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "BW_energy": 0.4807521355779332
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_energy": 0.508315937579764
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "BW_energy": 0.42462803747654454
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.5185185185185186,
+    "top5_BW_energy_resids": [
+      {
+        "resid": 52,
+        "resname": "GLU",
+        "BW_energy": 2.7633372948904853
+      },
+      {
+        "resid": 19,
+        "resname": "ILE",
+        "BW_energy": 1.61150381294171
+      },
+      {
+        "resid": 39,
+        "resname": "GLU",
+        "BW_energy": 1.371684170577806
+      },
+      {
+        "resid": 48,
+        "resname": "LEU",
+        "BW_energy": 1.312846245641947
+      },
+      {
+        "resid": 20,
+        "resname": "GLU",
+        "BW_energy": 1.2897000216451153
+      }
+    ]
+  }
+}

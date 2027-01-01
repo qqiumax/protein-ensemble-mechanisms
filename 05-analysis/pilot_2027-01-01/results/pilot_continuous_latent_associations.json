@@ -1,0 +1,106 @@
+{
+  "2qev_A": {
+    "associations": {
+      "BW_phi_psi": {
+        "spearman_rho": 0.25925424340917297,
+        "n": 143
+      },
+      "phi_psi_energy_BW": {
+        "spearman_rho": 0.2969562520872095,
+        "n": 136
+      },
+      "ca_local_energy_BW": {
+        "spearman_rho": 0.29426699273806634,
+        "n": 137
+      },
+      "ca_shell_energy_BW": {
+        "spearman_rho": 0.5070382616910722,
+        "n": 145
+      },
+      "ca_rmsf_A": {
+        "spearman_rho": 0.2674106439930719,
+        "n": 145
+      },
+      "chi1_circvar": {
+        "spearman_rho": 0.2066983378845123,
+        "n": 134
+      },
+      "rsa_median": {
+        "spearman_rho": 0.05816036120483261,
+        "n": 145
+      },
+      "slae_disp": {
+        "spearman_rho": 0.1747205164541017,
+        "n": 145
+      },
+      "slae_mean_norm": {
+        "spearman_rho": -0.03571878444339474,
+        "n": 145
+      },
+      "slae_rel": {
+        "spearman_rho": 0.22283105022831046,
+        "n": 145
+      },
+      "slae_ang": {
+        "spearman_rho": 0.21970949456778455,
+        "n": 145
+      }
+    },
+    "bwz_q90": 3.0651618988563882,
+    "rdet_in_top10pct": 1,
+    "n_rdet": 3,
+    "n_top10pct": 15
+  },
+  "3mx7_A": {
+    "associations": {
+      "BW_phi_psi": {
+        "spearman_rho": 0.3058539678066993,
+        "n": 88
+      },
+      "phi_psi_energy_BW": {
+        "spearman_rho": 0.269884085441423,
+        "n": 87
+      },
+      "ca_local_energy_BW": {
+        "spearman_rho": 0.4642200237263417,
+        "n": 82
+      },
+      "ca_shell_energy_BW": {
+        "spearman_rho": 0.283681112894596,
+        "n": 90
+      },
+      "ca_rmsf_A": {
+        "spearman_rho": 0.14498086183479442,
+        "n": 90
+      },
+      "chi1_circvar": {
+        "spearman_rho": 0.305348506401138,
+        "n": 75
+      },
+      "rsa_median": {
+        "spearman_rho": 0.06003210272873195,
+        "n": 90
+      },
+      "slae_disp": {
+        "spearman_rho": 0.21440507058484587,
+        "n": 90
+      },
+      "slae_mean_norm": {
+        "spearman_rho": -0.15828291558628635,
+        "n": 90
+      },
+      "slae_rel": {
+        "spearman_rho": 0.33848623286825535,
+        "n": 90
+      },
+      "slae_ang": {
+        "spearman_rho": 0.3531053216446475,
+        "n": 90
+      }
+    },
+    "bwz_q90": 2.3427818721130396,
+    "rdet_in_top10pct": 1,
+    "n_rdet": 3,
+    "n_top10pct": 9
+  }
+}

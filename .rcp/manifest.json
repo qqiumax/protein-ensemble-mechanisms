@@ -1,0 +1,82 @@
+[
+  {
+    "path": "04-data/selected_panel.csv",
+    "sha256": "f5be44e2553fbced44536003b42d40dde92e5e8a67b801e4dfef5092648c1bb6",
+    "bytes": 10035,
+    "source": "ATLAS metadata 2024_11_18_ATLAS_info.tsv + metadata-only curated selection script sha256 6aa500d56f74adc60478a8b1f6b6f029adba183f719d086c3abeedd5b5c69125",
+    "added": "2027-01-01T12:47:02",
+    "note": ""
+  },
+  {
+    "path": "04-data/tools/resumable_range_download.py",
+    "sha256": "10fbce8e4537eb325b1627c6e7d280b538f471d6cf9436ad2074c101863d085b",
+    "bytes": 5057,
+    "source": "project-written resumable curl Range downloader",
+    "added": "2027-01-01T12:49:39",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/extract_atlas_backbone.py",
+    "sha256": "ce329acc52eae074b403c1cb4ebe608039d5214f491bb1c9cfc16594332e080f",
+    "bytes": 3325,
+    "source": "project-written S4 extraction script",
+    "added": "2027-01-01T12:51:59",
+    "note": ""
+  },
+  {
+    "path": "04-data/derived/inherited_extra/1utg_A_extraction_qc.json",
+    "sha256": "f631770274947dcb0d96176d18737a1216920bee61545a113dfefac1f8a50845",
+    "bytes": 7762,
+    "source": "extract_atlas_backbone.py from sibling verified ATLAS",
+    "added": "2027-01-01T13:06:35",
+    "note": ""
+  },
+  {
+    "path": "04-data/derived/inherited_extra/4xo1_A_extraction_qc.json",
+    "sha256": "d24812abf00b5ac84d8ee9e467550bf6af662186d589d69e0b61f32882d70d57",
+    "bytes": 7759,
+    "source": "extract_atlas_backbone.py from sibling verified ATLAS",
+    "added": "2027-01-01T13:06:36",
+    "note": ""
+  },
+  {
+    "path": "04-data/raw/atlas/archives/3dau_A_protein.zip",
+    "sha256": "f5ad346eac8442e9ab07146c03a91ae71fa2ffc24fc9d6d3cf207823f1b1087f",
+    "bytes": 351623997,
+    "source": "ATLAS v2 REST protein/3dau_A; 351623997 bytes; resumable parallel Range download; zip CRC passed",
+    "added": "2027-01-01T13:24:40",
+    "note": ""
+  },
+  {
+    "path": "04-data/raw/atlas/archives/3dau_A_protein.zip.sha256",
+    "sha256": "ec5318e50b35d100ea8b08a5b7a80aa506bb38fa14f9ca29849d9e26a23aa371",
+    "bytes": 86,
+    "source": "SHA256 recorded by resumable_range_download.py",
+    "added": "2027-01-01T13:24:41",
+    "note": ""
+  },
+  {
+    "path": "04-data/README.md",
+    "sha256": "3adca1cd9d53edc616d515e2965989b6fe0b3dec3fc1c78aa4f82bfac55462b8",
+    "bytes": 5790,
+    "source": "ledger updated after 3dau_A verified download/extraction",
+    "added": "2027-01-01T13:27:37",
+    "note": ""
+  },
+  {
+    "path": "04-data/derived/panel_backbone/3dau_A_extraction_qc.json",
+    "sha256": "d72713b493ee8e896c49b71c43e9d57be86008a89e4a08ca9be0d72fda6f4913",
+    "bytes": 7759,
+    "source": "P100 backbone extraction QC from verified ATLAS 3dau_A archive",
+    "added": "2027-01-01T13:27:37",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/tokenize_panel_ensembits.py",
+    "sha256": "0f2d72b1407f81487e7933acee0ef33cdfd0633fb16724478803c6ac24b71341",
+    "bytes": 3719,
+    "source": "updated archive fallback path",
+    "added": "2027-01-01T13:27:37",
+    "note": ""
+  }
+]

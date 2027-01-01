@@ -1,0 +1,171 @@
+{
+  "note": "10 seeded random balanced 45/45 frame splits per replica; exploratory pilot.",
+  "proteins": {
+    "2qev_A": {
+      "L0": {
+        "mean_split_agreement_per_replica": [
+          0.8551724137931035,
+          0.850344827586207,
+          0.8758620689655172
+        ],
+        "overall_mean_split_agreement": 0.8604597701149426,
+        "n_full_divergent": 63,
+        "n_rdet_min_stability_ge80pct": 21,
+        "n_rdet_min_stability_ge90pct": 17,
+        "n_rdet_all_10_splits_stable": 13,
+        "rdet_all10_resids": [
+          9,
+          10,
+          36,
+          58,
+          60,
+          66,
+          106,
+          112,
+          119,
+          130,
+          131,
+          142,
+          143
+        ],
+        "rdet_ge90_resids": [
+          5,
+          9,
+          10,
+          36,
+          58,
+          60,
+          66,
+          67,
+          69,
+          88,
+          106,
+          112,
+          119,
+          130,
+          131,
+          142,
+          143
+        ]
+      },
+      "L1": {
+        "mean_split_agreement_per_replica": [
+          0.6537931034482759,
+          0.6462068965517241,
+          0.6275862068965518
+        ],
+        "overall_mean_split_agreement": 0.6425287356321838,
+        "n_full_divergent": 111,
+        "n_rdet_min_stability_ge80pct": 14,
+        "n_rdet_min_stability_ge90pct": 8,
+        "n_rdet_all_10_splits_stable": 5,
+        "rdet_all10_resids": [
+          9,
+          66,
+          67,
+          142,
+          143
+        ],
+        "rdet_ge90_resids": [
+          9,
+          60,
+          66,
+          67,
+          97,
+          99,
+          142,
+          143
+        ]
+      },
+      "L2": {
+        "mean_split_agreement_per_replica": [
+          0.5137931034482759,
+          0.44206896551724134,
+          0.47310344827586215
+        ],
+        "overall_mean_split_agreement": 0.4763218390804597,
+        "n_full_divergent": 125,
+        "n_rdet_min_stability_ge80pct": 8,
+        "n_rdet_min_stability_ge90pct": 3,
+        "n_rdet_all_10_splits_stable": 2,
+        "rdet_all10_resids": [
+          142,
+          145
+        ],
+        "rdet_ge90_resids": [
+          121,
+          142,
+          145
+        ]
+      }
+    },
+    "3mx7_A": {
+      "L0": {
+        "mean_split_agreement_per_replica": [
+          0.8822222222222222,
+          0.8533333333333335,
+          0.8944444444444445
+        ],
+        "overall_mean_split_agreement": 0.8766666666666667,
+        "n_full_divergent": 26,
+        "n_rdet_min_stability_ge80pct": 6,
+        "n_rdet_min_stability_ge90pct": 6,
+        "n_rdet_all_10_splits_stable": 6,
+        "rdet_all10_resids": [
+          4,
+          14,
+          32,
+          64,
+          66,
+          86
+        ],
+        "rdet_ge90_resids": [
+          4,
+          14,
+          32,
+          64,
+          66,
+          86
+        ]
+      },
+      "L1": {
+        "mean_split_agreement_per_replica": [
+          0.6922222222222222,
+          0.6822222222222223,
+          0.728888888888889
+        ],
+        "overall_mean_split_agreement": 0.701111111111111,
+        "n_full_divergent": 58,
+        "n_rdet_min_stability_ge80pct": 5,
+        "n_rdet_min_stability_ge90pct": 2,
+        "n_rdet_all_10_splits_stable": 2,
+        "rdet_all10_resids": [
+          64,
+          78
+        ],
+        "rdet_ge90_resids": [
+          64,
+          78
+        ]
+      },
+      "L2": {
+        "mean_split_agreement_per_replica": [
+          0.59,
+          0.5222222222222223,
+          0.5755555555555555
+        ],
+        "overall_mean_split_agreement": 0.5625925925925924,
+        "n_full_divergent": 77,
+        "n_rdet_min_stability_ge80pct": 2,
+        "n_rdet_min_stability_ge90pct": 1,
+        "n_rdet_all_10_splits_stable": 1,
+        "rdet_all10_resids": [
+          11
+        ],
+        "rdet_ge90_resids": [
+          11
+        ]
+      }
+    }
+  }
+}

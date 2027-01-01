@@ -1,0 +1,242 @@
+{
+  "note": "Exploratory two-protein pilot; no mechanism test.",
+  "proteins": {
+    "2qev_A": {
+      "L0": {
+        "within_replica_odd_even_agreement": [
+          0.8620689655172413,
+          0.8689655172413793,
+          0.8896551724137931
+        ],
+        "mean_within_replica_agreement": 0.8735632183908045,
+        "between_replica_full_agreement": [
+          0.6689655172413793,
+          0.7310344827586207,
+          0.6551724137931034
+        ],
+        "mean_between_replica_agreement": 0.6850574712643679,
+        "gap_within_minus_between": 0.18850574712643664,
+        "n_all_three_full_same": 82,
+        "n_internally_stable_all3": 105,
+        "n_rdet_internally_stable_but_divergent": 37,
+        "rdet_resids": [
+          5,
+          7,
+          9,
+          10,
+          16,
+          23,
+          34,
+          36,
+          41,
+          43,
+          56,
+          58,
+          60,
+          61,
+          66,
+          68,
+          69,
+          71,
+          74,
+          75,
+          88,
+          98,
+          106,
+          107,
+          112,
+          113,
+          118,
+          119,
+          130,
+          131,
+          135,
+          136,
+          138,
+          141,
+          142,
+          143,
+          144
+        ]
+      },
+      "L1": {
+        "within_replica_odd_even_agreement": [
+          0.6413793103448275,
+          0.6551724137931034,
+          0.6689655172413793
+        ],
+        "mean_within_replica_agreement": 0.6551724137931034,
+        "between_replica_full_agreement": [
+          0.42758620689655175,
+          0.4,
+          0.3310344827586207
+        ],
+        "mean_between_replica_agreement": 0.3862068965517242,
+        "gap_within_minus_between": 0.26896551724137924,
+        "n_all_three_full_same": 34,
+        "n_internally_stable_all3": 47,
+        "n_rdet_internally_stable_but_divergent": 23,
+        "rdet_resids": [
+          9,
+          16,
+          20,
+          26,
+          29,
+          32,
+          39,
+          55,
+          60,
+          66,
+          68,
+          69,
+          74,
+          88,
+          90,
+          97,
+          107,
+          124,
+          129,
+          130,
+          136,
+          142,
+          143
+        ]
+      },
+      "L2": {
+        "within_replica_odd_even_agreement": [
+          0.5310344827586206,
+          0.4689655172413793,
+          0.4896551724137931
+        ],
+        "mean_within_replica_agreement": 0.49655172413793097,
+        "between_replica_full_agreement": [
+          0.2689655172413793,
+          0.2206896551724138,
+          0.19310344827586207
+        ],
+        "mean_between_replica_agreement": 0.22758620689655173,
+        "gap_within_minus_between": 0.26896551724137924,
+        "n_all_three_full_same": 20,
+        "n_internally_stable_all3": 28,
+        "n_rdet_internally_stable_but_divergent": 16,
+        "rdet_resids": [
+          16,
+          17,
+          20,
+          25,
+          60,
+          68,
+          88,
+          107,
+          121,
+          122,
+          124,
+          129,
+          130,
+          136,
+          142,
+          145
+        ]
+      }
+    },
+    "3mx7_A": {
+      "L0": {
+        "within_replica_odd_even_agreement": [
+          0.8777777777777778,
+          0.8777777777777778,
+          0.9111111111111111
+        ],
+        "mean_within_replica_agreement": 0.8888888888888888,
+        "between_replica_full_agreement": [
+          0.7666666666666667,
+          0.8222222222222222,
+          0.7777777777777778
+        ],
+        "mean_between_replica_agreement": 0.7888888888888889,
+        "gap_within_minus_between": 0.09999999999999998,
+        "n_all_three_full_same": 64,
+        "n_internally_stable_all3": 65,
+        "n_rdet_internally_stable_but_divergent": 9,
+        "rdet_resids": [
+          4,
+          14,
+          19,
+          32,
+          56,
+          59,
+          64,
+          66,
+          86
+        ]
+      },
+      "L1": {
+        "within_replica_odd_even_agreement": [
+          0.7222222222222222,
+          0.7333333333333333,
+          0.7333333333333333
+        ],
+        "mean_within_replica_agreement": 0.7296296296296295,
+        "between_replica_full_agreement": [
+          0.4888888888888889,
+          0.5,
+          0.5
+        ],
+        "mean_between_replica_agreement": 0.4962962962962963,
+        "gap_within_minus_between": 0.23333333333333323,
+        "n_all_three_full_same": 32,
+        "n_internally_stable_all3": 38,
+        "n_rdet_internally_stable_but_divergent": 15,
+        "rdet_resids": [
+          4,
+          7,
+          13,
+          16,
+          22,
+          32,
+          36,
+          43,
+          51,
+          58,
+          59,
+          64,
+          78,
+          89,
+          90
+        ]
+      },
+      "L2": {
+        "within_replica_odd_even_agreement": [
+          0.6444444444444445,
+          0.6111111111111112,
+          0.6222222222222222
+        ],
+        "mean_within_replica_agreement": 0.6259259259259259,
+        "between_replica_full_agreement": [
+          0.32222222222222224,
+          0.3,
+          0.34444444444444444
+        ],
+        "mean_between_replica_agreement": 0.32222222222222224,
+        "gap_within_minus_between": 0.30370370370370364,
+        "n_all_three_full_same": 13,
+        "n_internally_stable_all3": 24,
+        "n_rdet_internally_stable_but_divergent": 13,
+        "rdet_resids": [
+          4,
+          7,
+          11,
+          13,
+          32,
+          36,
+          46,
+          48,
+          51,
+          59,
+          70,
+          71,
+          89
+        ]
+      }
+    }
+  }
+}

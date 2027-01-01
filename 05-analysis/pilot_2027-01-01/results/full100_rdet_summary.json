@@ -1,0 +1,42 @@
+{
+  "2qev_A": {
+    "strict_rdet_n": 3,
+    "resids": [
+      60,
+      102,
+      129
+    ],
+    "ge90_n": 3,
+    "ge90_resids": [
+      60,
+      102,
+      129
+    ],
+    "overlap_with_early_p90_strict": [
+      60
+    ],
+    "old_early_n": 13,
+    "patterns": {
+      "R1=R2!=R3": 3
+    }
+  },
+  "3mx7_A": {
+    "strict_rdet_n": 3,
+    "resids": [
+      29,
+      45,
+      47
+    ],
+    "ge90_n": 3,
+    "ge90_resids": [
+      29,
+      45,
+      47
+    ],
+    "overlap_with_early_p90_strict": [],
+    "old_early_n": 6,
+    "patterns": {
+      "R1=R3!=R2": 3
+    }
+  }
+}

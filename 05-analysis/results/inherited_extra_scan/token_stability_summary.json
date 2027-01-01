@@ -1,0 +1,437 @@
+{
+  "1utg_A": {
+    "n_residues": 70,
+    "n_full_divergent_by_level": {
+      "L0": 51,
+      "L1": 64,
+      "L2": 68
+    },
+    "mean_within_half_agreement": {
+      "L0": 0.8009523809523811,
+      "L1": 0.560952380952381,
+      "L2": 0.32333333333333336
+    },
+    "strict_rdet": {
+      "L0": 7,
+      "L1": 0,
+      "L2": 0
+    },
+    "threshold_counts": {
+      "L0": {
+        "ge100": 7,
+        "ge90": 7,
+        "ge80": 11,
+        "ge70": 16,
+        "ge60": 18,
+        "ge50": 21
+      },
+      "L1": {
+        "ge100": 0,
+        "ge90": 1,
+        "ge80": 2,
+        "ge70": 4,
+        "ge60": 6,
+        "ge50": 7
+      },
+      "L2": {
+        "ge100": 0,
+        "ge90": 1,
+        "ge80": 1,
+        "ge70": 1,
+        "ge60": 1,
+        "ge50": 2
+      }
+    },
+    "rdet_resids": {
+      "L0_strict": [
+        {
+          "resid": 3,
+          "resname": "CYS"
+        },
+        {
+          "resid": 15,
+          "resname": "LEU"
+        },
+        {
+          "resid": 18,
+          "resname": "PRO"
+        },
+        {
+          "resid": 34,
+          "resname": "MET"
+        },
+        {
+          "resid": 50,
+          "resname": "GLN"
+        },
+        {
+          "resid": 56,
+          "resname": "ILE"
+        },
+        {
+          "resid": 68,
+          "resname": "LEU"
+        }
+      ],
+      "L1_strict": [],
+      "L2_strict": []
+    },
+    "convergent_ge2_levels": {
+      "ge100": [],
+      "ge90": [],
+      "ge80": [
+        {
+          "resid": 50,
+          "resname": "GLN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge70": [
+        {
+          "resid": 15,
+          "resname": "LEU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 50,
+          "resname": "GLN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 54,
+          "resname": "GLU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge60": [
+        {
+          "resid": 15,
+          "resname": "LEU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 34,
+          "resname": "MET",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 50,
+          "resname": "GLN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 54,
+          "resname": "GLU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge50": [
+        {
+          "resid": 15,
+          "resname": "LEU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 34,
+          "resname": "MET",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 50,
+          "resname": "GLN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 54,
+          "resname": "GLU",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 66,
+          "resname": "SER",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ]
+    }
+  },
+  "4xo1_A": {
+    "n_residues": 60,
+    "n_full_divergent_by_level": {
+      "L0": 51,
+      "L1": 54,
+      "L2": 59
+    },
+    "mean_within_half_agreement": {
+      "L0": 0.7488888888888889,
+      "L1": 0.5033333333333334,
+      "L2": 0.3427777777777778
+    },
+    "strict_rdet": {
+      "L0": 7,
+      "L1": 2,
+      "L2": 0
+    },
+    "threshold_counts": {
+      "L0": {
+        "ge100": 7,
+        "ge90": 10,
+        "ge80": 12,
+        "ge70": 13,
+        "ge60": 15,
+        "ge50": 19
+      },
+      "L1": {
+        "ge100": 2,
+        "ge90": 2,
+        "ge80": 2,
+        "ge70": 3,
+        "ge60": 4,
+        "ge50": 7
+      },
+      "L2": {
+        "ge100": 0,
+        "ge90": 0,
+        "ge80": 0,
+        "ge70": 1,
+        "ge60": 1,
+        "ge50": 2
+      }
+    },
+    "rdet_resids": {
+      "L0_strict": [
+        {
+          "resid": 5,
+          "resname": "GLU"
+        },
+        {
+          "resid": 27,
+          "resname": "LYS"
+        },
+        {
+          "resid": 28,
+          "resname": "ASN"
+        },
+        {
+          "resid": 44,
+          "resname": "MET"
+        },
+        {
+          "resid": 53,
+          "resname": "LYS"
+        },
+        {
+          "resid": 54,
+          "resname": "ILE"
+        },
+        {
+          "resid": 56,
+          "resname": "ILE"
+        }
+      ],
+      "L1_strict": [
+        {
+          "resid": 28,
+          "resname": "ASN"
+        },
+        {
+          "resid": 53,
+          "resname": "LYS"
+        }
+      ],
+      "L2_strict": []
+    },
+    "convergent_ge2_levels": {
+      "ge100": [
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge90": [
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge80": [
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge70": [
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge60": [
+        {
+          "resid": 27,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ],
+      "ge50": [
+        {
+          "resid": 8,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 27,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "levels": [
+            "L0",
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "resid": 31,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        },
+        {
+          "resid": 36,
+          "resname": "MET",
+          "levels": [
+            "L0",
+            "L1",
+            "L2"
+          ]
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "levels": [
+            "L0",
+            "L1"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+# protein-ensemble-mechanisms — exploratory signal report
+
+**Date:** 2027-01-01 (Asia/Shanghai)  
+**Status:** interim, exploratory, not peer reviewed. All findings below are Tier 0 leads unless stated otherwise.  
+**Scope:** discovery-first analysis of native protein conformational ensembles with SLAE and ENSEMBITS. The aim is to identify residue-level signals not exhausted by conventional structural/flexibility descriptors, then test whether they can help explain protein phenomena.
+
+## 1. Summary
+
+- Discrete replica-divergent ENSEMBITS tokens (rDET) are real but sparse and window-sensitive. Four independent raw backbone-geometry readouts did not show that strict rDET generally marks a local mobility or dihedral-distribution difference.
+- A smoother candidate emerged: replica divergence of the **pre-quantization 128-D ENSEMBITS latent**, `BW_z`. It is only weakly-to-moderately correlated with local flexibility/chemistry and retains a large residual component beyond conventional covariates.
+- On the first newly downloaded independent enzyme, E. coli DHFR, strict L0 rDET was extremely sparse (1/159) and did not coincide with high continuous divergence. Time-resolved `BW_z` residual revealed sequential envelopes over known dynamic loop regions (Met20-end, FG-core, C-terminal 142–150). These envelopes were robust to window length, overlapping windows and random-split seeds, but remain a single-protein Tier 0 lead.
+
+## 2. Data analyzed
+
+All trajectories are ATLAS v2 protein-only, aligned, 100 ns, three independent replicas (R1–R3). Quantities below use 100 frames at 1 ns spacing, t = 1–100 ns (P100).
+
+| Chain | Protein / role | Length | Tier-0 result |
+|---|---|---:|---|
+| `2qev_A` | *Anopheles gambiae* D7-related 4; pilot | 145 | strict L0 rDET 3/145 |
+| `3mx7_A` | human FAIM1; pilot | 90 | strict L0 rDET 3/90 |
+| `1utg_A` | rabbit uteroglobin; inherited exploratory protein | 70 | strict L0 rDET 7/70 |
+| `4xo1_A` | E. coli GnsA; inherited exploratory protein | 60 | strict L0 rDET 7/60 |
+| `3dau_A` | E. coli DHFR; first **new** downloaded, preselected panel protein | 159 | strict L0 rDET 1/159 |
+
+`1utg_A` and `4xo1_A` were already present in the sibling archive and had been excluded from an earlier event study because of high flexibility/stability concerns. They are used here only as exploratory external samples. A 24-protein metadata-only panel (3392 aa) is frozen in `04-data/selected_panel.csv`; `7rsa_A` (RNase A) was downloading when this report was written.
+
+## 3. Methods
+
+- **ENSEMBITS:** reported checkpoint `bioemu_cath_misato_lam10`, input N/CA/C only. Full P100 token tuple `(L0,L1,L2)` plus K=10 random balanced 50/50 frame splits per replica. Secondary seeds use independent seed bases.
+- **Strict discrete rDET:** for each replica, all 10 half-splits give the same token and the full-ensemble token equals that half token; across the three replicas full tokens are not all identical. L0 is primary; L1/L2 are exploratory.
+- **Continuous latent divergence:** let `z` be the 128-D encoder output before residual quantization. For each RL, encode 20 random 50-frame halves. `B_z` = mean distance between half-ensemble latents from different replicas; `W_z` = mean distance between paired halves from the same replica; `BW_z = B_z / W_z` (matched P=50).
+- **Conventional covariates:** Cα RMSF, χ1 circular variance (Gly/Ala zero-filled with indicator), and relative solvent accessibility (Shrake–Rupley RSA), computed on the same P100 grid.
+- **Residualization:** `log(BW_z)` regressed on protein fixed intercepts and conventional covariates. The four-protein decomposition uses protein + log local RMSF (M1) and adds χ1/has-χ1/RSA (M2).
+- **Independent raw-geometry checks for strict rDET:** replica-vs-time-half energy-distance ratios for φ/ψ circular means, full φ/ψ distribution, local Cα distances to sequence neighbours i±1…±4, and the sorted distances to the 15 nearest other Cα atoms.
+- **Time-window spectrum:** DHFR split into non-overlapping 20 ns windows and overlapping 20 ns/10 ns windows with 5 ns stride. Each window is residualized on same-window RMSF plus χ1/RSA. Windows are exploratory, overlapping and not independent replicates.
+
+## 4. Results
+
+### 4.1 Strict discrete rDET is sparse and not a simple raw-geometry marker
+
+Full-P100 strict L0 positives were: `2qev_A` Asp60/Thr102/Thr129; `3mx7_A` Lys29/Met45/Lys47; `1utg_A` 7 sites; `4xo1_A` 7 sites; `3dau_A` Glu80 only. Early-window P90 candidates largely did not persist over the full 100 ns.
+
+For the six pilot/extra proteins, strict L0 rDET was not overall elevated in any of the four raw-geometry energy-distance ratios (one-sided Mann–Whitney p ranged ~0.29–0.68). Some individual sites were high (e.g. `2qev_A` Thr102) and others low. Raw readouts were insensitive to higher-order combinations of neighbour geometry encoded by ENSEMBITS, or token flips are partly boundary effects; they did not validate a general “local multistability” interpretation.
+
+### 4.2 Continuous latent divergence is the stronger candidate
+
+In the two pilots, strict L0 rDET had higher matched-P `BW_z` than other residues:
+
+| Protein | rDET `BW_z` | Other median | one-sided p |
+|---|---|---|---:|
+| `2qev_A` | 3.065, 2.458, 3.410 | 1.81 | 0.0095 |
+| `3mx7_A` | 2.331, 2.687, 2.220 | 1.401 | 0.0054 |
+
+The direction persisted in the two inherited proteins (`1utg_A` p≈0.0018; `4xo1_A` p≈0.0595). `BW_z` correlated only weakly-to-moderately with raw geometry and SLAE dispersion/residuals; it is not identical to any one conventional descriptor.
+
+### 4.3 A substantial residual beyond conventional flexibility and chemistry
+
+Across four proteins and 365 residues, variance in `log(BW_z)` decomposed as:
+
+| Model | R² |
+|---|---:|
+| M0: protein fixed intercepts only | 0.581 |
+| M1: + log local Cα RMSF | 0.605 |
+| M2: + χ1, has-χ1, RSA | 0.614 |
+
+Thus protein-level global dynamic scale explains most variance; local conventional covariates add only ~3 percentage points; ~38.6% remains unexplained. In the M2 residual, strict rDET residues were higher with medium-to-large effect sizes: Cliff's δ = 0.75 (`2qev_A`), 0.84 (`3mx7_A`), 0.64 (`1utg_A`), 0.38 (`4xo1_A`), all four in the same direction. rDET is derived from the same encoder, so this is internal representational evidence, not independent physical validation.
+
+The residual is **not a fixed residue hotspot**: early-window and full-trajectory residuals correlated only weakly (~0.22) and top-decile overlap was partial. It behaved more like a residue × time-window state.
+
+### 4.4 E. coli DHFR: new independent protein
+
+The archive was verified (351,623,997 bytes; SHA-256 `f5ad346eac8442e9ab07146c03a91ae71fa2ffc24fc9d6d3cf207823f1b1087f`; ZIP CRC passed), extracted and QC-checked: three `(100,159,3,3)` backbone ensembles.
+
+- L0 within-replica half agreement ≈0.883. Strict L0 rDET was only **Glu80 (1/159)**; no L1, and L2 had Asp70. At ≥90% stability, L0 added only Lys38.
+- Glu80 was unexceptional in continuous readouts (`BW_z` z≈+0.16, conventional residual z≈+0.45). Discrete token flips and continuous divergence dissociate; continuous `BW_z` is now the primary exploratory readout, discrete rDET an auxiliary flag.
+- High full-trajectory residual sites included buried-core residues (Ile5, Ile91, Ile94, Cys85, Val13) and C-terminal/loop residues (Asp142, Glu120, Asp122, Gly121). Classical catalytic Asp27/Phe31 had below-average residual. This is hypothesis-generating, not a functional claim.
+
+### 4.5 Time-resolved `BW_z(r;τ)` reveals loop-region envelopes in DHFR
+
+In overlapping 20 ns windows (5 ns stride), windowwise residual z averaged over structural regions showed ordered, sustained envelopes:
+
+| DHFR region | Residual trajectory (20 ns windows, stride 5 ns) |
+|---|---|
+| C-terminal 142–150 | rises early, peaks around **31–50 ns** (~+1.8), then remains elevated (~+1.1 to +1.9) |
+| Met20-end 22–26 | rises to a peak around **36–55 ns** (~+2.8), then declines smoothly |
+| FG-core 119–123 | negative early, turns positive around **41–60 ns**, peaks around **61–80 ns** (~+2.5), remains elevated |
+
+Checks:
+
+- **Window length:** 10 ns windows (5 ns stride) reproduced the same ordering and approximate timing.
+- **Split seeds:** an independent random split seed set reproduced region trajectories almost exactly (Spearman 0.990, 0.956, 0.961; Pearson 0.988–0.995).
+- **Not regional mobility:** residual-z temporal profiles did not match regional mean Cα RMSF. Met20-end residual correlated −0.451 with its regional RMSF time series; FG-core timing was clearly shifted relative to its RMSF.
+- Overall median `BW_z` stayed stable across windows (~1.2–1.3), and within-window conventional R² was only ~0.09–0.37.
+
+These regions overlap those highlighted in DHFR dynamics literature (Met20 active-site loop, FG loop containing Gly121). The observation is a **Tier 0 lead for a time-resolved conformational-ensemble fingerprint**, not proof of a new mechanism; it is one protein, one trajectory set, and overlapping windows do not add independent replicates.
+
+## 5. Evidence tier and limitations
+
+- **Tier 0 only.** No signal has passed the pre-agreed Tier 1 package of stability + independent orthogonal physical support + reproducibility in at least two proteins for a defined readout. The DHFR time envelopes are internally robust but single-protein.
+- Four-protein residual models use 2 stable pilots + 2 flexible inherited proteins, not the 24-protein panel. Only one preselected new protein (DHFR) is complete.
+- rDET and `BW_z` come from the same encoder; their alignment is partly internal. Raw geometry checks were negative overall and cannot yet assign a physical mechanism to the residual.
+- Functional enrichment against catalytic/allosteric/binding sites has not been powered or tested; no causal or experimental claim is made.
+- Windows are arbitrary and exploratory; overlapping windows are correlated. The temporal ordering itself is a hypothesis, not yet replicated in an independent trajectory or force field.
+- ATLAS is CC-BY-NC 4.0; data are not redistributed in this repository.
+
+## 6. Next steps
+
+1. Complete RNase A (`7rsa_A`) and the remaining frozen 24-protein panel; test whether discrete tokens, continuous `BW_z`, and residual components generalize.
+2. In each new protein, run the same sliding-window spectrum; ask whether ordered region-specific envelopes occur and whether they add information beyond RMSF/χ1/RSA.
+3. Add independent long trajectories/force fields to test whether DHFR Met20/FG envelopes recur and whether they correspond to actual neighbour-identity/relative-orientation changes.
+4. Once a stable readout is defined, test association with independent functional annotations or phenotypes before any mechanistic claim.
+
+## 7. Repository guide
+
+- `01-topic/topic.md`: evolving hypotheses, including H1′ (residue × time-window state readout).
+- `02-literature/literature.md`: bounded quick-map literature notes.
+- `03-methods/methods.md`: v2 exploratory protocol with Tier 0/1/2.
+- `05-analysis/discovery_log.md`: every attempted readout, including negatives and later corrections.
+- `05-analysis/pilot_2027-01-01/`: pilot scripts/results.
+- `05-analysis/scripts/` and `05-analysis/results/`: reusable extraction/tokenization/continuous-latent/window scripts and result tables for the new panel.
+- `04-data/README.md`: provenance, download ledger and hashes. Raw MD/trajectory archives and large arrays are intentionally excluded from git.

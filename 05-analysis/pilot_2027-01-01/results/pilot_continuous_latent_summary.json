@@ -1,0 +1,178 @@
+{
+  "2qev_A": {
+    "n": 145,
+    "median_BW_z_other": 1.8101566825226574,
+    "rdet_BW_z": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "BW_z": 3.0645641558877124,
+        "L0_margin_mean": 0.26012495160102844
+      },
+      {
+        "resid": 102,
+        "resname": "THR",
+        "BW_z": 2.458131548977018,
+        "L0_margin_mean": 0.036108147352933884
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "BW_z": 3.4103487125376715,
+        "L0_margin_mean": 0.0906234160065651
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.009530986255124186,
+    "spearman_BWz_vs_BWtok_margin": 0.11256888678948197,
+    "top10_BWz": [
+      {
+        "resid": 136,
+        "resname": "MET",
+        "BW_z": 3.991931195329288,
+        "L0_margin_mean": 0.062314797192811966
+      },
+      {
+        "resid": 142,
+        "resname": "ALA",
+        "BW_z": 3.7588002263062745,
+        "L0_margin_mean": 0.1478203684091568
+      },
+      {
+        "resid": 140,
+        "resname": "ASP",
+        "BW_z": 3.5327566413873908,
+        "L0_margin_mean": 0.05908358469605446
+      },
+      {
+        "resid": 145,
+        "resname": "CYS",
+        "BW_z": 3.5171176919468907,
+        "L0_margin_mean": 0.07703086733818054
+      },
+      {
+        "resid": 141,
+        "resname": "LYS",
+        "BW_z": 3.4752594528553966,
+        "L0_margin_mean": 0.013136260211467743
+      },
+      {
+        "resid": 113,
+        "resname": "LEU",
+        "BW_z": 3.4186013370962205,
+        "L0_margin_mean": 0.01563369482755661
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "BW_z": 3.4103487125376715,
+        "L0_margin_mean": 0.0906234160065651
+      },
+      {
+        "resid": 65,
+        "resname": "ILE",
+        "BW_z": 3.3388291065740394,
+        "L0_margin_mean": 0.13952778279781342
+      },
+      {
+        "resid": 135,
+        "resname": "ILE",
+        "BW_z": 3.3056941796372485,
+        "L0_margin_mean": 0.09205322712659836
+      },
+      {
+        "resid": 90,
+        "resname": "ARG",
+        "BW_z": 3.155886269946459,
+        "L0_margin_mean": 0.03114587999880314
+      }
+    ]
+  },
+  "3mx7_A": {
+    "n": 90,
+    "median_BW_z_other": 1.4008177067557013,
+    "rdet_BW_z": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "BW_z": 2.330523762410412,
+        "L0_margin_mean": 0.03757178783416748
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_z": 2.6871536709522066,
+        "L0_margin_mean": 0.030934205278754234
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "BW_z": 2.2197447793162106,
+        "L0_margin_mean": 0.022223467007279396
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.005447735784814436,
+    "spearman_BWz_vs_BWtok_margin": -0.0009301559863357617,
+    "top10_BWz": [
+      {
+        "resid": 2,
+        "resname": "THR",
+        "BW_z": 2.8988912634665223,
+        "L0_margin_mean": 0.0580112487077713
+      },
+      {
+        "resid": 28,
+        "resname": "GLY",
+        "BW_z": 2.7745346410982585,
+        "L0_margin_mean": 0.1606331467628479
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_z": 2.6871536709522066,
+        "L0_margin_mean": 0.030934205278754234
+      },
+      {
+        "resid": 41,
+        "resname": "ARG",
+        "BW_z": 2.6526977575992174,
+        "L0_margin_mean": 0.2122080773115158
+      },
+      {
+        "resid": 3,
+        "resname": "ASP",
+        "BW_z": 2.498981375190384,
+        "L0_margin_mean": 0.04638700559735298
+      },
+      {
+        "resid": 16,
+        "resname": "VAL",
+        "BW_z": 2.445206578996679,
+        "L0_margin_mean": 0.07192695140838623
+      },
+      {
+        "resid": 26,
+        "resname": "THR",
+        "BW_z": 2.4153864431852203,
+        "L0_margin_mean": 0.15203888714313507
+      },
+      {
+        "resid": 27,
+        "resname": "SER",
+        "BW_z": 2.411340985155813,
+        "L0_margin_mean": 0.17392289638519287
+      },
+      {
+        "resid": 52,
+        "resname": "GLU",
+        "BW_z": 2.378336223704899,
+        "L0_margin_mean": 0.22550661861896515
+      },
+      {
+        "resid": 38,
+        "resname": "GLU",
+        "BW_z": 2.3388313886028325,
+        "L0_margin_mean": 0.08072098344564438
+      }
+    ]
+  }
+}

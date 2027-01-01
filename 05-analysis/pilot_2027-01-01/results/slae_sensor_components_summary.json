@@ -1,0 +1,290 @@
+{
+  "2qev_A": {
+    "absolute_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.28203826169107227,
+        "chi1_circvar": 0.3155525629995387,
+        "rsa_median": -0.19547392329675653,
+        "slae_mean_norm": 0.440780979373327
+      },
+      "replica_pairwise_rho": [
+        0.7587269721303731,
+        0.7738860022043773,
+        0.8109077310659738
+      ],
+      "mean_replica_rho": 0.7811735684669081
+    },
+    "relative_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.6982010706975278,
+        "chi1_circvar": 0.496173268993379,
+        "rsa_median": 0.45632757175432964,
+        "slae_mean_norm": -0.5171941426547
+      },
+      "replica_pairwise_rho": [
+        0.7985435364509527,
+        0.756254920484963,
+        0.81363564792946
+      ],
+      "mean_replica_rho": 0.7894780349551253
+    },
+    "angular_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.6913675011809164,
+        "chi1_circvar": 0.484841456876021,
+        "rsa_median": 0.4593231747916817,
+        "slae_mean_norm": -0.5376830420406236
+      },
+      "replica_pairwise_rho": [
+        0.8023382144544166,
+        0.7585931349393796,
+        0.8167217760982521
+      ],
+      "mean_replica_rho": 0.7925510418306828
+    },
+    "radial_cv": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.5298220752637379,
+        "chi1_circvar": 0.42557887255452065,
+        "rsa_median": 0.3183999307217658,
+        "slae_mean_norm": -0.14746102975909303
+      },
+      "replica_pairwise_rho": [
+        0.6048575027554715,
+        0.6565068493150685,
+        0.7559439458353014
+      ],
+      "mean_replica_rho": 0.672436099301947
+    },
+    "angular_residual_on_log_rmsf_chi1_rsa": {
+      "ols_r2_per_replica": [
+        0.41828459915435956,
+        0.5925570771063643,
+        0.45317674804923325
+      ],
+      "residual_pairwise_rho": [
+        0.6540455616653574,
+        0.7524258407212061,
+        0.7157919674808914
+      ],
+      "top_by_min_across_replicas": [
+        {
+          "resid": 2,
+          "resname": "GLU",
+          "mean_residual": 0.8535985207321594,
+          "min_residual": 0.6623099714550573
+        },
+        {
+          "resid": 3,
+          "resname": "THR",
+          "mean_residual": 0.770450918601624,
+          "min_residual": 0.5610563160829294
+        },
+        {
+          "resid": 27,
+          "resname": "ILE",
+          "mean_residual": 0.5564206965469877,
+          "min_residual": 0.4805518000568192
+        },
+        {
+          "resid": 66,
+          "resname": "GLU",
+          "mean_residual": 0.48469494815934083,
+          "min_residual": 0.45771039243651224
+        },
+        {
+          "resid": 16,
+          "resname": "LYS",
+          "mean_residual": 0.5732164784086579,
+          "min_residual": 0.41553938888007913
+        },
+        {
+          "resid": 96,
+          "resname": "LYS",
+          "mean_residual": 0.5033294399054146,
+          "min_residual": 0.395925107601518
+        },
+        {
+          "resid": 81,
+          "resname": "GLU",
+          "mean_residual": 0.4975058634386406,
+          "min_residual": 0.3943024720875643
+        },
+        {
+          "resid": 35,
+          "resname": "LYS",
+          "mean_residual": 0.5788799207753312,
+          "min_residual": 0.39392711438581873
+        },
+        {
+          "resid": 114,
+          "resname": "MET",
+          "mean_residual": 0.460553201775961,
+          "min_residual": 0.3706451487171938
+        },
+        {
+          "resid": 64,
+          "resname": "ILE",
+          "mean_residual": 0.5698512111063847,
+          "min_residual": 0.35260922326419886
+        },
+        {
+          "resid": 135,
+          "resname": "ILE",
+          "mean_residual": 0.42334071342793606,
+          "min_residual": 0.3382308050966558
+        },
+        {
+          "resid": 97,
+          "resname": "CYS",
+          "mean_residual": 0.3580853299410525,
+          "min_residual": 0.28987874167006744
+        }
+      ]
+    }
+  },
+  "3mx7_A": {
+    "absolute_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.06735811005473927,
+        "chi1_circvar": 0.36196301564722616,
+        "rsa_median": -0.19922624192287114,
+        "slae_mean_norm": 0.5142610198789973
+      },
+      "replica_pairwise_rho": [
+        0.8288677614520311,
+        0.8539572786763798,
+        0.7999917685310943
+      ],
+      "mean_replica_rho": 0.8276056028865018
+    },
+    "relative_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.4137218586656789,
+        "chi1_circvar": 0.48136557610241815,
+        "rsa_median": 0.35853809112236074,
+        "slae_mean_norm": -0.3857019385109273
+      },
+      "replica_pairwise_rho": [
+        0.8410832613079804,
+        0.813277359344775,
+        0.8106926781084085
+      ],
+      "mean_replica_rho": 0.821684432920388
+    },
+    "angular_dispersion": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.40730131291929034,
+        "chi1_circvar": 0.48472261735419625,
+        "rsa_median": 0.3489237354405893,
+        "slae_mean_norm": -0.4066921842202741
+      },
+      "replica_pairwise_rho": [
+        0.8364077869695847,
+        0.8126023788945136,
+        0.8205210519817262
+      ],
+      "mean_replica_rho": 0.8231770726152748
+    },
+    "radial_cv": {
+      "spearman_across_residue_means": {
+        "ca_rmsf_A": 0.4160925217104992,
+        "chi1_circvar": 0.4089615931721195,
+        "rsa_median": 0.3986418076305716,
+        "slae_mean_norm": -0.1333251018644277
+      },
+      "replica_pairwise_rho": [
+        0.7751327324361033,
+        0.6644194756554307,
+        0.6528131044984978
+      ],
+      "mean_replica_rho": 0.6974551041966772
+    },
+    "angular_residual_on_log_rmsf_chi1_rsa": {
+      "ols_r2_per_replica": [
+        0.24921283787632875,
+        0.3678564215618214,
+        0.3013610459356487
+      ],
+      "residual_pairwise_rho": [
+        0.8607112375533428,
+        0.8272830725462303,
+        0.7749359886201992
+      ],
+      "top_by_min_across_replicas": [
+        {
+          "resid": 3,
+          "resname": "ASP",
+          "mean_residual": 1.210196887077098,
+          "min_residual": 1.024495666710234
+        },
+        {
+          "resid": 27,
+          "resname": "SER",
+          "mean_residual": 0.7042217871321831,
+          "min_residual": 0.6398281486454596
+        },
+        {
+          "resid": 84,
+          "resname": "LYS",
+          "mean_residual": 0.7123492099920753,
+          "min_residual": 0.5270387959018401
+        },
+        {
+          "resid": 25,
+          "resname": "THR",
+          "mean_residual": 0.5751820128762243,
+          "min_residual": 0.5177838960901728
+        },
+        {
+          "resid": 62,
+          "resname": "LYS",
+          "mean_residual": 0.5167337783699923,
+          "min_residual": 0.45325115886573597
+        },
+        {
+          "resid": 75,
+          "resname": "TYR",
+          "mean_residual": 0.5011888450001122,
+          "min_residual": 0.43521529527281544
+        },
+        {
+          "resid": 9,
+          "resname": "ASP",
+          "mean_residual": 0.49610016919487254,
+          "min_residual": 0.42677547940735305
+        },
+        {
+          "resid": 48,
+          "resname": "LEU",
+          "mean_residual": 0.4170006907768859,
+          "min_residual": 0.3175506529102128
+        },
+        {
+          "resid": 49,
+          "resname": "VAL",
+          "mean_residual": 0.3677214293758748,
+          "min_residual": 0.30139011391631154
+        },
+        {
+          "resid": 4,
+          "resname": "LEU",
+          "mean_residual": 0.7189291215327284,
+          "min_residual": 0.27877384546150097
+        },
+        {
+          "resid": 39,
+          "resname": "GLU",
+          "mean_residual": 0.3268131167815265,
+          "min_residual": 0.22595217476836016
+        },
+        {
+          "resid": 85,
+          "resname": "SER",
+          "mean_residual": 0.2779975872262768,
+          "min_residual": 0.21803530576288432
+        }
+      ]
+    }
+  }
+}

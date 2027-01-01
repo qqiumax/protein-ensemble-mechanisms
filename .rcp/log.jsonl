@@ -1,0 +1,77 @@
+[
+  {
+    "at": "2027-01-01T12:24:06",
+    "stage": "S2",
+    "msg": "S1 pilot complete: six native ensembles; ENSEMBITS L0 random-split robust rDET 13/145 (2qev_A) and 6/90 (3mx7_A); SLAE raw dispersion partly norm-driven, angular residual reproducible after RMSF+chi1+RSA controls but functional meaning open; no spatial clustering or cross-modal coupling established. G1 recorded."
+  },
+  {
+    "at": "2027-01-01T12:29:20",
+    "stage": "S3",
+    "msg": "Working hypothesis written into 01-topic/topic.md section 8: H1 rDET local conformational microswitches (primary); H2 SLAE residual chemical-environment plasticity (secondary); H3 separable two-axis division (exploratory)."
+  },
+  {
+    "at": "2027-01-01T12:30:27",
+    "stage": "S3",
+    "msg": "Research sequence fixed with user: Phase A establish rDET as real, reproducible, physically grounded and functionally nonrandom signal (H1); Phase B apply frozen signal as explanatory lens to one chosen phenomenon. S3 will freeze Phase A validation protocol."
+  },
+  {
+    "at": "2027-01-01T12:41:18",
+    "stage": "S4",
+    "msg": "Methods v2 revised to exploratory tiered protocol; discovery_log.md opened with all pilot attempts including negatives. G2 recorded; lock is version anchor, future changes via rcp lock --update --reason."
+  },
+  {
+    "at": "2027-01-01T12:45:20",
+    "stage": "S4",
+    "msg": "Long-running goal armed: continuously run S4 data acquisition/manifest and S5 tiered exploratory signal analysis; maintain discovery_log; stop only on user request, exhaustion of analyses, or definite independently supported conclusion."
+  },
+  {
+    "at": "2027-01-01T12:49:39",
+    "stage": "S4",
+    "msg": "S4 progress: frozen 24-protein metadata-only panel (3392 aa; selected_panel.csv); wrote 04-data/README; started resumable parallel Range download for 3dau_A. S5 pilot exploration: full-length L1/L2 stability curves logged; strict full100 stable-divergent counts L0/L1/L2 = 3/1/0 (2qev_A), 3/2/2 (3mx7_A); relaxed thresholds yield more but lower-confidence candidates."
+  },
+  {
+    "at": "2027-01-01T12:55:55",
+    "stage": "S4",
+    "msg": "S5 Tier check: independent raw phi/psi circular-mean and energy-distance, plus local CA-distance energy-distance, all fail to show overall elevation for strict full-100ns L0 rDET (one-sided p 0.32-0.68). Some sites (2qev Thr102/Thr129, modestly 3mx7 Met45) support; Asp60/Lys47 do not. H1 strict-L0 physical interpretation downgraded; logged negative. S4 3dau_A download ongoing 17/84 parts, 68 MB."
+  },
+  {
+    "at": "2027-01-01T12:57:04",
+    "stage": "S4",
+    "msg": "S5 Tier check: raw C-alpha 15-nearest-neighbour distance profile energy-distance also does not support strict full-100ns L0 rDET overall (one-sided p 0.47, 0.29). Four independent raw geometry checks now negative overall; strict H1-L0 physical interpretation further downgraded. S4 3dau_A download 21/84 parts, 84 MB."
+  },
+  {
+    "at": "2027-01-01T12:58:41",
+    "stage": "S4",
+    "msg": "S5 new Tier-0 candidate: ENSEMBITS continuous pre-quantization 128-D latent replica divergence BW_z is higher for strict full-100ns L0 rDET in both pilot proteins: 2qev_A rDET median~3.08 vs others1.70, one-sided p~0.0085; 3mx7_A ~2.21 vs1.24, p~0.0054. L0 boundary margin mixed/not main driver. This is a smoother representation-internal signal, pilot only. S4 3dau_A download 32/84 parts, 128 MB."
+  },
+  {
+    "at": "2027-01-01T13:06:36",
+    "stage": "S4",
+    "msg": "Independent extra exploratory proteins 1utg_A and 4xo1_A extracted/tokenized/continuous-latent analyzed. Strict L0 rDET 7/70 and 7/60; BW_z higher for strict rDET in both (p~0.0018 and trend0.0595). Across four proteins BW_z overall median tracks protein mean CA RMSF strongly, within-protein weak. Tier0 nuance: BW_z partly global dynamic heterogeneity scale. 3dau download continues."
+  },
+  {
+    "at": "2027-01-01T13:15:40",
+    "stage": "S4",
+    "msg": "Hypothesis H1-prime added to topic section 9: BW_z(r;tau) as local exchange-time / non-ergodicity readout, with candidate meanings and required tests."
+  },
+  {
+    "at": "2027-01-01T13:27:52",
+    "stage": "S4",
+    "msg": "S4 milestone: 3dau_A DHFR archive completed (84/84 parts, 351623997 B, sha256 f5ad346e..., zip CRC OK), extracted to raw/extracted, P100 backbone QC OK. S5 first new-protein scan: L0 strict rDET only Glu80 (1/159), L1 none,L2 Asp70; continuous BW_z median1.519; Glu80 BW_z z+0.16/resid z+0.45 not exceptional; top residual buried Iles/Val/Cys plus C-terminal region; classic Asp27/Phe31 low. Continuous signal now primary exploratory candidate; discrete sparse. Sibling project moved to ARCHIVE; active scripts patched with archive fallback."
+  },
+  {
+    "at": "2027-01-01T13:31:28",
+    "stage": "S4",
+    "msg": "DHFR window nuance confirmed with overlapping 20ns windows stride5ns (17 windows): region-mean residual-z envelopes show sequential/sustained changes: Cterm142-150 peaks ~31-50ns(+1.86), Met20-end22-26 peaks ~36-55ns(+2.78), FG-core119-123 turns positive ~41-60ns and peaks ~61-80ns(+2.46). Tier0 strong lead for time-resolved loop heterogeneity; single protein/trajectory set, needs independent replication. Next protein 7rsa_A download running."
+  },
+  {
+    "at": "2027-01-01T13:35:03",
+    "stage": "S4",
+    "msg": "DHFR H1-prime timescale robustness: 10ns windows stride5ns (19 windows) reproduce sequential loop residual-z envelopes seen with 20ns windows. Cterm142-150 high ~36-60ns; Met20-end22-26 rises early peaks41-50ns then decays; FG-core119-123 negative early turns positive41-50ns peaks66-75ns and stays high. Supports genuine time-dependent local ensemble heterogeneity over arbitrary-window artifact (still one protein/trajectory set). RNase A download process alive, buffers not yet flushed to part files."
+  },
+  {
+    "at": "2027-01-01T13:36:11",
+    "stage": "S4",
+    "msg": "DHFR sliding-window loop residual trajectories reproduced with independent random split seed set: Met20-end Spearman0.990, FG-core0.956, Cterm0.961 vs first seeds; strong sampling robustness. Still single protein Tier0. RNase A download 15/63 parts,60MB persisted, running."
+  }
+]

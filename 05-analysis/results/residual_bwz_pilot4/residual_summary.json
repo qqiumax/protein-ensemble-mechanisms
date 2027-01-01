@@ -1,0 +1,164 @@
+{
+  "model": "log(BW_z) ~ protein fixed intercepts + log(local CA_RMSF_P100_A)",
+  "n_residues": 365,
+  "beta_log_RMSF": 0.09067401790512408,
+  "r2": 0.552828002194411,
+  "proteins": {
+    "1utg_A": {
+      "n": 70,
+      "n_rdet": 7,
+      "protein_mean_RMSF_A": 1.7301786599757998,
+      "BW_z_median_all": 3.105976078278484,
+      "rho_BWz_localRMSF": 0.3029131309596711,
+      "rho_residual_BWz_localRMSF": 0.13330417286326657,
+      "rdet_residual_z_median": 0.5755517077454073,
+      "other_residual_z_median": -0.2443684847152611,
+      "mannwhitney_one_sided_p_rdet_gt_other": 0.0018471068525702642,
+      "rdet_in_residual_top10pct": 2,
+      "rdet_residual_z": [
+        {
+          "resid": 3,
+          "resname": "CYS",
+          "residual_z_within_protein": 1.3095278803968153
+        },
+        {
+          "resid": 15,
+          "resname": "LEU",
+          "residual_z_within_protein": 1.52975000837208
+        },
+        {
+          "resid": 18,
+          "resname": "PRO",
+          "residual_z_within_protein": 0.23796982447191892
+        },
+        {
+          "resid": 34,
+          "resname": "MET",
+          "residual_z_within_protein": 0.2140304594792033
+        },
+        {
+          "resid": 50,
+          "resname": "GLN",
+          "residual_z_within_protein": 2.4095718635826637
+        },
+        {
+          "resid": 56,
+          "resname": "ILE",
+          "residual_z_within_protein": 0.5755517077454073
+        },
+        {
+          "resid": 68,
+          "resname": "LEU",
+          "residual_z_within_protein": 0.13245177192525012
+        }
+      ]
+    },
+    "2qev_A": {
+      "n": 145,
+      "n_rdet": 3,
+      "protein_mean_RMSF_A": 0.9765469889471833,
+      "BW_z_median_all": 1.8117708444257834,
+      "rho_BWz_localRMSF": 0.3096874507951503,
+      "rho_residual_BWz_localRMSF": 0.1983703353802551,
+      "rdet_residual_z_median": 1.4545999393065026,
+      "other_residual_z_median": -0.1048464505610151,
+      "mannwhitney_one_sided_p_rdet_gt_other": 0.009024596093561611,
+      "rdet_in_residual_top10pct": 1,
+      "rdet_residual_z": [
+        {
+          "resid": 60,
+          "resname": "ASP",
+          "residual_z_within_protein": 1.4545999393065026
+        },
+        {
+          "resid": 102,
+          "resname": "THR",
+          "residual_z_within_protein": 0.8485059307475771
+        },
+        {
+          "resid": 129,
+          "resname": "THR",
+          "residual_z_within_protein": 1.6524252963897066
+        }
+      ]
+    },
+    "3mx7_A": {
+      "n": 90,
+      "n_rdet": 3,
+      "protein_mean_RMSF_A": 0.7853891568577096,
+      "BW_z_median_all": 1.5924551825884632,
+      "rho_BWz_localRMSF": -0.16881919578548793,
+      "rho_residual_BWz_localRMSF": -0.2980861834794419,
+      "rdet_residual_z_median": 0.6693218789015208,
+      "other_residual_z_median": -0.14892377217525457,
+      "mannwhitney_one_sided_p_rdet_gt_other": 0.22528089887640454,
+      "rdet_in_residual_top10pct": 1,
+      "rdet_residual_z": [
+        {
+          "resid": 29,
+          "resname": "LYS",
+          "residual_z_within_protein": -0.9528258399485321
+        },
+        {
+          "resid": 45,
+          "resname": "MET",
+          "residual_z_within_protein": 1.9376946339648513
+        },
+        {
+          "resid": 47,
+          "resname": "LYS",
+          "residual_z_within_protein": 0.6693218789015208
+        }
+      ]
+    },
+    "4xo1_A": {
+      "n": 60,
+      "n_rdet": 7,
+      "protein_mean_RMSF_A": 2.33861097139512,
+      "BW_z_median_all": 4.132443037533969,
+      "rho_BWz_localRMSF": 0.10936371214226175,
+      "rho_residual_BWz_localRMSF": -0.007946651847735485,
+      "rdet_residual_z_median": 0.29670326531020286,
+      "other_residual_z_median": -0.20885664218040398,
+      "mannwhitney_one_sided_p_rdet_gt_other": 0.07158121610042616,
+      "rdet_in_residual_top10pct": 2,
+      "rdet_residual_z": [
+        {
+          "resid": 5,
+          "resname": "GLU",
+          "residual_z_within_protein": -0.20084754645550856
+        },
+        {
+          "resid": 27,
+          "resname": "LYS",
+          "residual_z_within_protein": 2.4630436825567834
+        },
+        {
+          "resid": 28,
+          "resname": "ASN",
+          "residual_z_within_protein": 1.788048138501222
+        },
+        {
+          "resid": 44,
+          "resname": "MET",
+          "residual_z_within_protein": -0.7154345707584192
+        },
+        {
+          "resid": 53,
+          "resname": "LYS",
+          "residual_z_within_protein": -0.07578909843309467
+        },
+        {
+          "resid": 54,
+          "resname": "ILE",
+          "residual_z_within_protein": 0.29670326531020286
+        },
+        {
+          "resid": 56,
+          "resname": "ILE",
+          "residual_z_within_protein": 0.49947475269532315
+        }
+      ]
+    }
+  }
+}

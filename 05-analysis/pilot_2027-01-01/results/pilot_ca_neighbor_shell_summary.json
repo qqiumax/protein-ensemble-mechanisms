@@ -1,0 +1,100 @@
+{
+  "2qev_A": {
+    "n_valid": 145,
+    "median_BW_other": 0.6722957113260732,
+    "rdet_BW_energy": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "BW_energy": 0.40182311353148126
+      },
+      {
+        "resid": 102,
+        "resname": "THR",
+        "BW_energy": 0.9572149284452646
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "BW_energy": 0.9300050988189597
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.4713708705088017,
+    "top5_BW_energy_resids": [
+      {
+        "resid": 17,
+        "resname": "SER",
+        "BW_energy": 3.270640459502407
+      },
+      {
+        "resid": 45,
+        "resname": "ASP",
+        "BW_energy": 3.148452166951129
+      },
+      {
+        "resid": 46,
+        "resname": "PHE",
+        "BW_energy": 3.0966257477014376
+      },
+      {
+        "resid": 47,
+        "resname": "VAL",
+        "BW_energy": 2.938025875818329
+      },
+      {
+        "resid": 23,
+        "resname": "ARG",
+        "BW_energy": 2.6562217658528806
+      }
+    ]
+  },
+  "3mx7_A": {
+    "n_valid": 90,
+    "median_BW_other": 0.4781934267605426,
+    "rdet_BW_energy": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "BW_energy": 0.568995093535549
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_energy": 0.5694828217561264
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "BW_energy": 0.5300009915653142
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.2891726251276814,
+    "top5_BW_energy_resids": [
+      {
+        "resid": 85,
+        "resname": "SER",
+        "BW_energy": 2.833251034935027
+      },
+      {
+        "resid": 65,
+        "resname": "ILE",
+        "BW_energy": 1.6677219837165884
+      },
+      {
+        "resid": 87,
+        "resname": "LYS",
+        "BW_energy": 1.6035426540520827
+      },
+      {
+        "resid": 67,
+        "resname": "ILE",
+        "BW_energy": 1.4834391564348677
+      },
+      {
+        "resid": 82,
+        "resname": "ASN",
+        "BW_energy": 1.470943274259832
+      }
+    ]
+  }
+}

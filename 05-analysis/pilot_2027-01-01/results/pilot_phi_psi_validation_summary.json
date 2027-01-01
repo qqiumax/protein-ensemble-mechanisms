@@ -1,0 +1,67 @@
+{
+  "2qev_A": {
+    "n_valid": 143,
+    "median_BW_other": 0.5710999300826414,
+    "rdet_BW": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "BW_phi_psi": 0.10139604906257432
+      },
+      {
+        "resid": 102,
+        "resname": "THR",
+        "BW_phi_psi": 2.2942303252957776
+      },
+      {
+        "resid": 129,
+        "resname": "THR",
+        "BW_phi_psi": 0.32609714807453744
+      }
+    ],
+    "cross_level_ge90_BW": [
+      {
+        "resid": 60,
+        "resname": "ASP",
+        "BW_phi_psi": 0.10139604906257432
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.682303312510085,
+    "spearman_BW_vs_descriptor_eta2": 0.17437374831741026
+  },
+  "3mx7_A": {
+    "n_valid": 88,
+    "median_BW_other": 0.4422601218886864,
+    "rdet_BW": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "BW_phi_psi": 0.4654440420836385
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_phi_psi": 0.732100095148788
+      },
+      {
+        "resid": 47,
+        "resname": "LYS",
+        "BW_phi_psi": 0.4223323713604605
+      }
+    ],
+    "cross_level_ge90_BW": [
+      {
+        "resid": 29,
+        "resname": "LYS",
+        "BW_phi_psi": 0.4654440420836385
+      },
+      {
+        "resid": 45,
+        "resname": "MET",
+        "BW_phi_psi": 0.732100095148788
+      }
+    ],
+    "mannwhitney_one_sided_p_rdet_gt_other": 0.31570314208646194,
+    "spearman_BW_vs_descriptor_eta2": 0.32300729104293624
+  }
+}
