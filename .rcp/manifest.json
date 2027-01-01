@@ -214,5 +214,13 @@
     "source": "generic SLAE P100 full-trajectory residual analysis",
     "added": "2027-01-01T18:12:08",
     "note": ""
+  },
+  {
+    "path": "05-analysis/novelty_scan_2027-01-01.md",
+    "sha256": "dc3d3fecbc27c4fb555cb4b915109a10be9aa8079fd46761f2d9b81c5bc3fd04",
+    "bytes": 5205,
+    "source": "bounded preliminary novelty scan for continuous ENSEMBITS residual / SLAE cross-model convergence",
+    "added": "2027-01-01T20:43:54",
+    "note": ""
   }
 ]
