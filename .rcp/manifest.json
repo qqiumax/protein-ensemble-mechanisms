@@ -142,5 +142,13 @@
     "source": "covariate script extended to 2pu9_A",
     "added": "2027-01-01T14:50:36",
     "note": ""
+  },
+  {
+    "path": "05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json",
+    "sha256": "7aa4a5c37dd93c0b746509041e13744f992caebfbd65402521d4722bc3e1e3ba",
+    "bytes": 5687,
+    "source": "frozen before validation data; discovery base commit edcac8c; sha256 7AA4A5C37DD93C0B746509041E13744F992CAEBFBD65402521D4722BC3E1E3BA",
+    "added": "2027-01-01T14:55:29",
+    "note": ""
   }
 ]

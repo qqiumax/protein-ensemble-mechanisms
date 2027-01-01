@@ -174,10 +174,12 @@ The defensible current claim is a **measurement-level Tier 0 signal candidate**:
 
 ## 6. Next steps
 
-1. Complete RNase A (`7rsa_A`) and the remaining frozen 24-protein panel; test whether discrete tokens, continuous `BW_z`, and residual components generalize.
-2. In each new protein, run the same sliding-window spectrum; ask whether ordered region-specific envelopes occur and whether they add information beyond RMSF/χ1/RSA.
-3. Add independent long trajectories/force fields to test whether DHFR Met20/FG envelopes recur and whether they correspond to actual neighbour-identity/relative-orientation changes.
-4. Once a stable readout is defined, test association with independent functional annotations or phenotypes before any mechanistic claim.
+0. **Frozen confirmation target:** `05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json` (SHA-256 `7AA4A5C37DD93C0B746509041E13744F992CAEBFBD65402521D4722BC3E1E3BA`) fixes the DHFR regions, windows, primary contrasts, physical correlates, independent-cohort criteria and downgrade rules before validation data exist. ATLAS R1–R3, more split seeds or other proteins do not validate this timing claim.
+1. **Primary:** acquire/generate independent DHFR trajectories under at least two conditions/force fields and test the frozen prediction without reselecting regions or windows. This is the decisive test of the most attractive DHFR result.
+2. Test model-free contacts/torsions and at least one independently trained representation out-of-sample; audit and, where possible, remove checkpoint/training overlap with target folds.
+3. For `2pu9_A`, preregister the active-site cluster prediction and test it with matched-control perturbations and functional readouts (redox activity, disulfide/Fe–S state); do not treat post-hoc annotation overlap as confirmation.
+4. Continue the remaining panel as external exploratory replication, but do not count a new protein with a different temporal pattern as validation of the DHFR timing claim.
+5. Once a stable readout is independently confirmed, test association with independent functional annotations or phenotypes before any mechanistic claim.
 
 ## 7. Repository guide
 

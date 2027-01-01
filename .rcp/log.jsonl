@@ -73,5 +73,10 @@
     "at": "2027-01-01T13:36:11",
     "stage": "S4",
     "msg": "DHFR sliding-window loop residual trajectories reproduced with independent random split seed set: Met20-end Spearman0.990, FG-core0.956, Cterm0.961 vs first seeds; strong sampling robustness. Still single protein Tier0. RNase A download 15/63 parts,60MB persisted, running."
+  },
+  {
+    "at": "2027-01-01T14:55:51",
+    "stage": "S4",
+    "msg": "Frozen prediction DHFR-time-envelopes-v1 written before validation data: sha256 7aa4a5c37dd93c0b746509041e13744f992caebfbd65402521d4722bc3e1e3ba; 17 windows, three regions, primary contrasts, cohort-level criteria, physical correlates, downgrade rules. Focus returns to proving DHFR result; other proteins exploratory only."
   }
 ]
