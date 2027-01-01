@@ -88,5 +88,10 @@
     "at": "2027-01-01T15:13:14",
     "stage": "S4",
     "msg": "CUDA actual: OpenMM enumerates CUDA. E.coli DHFR 3dau new explicit-solvent amber14/TIP3P benchmark seed20271101 23860 atoms 20ps equil+100ps prod 57.8s total production38.4s=224.9ns/day. Started six new 100ns CUDA trajectories seeds20271101-06 under 05-analysis/dhfr_validation/new_md (local ignored). All running; not complete, not analyzed, not confirmation."
+  },
+  {
+    "at": "2027-01-01T15:19:01",
+    "stage": "S4",
+    "msg": "Per user request switched from six concurrent CUDA MD workers to sequential single-worker queue seeds20271101-06. Concurrent sub-ns partials stopped/deleted (<0.4ns, not results). New queue pwsh-8ce4e59446b24c9d active seed20271101, CUDA, single DHFR worker, ~221 ns/day, memory639MiB, GPU79%, temp43C, state advancing; final analysis only after completion."
   }
 ]

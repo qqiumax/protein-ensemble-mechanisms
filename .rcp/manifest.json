@@ -166,5 +166,13 @@
     "source": "OpenMM CUDA independent E.coli DHFR MD runner; benchmark 224.9 ns/day",
     "added": "2027-01-01T15:13:14",
     "note": ""
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_cuda_sequential_queue.py",
+    "sha256": "4e2e3c0570149ac7be695eee0b1759373b17f1e9eb36ac5413a4c04fcb561df9",
+    "bytes": 2342,
+    "source": "sequential single-CUDA-worker queue for independent E.coli DHFR trajectories",
+    "added": "2027-01-01T15:19:01",
+    "note": ""
   }
 ]
