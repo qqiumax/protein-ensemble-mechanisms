@@ -97,6 +97,10 @@ Checks:
 
 These regions overlap those highlighted in DHFR dynamics literature (Met20 active-site loop, FG loop containing Gly121). The observation is a **Tier 0 lead for a time-resolved conformational-ensemble fingerprint**, not proof of a new mechanism; it is one protein, one trajectory set, and overlapping windows do not add independent replicates.
 
+### 4.6 A contrasting temporal regime in the two flexible inherited proteins
+
+The same 20 ns sliding-window pipeline on `1utg_A` and `4xo1_A` did not produce stable global scales with localized wave envelopes. Their whole-protein median `BW_z` increased progressively over time (`1utg_A`: ~1.49 at window 1 to ~3.2 at windows 15–17; `4xo1_A`: ~1.65 to ~3.5), and residue rankings were highly persistent between adjacent windows (mean adjacent Spearman ~0.82–0.85) with the same top residues recurring. This suggests a different regime—global non-stationary conformational divergence/drift in highly flexible proteins—versus DHFR's stable median scale with localized loop-region time waves. It is an exploratory contrast, but it shows that a high `BW_z(r;τ)` must be interpreted together with the protein-wide temporal baseline and rank persistence, not as an automatic local switch.
+
 ## 5. Evidence tier and limitations
 
 - **Tier 0 only.** No signal has passed the pre-agreed Tier 1 package of stability + independent orthogonal physical support + reproducibility in at least two proteins for a defined readout. The DHFR time envelopes are internally robust but single-protein.
