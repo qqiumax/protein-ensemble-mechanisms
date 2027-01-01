@@ -238,5 +238,10 @@
     "at": "2027-01-01T22:49:38",
     "stage": "S4",
     "msg": "CONCISE_REPORT.md overwritten with corrected English report; old stale numbers/pending warning removed. REPORT and CONCISE canonical now corrected. Remaining ready: update downstream/novelty/agree-disagree memo old numeric statements."
+  },
+  {
+    "at": "2027-01-01T22:50:37",
+    "stage": "S4",
+    "msg": "Overwrote remaining memos/reports with corrected χ1 canonical values: tier1_downstream_uses, novelty_scan, research_directions_agree_disagree, cross_model_three_enzymes_report. Included rotamer transition/DSSP negative/weak results. All listed numeric docs now current; NEXT_ACTIONS ready numeric cleanup checked."
   }
 ]

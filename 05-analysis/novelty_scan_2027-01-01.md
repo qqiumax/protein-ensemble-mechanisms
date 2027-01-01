@@ -16,7 +16,7 @@ The bounded search did not identify an earlier study reporting the following exa
 - use the **continuous pre-quantization ENSEMBITS latent**, not only a discrete token or static synonym perturbation;
 - quantify residue-level cross-replica divergence in matched P100 time windows;
 - residualize on local Cα RMSF, χ1 and RSA, and separately audit raw φψ variance, residue type/termini and nine same-encoder token-rarity/instability metrics;
-- show cross-model convergence with **independently pretrained SLAE angular-plasticity residuals** in three non-homologous enzymes (full-trajectory raw Spearman 0.321/0.355/0.394; token-adjusted partial 0.339/0.213/0.234), positive across all 51 windows;
+- show cross-model convergence with **independently pretrained SLAE angular-plasticity residuals** in three non-homologous enzymes (corrected full-trajectory raw Spearman 0.274/0.390/0.374; token-adjusted partial 0.274/0.220/0.248), positive across all 51 windows;
 - position it as a moderate measurement-level Tier 1 candidate signal rather than a discovered biological mechanism.
 
 This is a plausible **methods/measurement-level incremental novelty**: a carefully controlled cross-representation observation about where local ensemble heterogeneity is encoded. It is not a new class of allostery, not causal evidence, and not a first demonstration that structure tokens/embeddings encode flexibility.

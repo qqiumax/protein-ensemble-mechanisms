@@ -4,7 +4,7 @@ Date: 2027-01-01. Think-piece and prioritized experimental/analysis plan while i
 
 ## What the signal is and is not
 
-The candidate is the residue×window (or full-trajectory) ENSEMBITS continuous-latent replica-divergence residual after adjusting for local Cα RMSF, χ1 and RSA. It converges with independently pretrained SLAE angular-plasticity residual in DHFR, `2pu9_A` and RNase A (raw full-trajectory Spearman +0.321/+0.355/+0.394; after controlling nine token-rarity/instability metrics partial +0.339/+0.213/+0.234). It is moderate, correlational and partly shared with same-encoder quantization boundaries. It should not yet be marketed as an allosteric-site, cryptic-pocket, disease or mutation predictor.
+The candidate is the residue×window (or full-trajectory) ENSEMBITS continuous-latent replica-divergence residual after adjusting for local Cα RMSF, χ1 and RSA. It converges with independently pretrained SLAE angular-plasticity residual in DHFR, `2pu9_A` and RNase A (corrected full-trajectory Spearman +0.274/+0.390/+0.374; after controlling nine token-rarity/instability metrics partial +0.274/+0.220/+0.248). It is moderate, correlational and partly shared with same-encoder quantization boundaries. It should not yet be marketed as an allosteric-site, cryptic-pocket, disease or mutation predictor.
 
 ## Practical score definitions to try
 

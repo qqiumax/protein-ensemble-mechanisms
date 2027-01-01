@@ -13,7 +13,7 @@ Read this file before acting on every goal round. Order: unfinished promises -> 
 - [x] Rebuilt corrected token nuisance per-metric detailed JSON: `ensembits_token_nuisance_check.json`; corrected partials in `cross_model_partial_token_controls.json`.
 - [x] Mutagenesis priority table `dhfr_top_mutagenesis_priority.md` from raw χ/mobility/H-bond partners.
 - [x] All-replica full-trajectory donor–acceptor distance occupancy/lifetime/on-off proxy completed: `dhfr_top_hbond_distance_lifetimes_all_reps.csv` (not angle-resolved H-bond lifetime).
-- [ ] Update downstream/novelty memos to corrected consensus; do not reuse old triage list.
+- [x] Downstream/novelty/agree-disagree/cross-model reports overwritten with corrected values and dynamics results.
 
 ## Blocked
 
