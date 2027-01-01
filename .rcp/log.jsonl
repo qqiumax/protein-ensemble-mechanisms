@@ -338,5 +338,10 @@
     "at": "2027-01-02T00:26:09",
     "stage": "S4",
     "msg": "Goal round18 milestone: audit_slae_internal_sidechain_shape.py deterministic ~25s csv/md/json/log; N13 appended. local RMS vs raw sidechain RMSF .840/rel.886,chi1 .625-.757, A .175-.196; pairdist-A .009 n341. SLAE-only local .834/rel.447/pairdist.103 elevated vs other .636/.378/.076 but both-high .862/.528/.074. SLAE-only A~local B/W ratio+.591 n19 small. Models A B LOPO-.004 -> BS+.047 -> BG+.249 -> BGS+.239; C BG+.199->BGS+.221; full D/E no. Combined N12+N13 no specific SLAE-only axis from handcrafted proxies; stop stacking; next checkpoint perturbation feasibility or independent generalization. CONCISE/state updated; MD75.91ns at00:25:32 done absent. Manifest check commit/push."
+  },
+  {
+    "at": "2027-01-02T00:34:10",
+    "stage": "S4",
+    "msg": "Goal round19 milestone: probe_slae_sidechain_rotamer_sensitivity.py run archived venv actual autoencoder.ckpt; outputs metrics/csv/md/json/npz3/log. Rotatable321 median ΔL2 4.16/rel.289/cos.962 vs noise3.8e-6, nonrot neighbor shift3.26/.175; stronger helix/strand/buried, lower coil/exposed; natural A vs probe weak. Decomposition raw E–A .365; G-only residual .288/.239; B+G residual .210/.157 vs raw .355/.333 removes ~65% shared linear variance in-sample; LOPO3 folds preliminary. H1 substantially backbone-mediated supported but modest residual; SLAE capacity beyond ENS proven, natural residual source unknown. N14 appended; CONCISE clean rewritten; state NEXT central next question. MD76.89ns/100 at00:33:52 done absent. Manifest check; commit/push."
   }
 ]

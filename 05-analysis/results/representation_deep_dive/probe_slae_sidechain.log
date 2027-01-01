@@ -1,0 +1,8 @@
+2027-01-02 00:31:46.880 +08:00 | WARNING  | SLAE.datasets.dataset:<module>:38 - AtomWorks not available. Please install with: pip install atomworks
+2027-01-02 00:31:51.658 +08:00 | INFO     | SLAE.nn.mlp_decoder:__init__:141 - Using skip connection in decoder.
+3dau_A probe done rotatable 126 median delta rot 4.09134578704834 nonrot 3.196906566619873 noise 3.6486333101493074e-06 secs 26.3
+2027-01-02 00:32:23.468 +08:00 | INFO     | SLAE.nn.mlp_decoder:__init__:141 - Using skip connection in decoder.
+7rsa_A probe done rotatable 105 median delta rot 4.163501262664795 nonrot 2.942007303237915 noise 3.920995823136764e-06 secs 3.2
+2027-01-02 00:32:31.498 +08:00 | INFO     | SLAE.nn.mlp_decoder:__init__:141 - Using skip connection in decoder.
+2pu9_A probe done rotatable 90 median delta rot 4.23215913772583 nonrot 4.553966522216797 noise 3.830925834336085e-06 secs 1.8
+wrote slae_sidechain_probe_metrics.csv, with_canonical.csv, summary.md/json

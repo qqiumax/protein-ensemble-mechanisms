@@ -808,19 +808,91 @@
     "note": "strict JSON verified; deterministic"
   },
   {
+    "path": "05-analysis/scripts/probe_slae_sidechain_rotamer_sensitivity.py",
+    "sha256": "20a6bf189484bf22b5c12ee093ac3e38c76b2e8be270bbdf6be00ad8b6ee9948",
+    "bytes": 17637,
+    "source": "round19 controlled synthetic side-chain rotamer perturbation probe on archived SLAE base checkpoint",
+    "added": "2027-01-02T00:34:08",
+    "note": "Tier0 encoder sensitivity intervention; no retraining/new MD/external data; run with archived venv_slae python"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/probe_slae_sidechain.log",
+    "sha256": "b6be4c56002a63d896c567658f442b2113136aa6c80034d08b4eee2110d6b06f",
+    "bytes": 957,
+    "source": "run log archived SLAE sidechain rotamer probe",
+    "added": "2027-01-02T00:34:08",
+    "note": "exit0; emitted SLAE import warnings only; GPU encode timings"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_metrics.csv",
+    "sha256": "4b24a6b0cd4c50b4ff359f68da60c21f1f33ab2993974ff4a2a449ebd8849ab5",
+    "bytes": 45636,
+    "source": "round19 per-residue SLAE embedding displacement metrics original/repeat/rotamer n393",
+    "added": "2027-01-02T00:34:08",
+    "note": "archived autoencoder.ckpt same weights; synthetic +120deg sidechain rotation; deterministic within GPU noise ~1e-6"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_with_canonical.csv",
+    "sha256": "8b22a2ff800f70c65953aeaa6dc5e36aefaa79a902778f87aa46158f1b7251f9",
+    "bytes": 541883,
+    "source": "round19 probe metrics merged with canonical residuals and env/internal shape",
+    "added": "2027-01-02T00:34:08",
+    "note": "n393 one-to-one merge"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_summary.md",
+    "sha256": "d92dd268807a030e8257e9eb2daa723c0549382aa277b5e0301ff5c2470c9be2",
+    "bytes": 5572,
+    "source": "round19 SLAE rotamer probe summary and central backbone-mediated convergence interpretation",
+    "added": "2027-01-02T00:34:09",
+    "note": "Tier0 explanatory synthetic intervention; capacity proven, natural residual source unresolved"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_summary.json",
+    "sha256": "94d44117a4b3729ebbcee50172c8baef9adf99d85330fb83ea4af70c5b8ad516",
+    "bytes": 6731,
+    "source": "machine-readable round19 probe summary",
+    "added": "2027-01-02T00:34:09",
+    "note": "strict JSON verified"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_3dau_A.npz",
+    "sha256": "78826ee950b938007dab83fc0ba8fa563dcc4e8edbd5d5733b4956a637c5a8c7",
+    "bytes": 229289,
+    "source": "round19 archived SLAE original/repeat/rotamer residue embeddings 3dau_A",
+    "added": "2027-01-02T00:34:09",
+    "note": "same checkpoint; synthetic sensitivity only"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_7rsa_A.npz",
+    "sha256": "c1d6561efa8c2e1091eb585d670595106923f648031471065ef867e8d5cc077f",
+    "bytes": 179199,
+    "source": "round19 archived SLAE original/repeat/rotamer residue embeddings 7rsa_A",
+    "added": "2027-01-02T00:34:09",
+    "note": "same checkpoint; synthetic sensitivity only"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_sidechain_probe_2pu9_A.npz",
+    "sha256": "948069fcba8d5ac9e865b17b626dbc861f36e791bd60a8db548186b64ebbbaa3",
+    "bytes": 159299,
+    "source": "round19 archived SLAE original/repeat/rotamer residue embeddings 2pu9_A",
+    "added": "2027-01-02T00:34:09",
+    "note": "same checkpoint; synthetic sensitivity only"
+  },
+  {
     "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "d2fb5b7ed99a06b78512972238405e7dddb43fea4baf213d935825f1bd43fa9c",
-    "bytes": 58684,
-    "source": "old-data nuance map N1-N13 incl round18 internal side-chain shape audit",
-    "added": "2027-01-02T00:26:08",
-    "note": "N13 added; combined SLAE proxy conclusion and stop handcrafted stacking"
+    "sha256": "4898162e402b060bd0e25d77a93454572b0ade346d2d5bcf216f10d037eb0a56",
+    "bytes": 66904,
+    "source": "old-data nuance map N1-N14 incl backbone-geometry-mediated convergence and SLAE capacity probe",
+    "added": "2027-01-02T00:34:10",
+    "note": "N14 central reframing from user insight; distinguishes capacity vs natural residual"
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "e2184727fcfbd586e15d806887334baf31c87c818b8b3d06347d82a3a63b6876",
-    "bytes": 18589,
-    "source": "unified concise English synthesis updated with round18 internal shape audit and next priorities",
-    "added": "2027-01-02T00:26:08",
-    "note": "current report; milestone-only cadence"
+    "sha256": "db5baea6931b787cbd91413d9156f931ae59a7aac57f1fbe9cf373c81182c2ed",
+    "bytes": 15982,
+    "source": "rewritten concise English synthesis with central question backbone-mediated convergence and SLAE beyond-geometry capacity",
+    "added": "2027-01-02T00:34:10",
+    "note": "current report; includes quantitative decomposition and next investigation"
   }
 ]

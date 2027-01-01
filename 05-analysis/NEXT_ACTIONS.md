@@ -104,6 +104,16 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - 统一简明英文当前结论与目标见 `CONCISE_REPORT.md`（2027-01-02 重写）。
 - Round16: `audit_ens_input_geometry.py` 已运行、确定性验证并落盘，结果见 N11；rank1 已完成，下一实质批次 rank2 coil/all-atom环境。
 
+## CENTRAL QUESTION (round19, user insight) — What does SLAE detect beyond ENS-accessible backbone geometry?
+
+**Reframing:** substantial part of E–A shared covariance is backbone-geometry-mediated, not two independent discoveries. Raw E–A Pearson .365 (Spearman .339); proteinFE+G predicts A R².176/E .091, residual orthogonal corr Pearson .288/Spearman .239 (G-only per protein .209/.321/.38). With conventional B+G n377 raw Pearson .355/.333 → residual .210/.157; shared linear r² .126→.044 (~65% removed; in-sample upper bound; LOPO only3 folds preliminary).
+
+**Actual archived SLAE sidechain probe (round19 DONE):** `scripts/probe_slae_sidechain_rotamer_sensitivity.py` via archived venv; outputs `representation_deep_dive/slae_sidechain_probe_summary.md/.json`, metrics csvs, npz. Rotated +120° heavy side-chain atoms beyond CB around CA→CB for rotatable residues321/393, N/CA/C/O/CB fixed. Rotatable median embedding ΔL2 4.16/relative .289/cos .962 vs repeat noise3.8e-6; nonrotated GLY/ALA/PRO neighbor shift median3.26/rel.175. ENS backbone input unchanged by definition. Sensitivity higher rotatable helix4.638/rel.3355 & strand4.519/.2816 than coil3.562/.2623; buried5.133 vs exposed3.463; OLS adjusted coil β−1.292 p.017/exposed−1.622 p.037; SLAE_only3.806 not elevated vs other4.191. Natural A vs probe delta ρ+.014 (relative+.146), A_perp_G relative+.159 weak. Capacity for beyond-backbone sidechain info proven; natural A⊥G source unidentified.
+
+**Next investigation ready (central):**
+- [ ] **Rank1 Operationalize and identify SLAE-specific residual beyond backbone geometry.** A⊥B,G with cross-fitted G predictions (avoid in-sample overfit); prefer single-residue/local controlled side-chain perturbations on archived SLAE to measure clean own-residue sensitivity without neighbor contamination; pre-specify directional H-bond/electrostatic/solvation/aromatic packing/charge-rewiring candidates and richer nonlinear backbone features; test association with natural A⊥G in held-out proteins/residues; distinguish real chemical info vs encoder noise. No result yet.
+- [ ] **Rank2 independent validation** on completed DHFR MD/held-out; only after cross-fitted/defined endpoints; frozen primary untouched. Reports milestone-only.
+
 ## Running / blocked (do not claim results before completion)
 
 - [ ] **DHFR independent MD seed 20271101.** Outdir `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns`. Check `state.csv` last row/time and `done.json` status ok. At 2027-01-01 23:45:08 +08:00 state.csv last row step 35,350,000 / time 70,700 ps = 70.70 ns of 100 ns; PID 26268 worker + PID 15596 queue running; `done.json` absent; DCD buffered. ≈201 ns/day originally estimated; at 23:33 69.18 ns, ETA morning 2027-01-02 estimate only. Never treat progress as completion. Only a complete run with done.json enters frozen validation; never evaluate partial trajectory.

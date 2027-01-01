@@ -1,0 +1,253 @@
+{
+ "script": "05-analysis/scripts/probe_slae_sidechain_rotamer_sensitivity.py",
+ "tier": "synthetic controlled encoder sensitivity probe; Tier0 explanatory; not a physical trajectory/energy calculation",
+ "checkpoint": "ARCHIVE/microenv-precursor-transitions/tools/SLAE/checkpoints_raw/autoencoder.ckpt",
+ "angle_deg": 120.0,
+ "rotation_axis": "CA->CB; all heavy side-chain atoms beyond CB rotated together about line through CB; backbone N,CA,C,O and CB fixed; GLY/ALA/PRO not rotated",
+ "proteins": {
+  "3dau_A": {
+   "n_residues": 159,
+   "n_rotatable": 126,
+   "n_rotated_atoms_total": 464,
+   "embedding_seconds_original": 9.225506067276001,
+   "embedding_seconds_repeat": 8.851234912872314,
+   "embedding_seconds_rotated": 8.210498094558716,
+   "repeat_noise_max_l2": 8.415462616540026e-06,
+   "repeat_noise_median_l2": 3.6486333101493074e-06,
+   "device": "cuda",
+   "torch": "2.7.1+cu118",
+   "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  "7rsa_A": {
+   "n_residues": 124,
+   "n_rotatable": 105,
+   "n_rotated_atoms_total": 327,
+   "embedding_seconds_original": 0.7629952430725098,
+   "embedding_seconds_repeat": 1.220022201538086,
+   "embedding_seconds_rotated": 1.2416024208068848,
+   "repeat_noise_max_l2": 6.836317879788112e-06,
+   "repeat_noise_median_l2": 3.920995823136764e-06,
+   "device": "cuda",
+   "torch": "2.7.1+cu118",
+   "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  },
+  "2pu9_A": {
+   "n_residues": 110,
+   "n_rotatable": 90,
+   "n_rotated_atoms_total": 311,
+   "embedding_seconds_original": 0.4949638843536377,
+   "embedding_seconds_repeat": 0.41700005531311035,
+   "embedding_seconds_rotated": 0.8800280094146729,
+   "repeat_noise_max_l2": 7.082230695232283e-06,
+   "repeat_noise_median_l2": 3.830925834336085e-06,
+   "device": "cuda",
+   "torch": "2.7.1+cu118",
+   "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU"
+  }
+ },
+ "n_residues": 393,
+ "groups": {
+  "rotatable residues (own side chain rotated)": {
+   "n": 321,
+   "delta_mean": 5.281011149147961,
+   "delta_median": 4.160269737243652,
+   "rel_median": 0.28867629170417786,
+   "cos_median": 0.9618827700614929,
+   "noise_ratio_median": 1176243.36068969
+  },
+  "non-rotatable GLY/ALA/PRO (only neighbor effects)": {
+   "n": 72,
+   "delta_mean": 4.067110380364789,
+   "delta_median": 3.2556838989257812,
+   "rel_median": 0.17456591129302979,
+   "cos_median": 0.9882416725158691,
+   "noise_ratio_median": 640965.9232593331
+  }
+ },
+ "by_SS_rotatable": {
+  "helix": {
+   "n": 94,
+   "delta_mean": 6.132380252188825,
+   "delta_median": 4.637775897979736,
+   "rel_median": 0.3355484753847122,
+   "rot_atoms_median": 4.0
+  },
+  "strand": {
+   "n": 88,
+   "delta_mean": 5.922998455437747,
+   "delta_median": 4.518765449523926,
+   "rel_median": 0.2816220819950104,
+   "rot_atoms_median": 3.0
+  },
+  "coil": {
+   "n": 139,
+   "delta_mean": 4.298827130159886,
+   "delta_median": 3.561577081680298,
+   "rel_median": 0.2623196542263031,
+   "rot_atoms_median": 3.0
+  },
+  "kruskal_p_delta": 2.161501435327001e-06
+ },
+ "by_group_rotatable": {
+  "ENS_only": {
+   "n": 14,
+   "delta_mean": 6.970229080745152,
+   "delta_median": 4.732639312744141,
+   "rel_median": 0.28609977662563324
+  },
+  "SLAE_only": {
+   "n": 16,
+   "delta_mean": 3.849871650338173,
+   "delta_median": 3.806159019470215,
+   "rel_median": 0.2873300760984421
+  },
+  "both_high": {
+   "n": 17,
+   "delta_mean": 6.662838585236493,
+   "delta_median": 4.626698970794678,
+   "rel_median": 0.34355631470680237
+  },
+  "other": {
+   "n": 274,
+   "delta_mean": 5.192537114568,
+   "delta_median": 4.190814733505249,
+   "rel_median": 0.2886374145746231
+  }
+ },
+ "contexts_rotatable": {
+  "exposed": {
+   "n": 161,
+   "delta_median": 3.4633843898773193,
+   "rel_median": 0.26727521419525146
+  },
+  "buried": {
+   "n": 160,
+   "delta_median": 5.132765531539917,
+   "rel_median": 0.30566170811653137
+  },
+  "charged_DEKR": {
+   "n": 96,
+   "delta_median": 3.7815321683883667,
+   "rel_median": 0.289742112159729
+  },
+  "polar_DEKRHQNSTY": {
+   "n": 206,
+   "delta_median": 3.896786689758301,
+   "rel_median": 0.2880469411611557
+  },
+  "coil_exposed": {
+   "n": 90,
+   "delta_median": 3.123020052909851,
+   "rel_median": 0.2513131946325302
+  },
+  "helix_buried": {
+   "n": 48,
+   "delta_median": 5.732418775558472,
+   "rel_median": 0.3518960177898407
+  },
+  "SLAE_only": {
+   "n": 16,
+   "delta_median": 3.806159019470215,
+   "rel_median": 0.2873300760984421
+  }
+ },
+ "correlations_rotatable": {
+  "slae_angular_resid_z": {
+   "n": 321,
+   "rho_delta": 0.014437365763046382,
+   "rho_relative": 0.14555494282231385
+  },
+  "resid_z": {
+   "n": 321,
+   "rho_delta": 0.16345852440935743,
+   "rho_relative": 0.15174870842282465
+  },
+  "C_shared": {
+   "n": 321,
+   "rho_delta": 0.10643756893248972,
+   "rho_relative": 0.1710625036280258
+  },
+  "D_discord": {
+   "n": 321,
+   "rho_delta": 0.10131878736866548,
+   "rho_relative": -0.00300364253787659
+  },
+  "sla_probe_rotated_atom_count": {
+   "n": 321,
+   "rho_delta": 0.20710926771993227,
+   "rho_relative": 0.48874944635595685
+  },
+  "rsa_median": {
+   "n": 321,
+   "rho_delta": -0.4816887765013015,
+   "rho_relative": -0.11333646553478614
+  },
+  "CA_RMSF_A": {
+   "n": 321,
+   "rho_delta": -0.3961677163754571,
+   "rho_relative": -0.169264816857259
+  },
+  "sidechain_heavy_RMSF_A": {
+   "n": 321,
+   "rho_delta": -0.4050995530272248,
+   "rho_relative": -0.0850002902420619
+  },
+  "sc_local_rms_A": {
+   "n": 321,
+   "rho_delta": -0.23636878156382427,
+   "rho_relative": 0.09230350612410752
+  },
+  "sla_env_rel_total": {
+   "n": 321,
+   "rho_delta": -0.4450357723341267,
+   "rho_relative": -0.16435573518314278
+  },
+  "chi1_circvar": {
+   "n": 321,
+   "rho_delta": -0.43035895687002973,
+   "rho_relative": -0.2771499680733732
+  }
+ },
+ "OLS_probe_delta_rotatable": {
+  "rot_atoms_c": {
+   "beta": 0.1687676873434028,
+   "ci95": [
+    -0.06024608506767146,
+    0.3977814597544771
+   ],
+   "p": 0.14863742122458493
+  },
+  "is_coil": {
+   "beta": -1.2923029266558592,
+   "ci95": [
+    -2.3503394957273507,
+    -0.23426635758436798
+   ],
+   "p": 0.016668856278558984
+  },
+  "is_strand": {
+   "beta": -0.8923278379968607,
+   "ci95": [
+    -2.346795169845857,
+    0.5621394938521358
+   ],
+   "p": 0.2291875812940123
+  },
+  "rsa_c": {
+   "beta": -2.3611043084251424,
+   "ci95": [
+    -5.390591577025397,
+    0.6683829601751126
+   ],
+   "p": 0.12662544144583973
+  },
+  "exposed_c": {
+   "beta": -1.6217096017326609,
+   "ci95": [
+    -3.148985580856482,
+    -0.09443362260883958
+   ],
+   "p": 0.037420058118159204
+  }
+ }
+}
