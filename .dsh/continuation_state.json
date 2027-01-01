@@ -9,9 +9,9 @@
   "ready_now": [
     {"id": "replace_stale_numeric_sentences", "where": "REPORT.md CONCISE_REPORT.md 05-analysis/results/slae_panel/cross_model_three_enzymes_report.md 05-analysis/research_directions_agree_disagree.md", "note": "use corrected files; keep correction notices until replacement complete"},
     {"id": "replace_stale_numeric_sentences", "where": "remaining reports", "note": "token nuisance detailed corrected file now available"},
-    {"id": "hydrogen_bond_lifetimes_and_mutagenesis_priority", "where": "dhfr_top_raw_hbond_contact.json", "note": "occupancies/partners done; lifetimes and mutation table still analyses"}
+    {"id": "hydrogen_bond_lifetimes", "where": "dhfr_top_raw_hbond_contact.json", "note": "mutagenesis priority table done in dhfr_top_mutagenesis_priority.md; continuous occupancy lifetimes not done"}
   ],
   "incomplete_promises": [],
-  "done_this_round": ["fixed chi1 axis bug", "rebuilt core covariates/latent/SLAE tables", "token-adjusted full and window residuals", "corrected disagreement/temporal/consensus outputs", "raw DHFR hydrogen-bond/contact counts and partner identities", "rebuilt corrected token nuisance per-metric detailed JSON"],
+  "done_this_round": ["fixed chi1 axis bug", "rebuilt core covariates/latent/SLAE tables", "token-adjusted full and window residuals", "corrected disagreement/temporal/consensus outputs", "raw DHFR hydrogen-bond/contact counts and partner identities", "rebuilt corrected token nuisance per-metric detailed JSON", "Tier0 mutagenesis priority table for corrected DHFR top residues"],
   "superseded": ["all pre-correction chi1_circvar values", "pre-correction agreement/disagreement exact counts", "pre-correction temporal handoff magnitudes", "pre-correction consensus top list", "pre-correction token nuisance detailed values"]
 }

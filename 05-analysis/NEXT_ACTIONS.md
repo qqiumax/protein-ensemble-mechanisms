@@ -8,7 +8,8 @@ Read this file before acting on every goal round. Order: unfinished promises -> 
 
 - [ ] Finish replacing stale pre-correction numeric sentences in long report/concise report/shortlist with corrected values; retain correction notice until complete.
 - [x] Rebuilt corrected token nuisance per-metric detailed JSON: `ensembits_token_nuisance_check_corrected.json`; corrected partials in `cross_model_partial_token_controls_corrected.json`.
-- [ ] H-bond lifetimes/transient occupancy and mutagenesis priority from `dhfr_top_raw_hbond_contact.json` partners.
+- [x] Mutagenesis priority table `dhfr_top_mutagenesis_priority.md` from raw χ/mobility/H-bond partners.
+- [ ] Continuous H-bond occupancy lifetimes/on-off rates from full trajectories (not yet done).
 - [ ] Update downstream/novelty memos to corrected consensus; do not reuse old triage list.
 
 ## Blocked
