@@ -248,5 +248,10 @@
     "at": "2027-01-01T22:51:18",
     "stage": "S4",
     "msg": "Temporal disagreement non-overlap sensitivity check completed. Coarse windows W1/5/9/13/17 mean|D| DHFR.991 RNase.943 2pu9.927, ENS-dom fractions.482/.513/.502, >1 fractions.409/.400/.375 similar full17. DHFR Gly121 early SLAE-neg persists, Glu120 sequence-2.71,-2.11,+1.08,+2.60,+1.11 SLAE->ENS persists, Asn37 early ENS fades,His124 early SLAE->late ENS. Qualitative only; no independent trajectories/lag significance."
+  },
+  {
+    "at": "2027-01-01T22:51:54",
+    "stage": "S4",
+    "msg": "Corrected DHFR exploratory lag cross-correlation corr(A_t,E_{t+lag}), lag+ means SLAE leads ENS, 5ns/window overlapping. Region means: Met20-end22-26 negative lags strong (lag-4 corr+.854,lag-3+.830) vs lag0+.119,positive lags negative => ENS leads SLAE descriptively. Cterm142-150 negative lags+.668/.754/.749 at-4/-3/-2,lag0+.486,positive weaker => ENS leads SLAE. FG119-123 weak negative lags-.33 to0, positive.13-.14 => no clear lead. Per-residue posthoc positive-lag corr>0.5/0.6 candidates42/159 including Ala143 lag1 .878,Glu17? etc, selection-biased. Overlapping windows/3 trajectories=>hypothesis only, not causal priming; does not support universal SLAE-first."
   }
 ]
