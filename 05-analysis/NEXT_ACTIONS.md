@@ -126,6 +126,13 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - Recommended first bounded step (no network): pipeline feasibility on existing `04-data/external/mdCATH/mdcath_dataset_1juvA00.h5` (single domain only; not generalizable prediction). Candidate: raw backbone BNGD at320K five reps -> raw thermal-stress flexibility/order-loss at348K/450K; model-free features/target, within-domain CV only. If signal, prespecify multi-domain held-out CATH protocol then seek approval for mirror subset; no full3.3TB download.
 - Model-centric encoder introspection remains paused; incomplete single-residue probe killed and untracked draft/log removed. Reports milestone-only.
 
+## ROUND 27 — time-wave future raw flexibility prediction pilot (Tier0 exploratory, negative for this target)
+
+- Script `05-analysis/scripts/timewave_future_flexibility_pilot.py` deterministic outputs under `05-analysis/results/prediction_pilot/`: raw future flexibility windows/transitions, summary.md/.json/log. Existing corrected discovery data only; no new model runs/MD.
+- Features: model-derived window residuals E/A/C/D in non-overlapping 20ns windows W1,W5,W9,W13,W17. Target: raw future next-window CA or N/CA/C RMSF, model-independent. Baseline current raw flexibility + protein FE.
+- Result: current raw CA RMSF explains future raw CA RMSF R².855 (protein LOPO+.844); adding model residual ΔR² only +.0002(E)/+.0009(A)/+.0001(C)/+.0013(D), LOPO essentially unchanged (D+.0009; others zero/negative). Per-transition Spearman weak/sign-inconsistent mostly |ρ|≤.13. No evidence of anticipatory temporal signal beyond current raw flexibility for this target. Does not refute other targets (regional loop/contact events, independent MD, experimental dynamics/function).
+- No further blind pilots; wait for independent DHFR MD completion or a pre-specified external prediction target. Reports milestone-only.
+
 ## Running / blocked (do not claim results before completion)
 
 - [ ] **DHFR independent MD seed 20271101.** Outdir `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns`. Check `state.csv` last row/time and `done.json` status ok. At 2027-01-01 23:45:08 +08:00 state.csv last row step 35,350,000 / time 70,700 ps = 70.70 ns of 100 ns; PID 26268 worker + PID 15596 queue running; `done.json` absent; DCD buffered. ≈201 ns/day originally estimated; at 23:33 69.18 ns, ETA morning 2027-01-02 estimate only. Never treat progress as completion. Only a complete run with done.json enters frozen validation; never evaluate partial trajectory.

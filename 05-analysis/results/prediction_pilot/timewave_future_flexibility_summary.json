@@ -1,0 +1,194 @@
+{
+ "tier": "Tier0 exploratory predictive pilot; model-derived temporal residuals predict raw future flexibility; repeated residues/windows; not external validation/mechanism",
+ "n_transition_rows": 1572,
+ "n_transitions": 4,
+ "proteins": [
+  "3dau_A",
+  "7rsa_A",
+  "2pu9_A"
+ ],
+ "windows": [
+  1,
+  5,
+  9,
+  13,
+  17
+ ],
+ "raw_target_definition": "Per residue mean over R1-R3 of raw all-atom-aligned CA RMSF or N/CA/C RMSF about window mean over 20 frames in the next non-overlapping 20ns window.",
+ "features": [
+  "E",
+  "A",
+  "C_shared",
+  "D_discord"
+ ],
+ "models": {
+  "future_ca_rmsf_A": {
+   "baseline_R2": 0.855431546892458,
+   "baseline_LOPO_R2": 0.8444568655367622,
+   "baseline_coef": 0.8917034642104854,
+   "E": {
+    "baseline_R2": 0.855431546892458,
+    "plus_R2": 0.8556413939270604,
+    "delta_R2": 0.00020984703460236176,
+    "coef": 0.0059695928096496695,
+    "ci95": [
+     -0.003400133333624081,
+     0.01533931895292342
+    ],
+    "p_HC3": 0.21176662531218526,
+    "baseline_LOPO_R2": 0.8444568655367622,
+    "plus_LOPO_R2": 0.842039706659128,
+    "delta_LOPO": -0.0024171588776342734
+   },
+   "A": {
+    "baseline_R2": 0.855431546892458,
+    "plus_R2": 0.8562862800288621,
+    "delta_R2": 0.0008547331364040511,
+    "coef": -0.012052853896474423,
+    "ci95": [
+     -0.02323194898178204,
+     -0.0008737588111668061
+    ],
+    "p_HC3": 0.03458751208354934,
+    "baseline_LOPO_R2": 0.8444568655367622,
+    "plus_LOPO_R2": 0.8442269658113359,
+    "delta_LOPO": -0.000229899725426308
+   },
+   "C_shared": {
+    "baseline_R2": 0.855431546892458,
+    "plus_R2": 0.8555175089523692,
+    "delta_R2": 8.596205991118211e-05,
+    "coef": -0.004807350386593239,
+    "ci95": [
+     -0.017642367215252884,
+     0.008027666442066404
+    ],
+    "p_HC3": 0.46288552561821605,
+    "baseline_LOPO_R2": 0.8444568655367622,
+    "plus_LOPO_R2": 0.8419875368384488,
+    "delta_LOPO": -0.0024693286983134
+   },
+   "D_discord": {
+    "baseline_R2": 0.855431546892458,
+    "plus_R2": 0.8567297324306148,
+    "delta_R2": 0.0012981855381567486,
+    "coef": 0.012239173784321117,
+    "ci95": [
+     0.003594654066702282,
+     0.020883693501939953
+    ],
+    "p_HC3": 0.0055205682039938895,
+    "baseline_LOPO_R2": 0.8444568655367622,
+    "plus_LOPO_R2": 0.8453633305657915,
+    "delta_LOPO": 0.0009064650290292464
+   }
+  },
+  "future_bb_rmsf_A": {
+   "baseline_R2": 0.8643706687222282,
+   "baseline_LOPO_R2": 0.853661297012442,
+   "baseline_coef": 0.8969403237053997,
+   "E": {
+    "baseline_R2": 0.8643706687222282,
+    "plus_R2": 0.8645650849836326,
+    "delta_R2": 0.00019441626140437318,
+    "coef": 0.0055902691449014694,
+    "ci95": [
+     -0.003115343801539725,
+     0.014295882091342664
+    ],
+    "p_HC3": 0.2081814169202325,
+    "baseline_LOPO_R2": 0.853661297012442,
+    "plus_LOPO_R2": 0.851259907244309,
+    "delta_LOPO": -0.0024013897681329777
+   },
+   "A": {
+    "baseline_R2": 0.8643706687222282,
+    "plus_R2": 0.865172278575137,
+    "delta_R2": 0.0008016098529087801,
+    "coef": -0.011356193675565727,
+    "ci95": [
+     -0.021953150425939007,
+     -0.0007592369251924469
+    ],
+    "p_HC3": 0.035694642384490945,
+    "baseline_LOPO_R2": 0.853661297012442,
+    "plus_LOPO_R2": 0.8535156856261079,
+    "delta_LOPO": -0.00014561138633406578
+   },
+   "C_shared": {
+    "baseline_R2": 0.8643706687222282,
+    "plus_R2": 0.8644522538602654,
+    "delta_R2": 8.158513803713241e-05,
+    "coef": -0.0045565207737504,
+    "ci95": [
+     -0.016541103745550463,
+     0.007428062198049663
+    ],
+    "p_HC3": 0.4561656820728369,
+    "baseline_LOPO_R2": 0.853661297012442,
+    "plus_LOPO_R2": 0.8513504698945069,
+    "delta_LOPO": -0.002310827117935066
+   },
+   "D_discord": {
+    "baseline_R2": 0.8643706687222282,
+    "plus_R2": 0.8655832539941869,
+    "delta_R2": 0.001212585271958666,
+    "coef": 0.011508368882513696,
+    "ci95": [
+     0.0032896833620776438,
+     0.019727054402949747
+    ],
+    "p_HC3": 0.006060751030293609,
+    "baseline_LOPO_R2": 0.853661297012442,
+    "plus_LOPO_R2": 0.8544231898751237,
+    "delta_LOPO": 0.0007618928626816901
+   }
+  }
+ },
+ "per_transition_spearman": {
+  "W1->W5": {
+   "n": 393,
+   "E__future_ca_rmsf_A": -0.029113679803691932,
+   "A__future_ca_rmsf_A": 0.012582608895071184,
+   "C_shared__future_ca_rmsf_A": -0.005260793820376216,
+   "D_discord__future_ca_rmsf_A": -0.009335981457332809,
+   "E__delta_ca_rmsf_A": -0.06595445943712472,
+   "A__delta_ca_rmsf_A": -0.04291154986425927,
+   "C_shared__delta_ca_rmsf_A": -0.07050768538515496,
+   "D_discord__delta_ca_rmsf_A": 0.013063217304591463
+  },
+  "W5->W9": {
+   "n": 393,
+   "E__future_ca_rmsf_A": -0.0003989583588695679,
+   "A__future_ca_rmsf_A": 0.09827502900257248,
+   "C_shared__future_ca_rmsf_A": 0.06648824911450224,
+   "D_discord__future_ca_rmsf_A": -0.045428071643273504,
+   "E__delta_ca_rmsf_A": 0.1238658946354533,
+   "A__delta_ca_rmsf_A": 0.08977314334111218,
+   "C_shared__delta_ca_rmsf_A": 0.13669147668367151,
+   "D_discord__delta_ca_rmsf_A": 0.05054296295183319
+  },
+  "W9->W13": {
+   "n": 393,
+   "E__future_ca_rmsf_A": -0.053459233889239045,
+   "A__future_ca_rmsf_A": 0.038159240136555264,
+   "C_shared__future_ca_rmsf_A": -0.015634106550746003,
+   "D_discord__future_ca_rmsf_A": -0.026307725399610772,
+   "E__delta_ca_rmsf_A": 0.028025935061124854,
+   "A__delta_ca_rmsf_A": -0.06967260108987991,
+   "C_shared__delta_ca_rmsf_A": -0.03694813066854982,
+   "D_discord__delta_ca_rmsf_A": 0.08543600336247957
+  },
+  "W13->W17": {
+   "n": 393,
+   "E__future_ca_rmsf_A": -0.06832092700683173,
+   "A__future_ca_rmsf_A": 0.02095954823204905,
+   "C_shared__future_ca_rmsf_A": -0.04338919277557189,
+   "D_discord__future_ca_rmsf_A": -0.05593443639322665,
+   "E__delta_ca_rmsf_A": -0.046078108850391014,
+   "A__delta_ca_rmsf_A": -0.1064277766750518,
+   "C_shared__delta_ca_rmsf_A": -0.09577827721160928,
+   "D_discord__delta_ca_rmsf_A": 0.04429070423069837
+  }
+ }
+}
