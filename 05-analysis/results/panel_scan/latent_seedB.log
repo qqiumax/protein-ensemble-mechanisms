@@ -1,0 +1,8 @@
+3dau_A R 1 encoded
+3dau_A R 2 encoded
+3dau_A R 3 encoded
+3dau_A {"n": 159, "BW_z_median": 1.4759805938338473, "BW_z_q90": 2.4276347691259486, "top10": [{"resid": 142, "resname": "ASP", "BW_z": 3.5366466818378015}, {"resid": 122, "resname": "ASP", "BW_z": 3.2560443755000468}, {"resid": 120, "resname": "GLU", "BW_z": 3.067552241469748}, {"resid": 145, "resname": "ALA", "BW_z": 2.907405580462366}, {"resid": 148, "resname": "SER", "BW_z": 2.881694688570598}, {"resid": 147, "resname": "ASN", "BW_z": 2.8581486462492816}, {"resid": 144, "resname": "ASP", "BW_z": 2.8107920161230955}, {"resid": 131, "resname": "ASP", "BW_z": 2.686840229404535}, {"resid": 89, "resname": "PRO", "BW_z": 2.6430657144027374}, {"resid": 86, "resname": "GLY", "BW_z": 2.6140453275396207}]}
+7rsa_A R 1 encoded
+7rsa_A R 2 encoded
+7rsa_A R 3 encoded
+7rsa_A {"n": 124, "BW_z_median": 2.9654416128451513, "BW_z_q90": 5.993640701916706, "top10": [{"resid": 118, "resname": "VAL", "BW_z": 11.692900243429689}, {"resid": 32, "resname": "SER", "BW_z": 11.416717062634989}, {"resid": 24, "resname": "ASN", "BW_z": 9.547475303850156}, {"resid": 88, "resname": "GLY", "BW_z": 8.161400813256611}, {"resid": 101, "resname": "GLN", "BW_z": 7.688309060159057}, {"resid": 15, "resname": "SER", "BW_z": 7.427174276479978}, {"resid": 89, "resname": "SER", "BW_z": 6.797978427936856}, {"resid": 4, "resname": "ALA", "BW_z": 6.714129748917983}, {"resid": 16, "resname": "SER", "BW_z": 6.695477991988331}, {"resid": 14, "resname": "ASP", "BW_z": 6.400297680740251}]}

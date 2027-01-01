@@ -54,6 +54,8 @@ In the two pilots, strict L0 rDET had higher matched-P `BW_z` than other residue
 
 The direction persisted in the two inherited proteins (`1utg_A` p≈0.0018; `4xo1_A` p≈0.0595). `BW_z` correlated only weakly-to-moderately with raw geometry and SLAE dispersion/residuals; it is not identical to any one conventional descriptor.
 
+Continuous `BW_z` residue rankings were also stable to an independent split-seed set in both new enzymes: Spearman 0.979 (`3dau_A`, top-10% overlap 10/10) and 0.985 (`7rsa_A`, overlap 9/10). This is good measurement reliability but does not by itself establish functional meaning.
+
 ### 4.3 A substantial residual beyond conventional flexibility and chemistry
 
 Across four proteins and 365 residues, variance in `log(BW_z)` decomposed as:
