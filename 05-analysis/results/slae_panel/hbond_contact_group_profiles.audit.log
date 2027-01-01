@@ -1,0 +1,19 @@
+3dau_A R1: frames100 L159 Ndonors149 O159 scpolar_res79 scpolar_atoms137 pairs12246 (1798817346)
+3dau_A R2: frames100 L159 Ndonors149 O159 scpolar_res79 scpolar_atoms137 pairs12246 (1798817351)
+3dau_A R3: frames100 L159 Ndonors149 O159 scpolar_res79 scpolar_atoms137 pairs12246 (1798817356)
+7rsa_A R1: frames100 L124 Ndonors120 O124 scpolar_res76 scpolar_atoms115 pairs7381 (1798817359)
+7rsa_A R2: frames100 L124 Ndonors120 O124 scpolar_res76 scpolar_atoms115 pairs7381 (1798817362)
+7rsa_A R3: frames100 L124 Ndonors120 O124 scpolar_res76 scpolar_atoms115 pairs7381 (1798817365)
+2pu9_A R1: frames100 L110 Ndonors104 O110 scpolar_res57 scpolar_atoms96 pairs5778 (1798817368)
+2pu9_A R2: frames100 L110 Ndonors104 O110 scpolar_res57 scpolar_atoms96 pairs5778 (1798817371)
+2pu9_A R3: frames100 L110 Ndonors104 O110 scpolar_res57 scpolar_atoms96 pairs5778 (1798817373)
+wrote 393 rows wall 31.5
+{
+ "3dau_A": {
+  "ILE14:N->THR123:O": 0.9633333333333333,
+  "ARG158:N->GLN108:O": 0.9500000000000001,
+  "GLY121:N->VAL119:O": 0.36999999999999994
+ },
+ "7rsa_A": {},
+ "2pu9_A": {}
+}

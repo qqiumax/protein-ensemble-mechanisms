@@ -328,38 +328,6 @@
     "note": "clean rerun 2027-01-01 goal round1"
   },
   {
-    "path": "05-analysis/research_directions_shortlist.md",
-    "sha256": "7d98495cb581d6f3cde6d02a0b609d1e43e378e553d2a869b31eab6333974560",
-    "bytes": 18030,
-    "source": "dual-core research directions shortlist; refreshed with round2 matched-control evidence weakening raw signatures",
-    "added": "2027-01-01T23:25:06",
-    "note": "round2 2027-01-01: ENS-only raw quiet-sidechain not robust; SLAE-only charged enrichment nominal; chi2/chi3 torsion excess not established beyond conventional covariates"
-  },
-  {
-    "path": "05-analysis/research_directions_agree_disagree.md",
-    "sha256": "fa83b9d0c3dfc17548881689bbb120e3981e715bf3e6fd29e9c35d2c25772e1f",
-    "bytes": 10480,
-    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical incl torsion audit and matched-control reanalysis",
-    "added": "2027-01-01T23:25:06",
-    "note": "round2: matched-control/permutation/OLS results added; interpretations weakened"
-  },
-  {
-    "path": "CONCISE_REPORT.md",
-    "sha256": "01bef98e738924e57ef372a17edf6f0d7ec12109e094a74f3497c9f949999383",
-    "bytes": 9897,
-    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version incl matched-control reanalysis",
-    "added": "2027-01-01T23:25:06",
-    "note": "round2: matched-control results and revised verdicts; MD progress snapshot updated"
-  },
-  {
-    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
-    "sha256": "fe7d5f3c07a40778824e552716718f997825d08d2577c52332a41c7525c62908",
-    "bytes": 27973,
-    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected canonical incl torsion audit and matched-control section8",
-    "added": "2027-01-01T23:25:07",
-    "note": "round2: section8 matched-control/permutation/OLS reanalysis appended; earlier torsion statements cross-referenced"
-  },
-  {
     "path": "05-analysis/scripts/matched_control_reanalysis.py",
     "sha256": "885fa2dcc1d27efda329049158cdead43d436ad97e6323d0550a0dfa711acc41",
     "bytes": 22355,
@@ -390,5 +358,101 @@
     "source": "run log for matched_control_reanalysis.py",
     "added": "2027-01-01T23:25:07",
     "note": "exit0 deterministic_json=True"
+  },
+  {
+    "path": "05-analysis/research_directions_shortlist.md",
+    "sha256": "e2fd2589558bf3ca4a7c9418a6be8064345664eb278450df6c3133b8e9047334",
+    "bytes": 20298,
+    "source": "dual-core research directions shortlist; refreshed with round3 systematic raw contact profile evidence",
+    "added": "2027-01-01T23:34:24",
+    "note": "round3 2027-01-01: ENS-only backbone H-bond proxy adjusted/matched positive new exploratory lead; SLAE-only polar/packing not supported beyond conventional"
+  },
+  {
+    "path": "05-analysis/research_directions_agree_disagree.md",
+    "sha256": "70fa62cf60309266d264a3b604e570c77eb6aa6d9bc49e8bef95a002a3009323",
+    "bytes": 13732,
+    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical incl torsion audit, matched-control and raw contact profile reanalyses",
+    "added": "2027-01-01T23:34:24",
+    "note": "round3: backbone H-bond proxy ENS-only lead added; SLAE polar/packing negative results added"
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "bcdd17bfca4b9392dd704c9ae0ca43e437de9bd06f6b2d74c27cb8c7d23b29c2",
+    "bytes": 11951,
+    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version incl matched-control and contact profile audits",
+    "added": "2027-01-01T23:34:25",
+    "note": "round3: systematic raw contact profile findings added; MD progress snapshot updated"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
+    "sha256": "0d295f2de6dc8bd854fe5e2df86ad0940f589e61deb9a88d631085e4115f1244",
+    "bytes": 32682,
+    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected canonical incl matched-control section8 and contact profile section9",
+    "added": "2027-01-01T23:34:25",
+    "note": "round3: section9 systematic raw backbone/polar/packing profiles appended; reproducibility updated"
+  },
+  {
+    "path": "05-analysis/scripts/audit_hbond_contact_profiles.py",
+    "sha256": "b9352b957e837d82072b31d72b31368ed3a1641bfd7e7fe0ca58de5f4ecdcdf4",
+    "bytes": 11369,
+    "source": "round3 systematic raw heavy-atom distance-proxy H-bond/polar/packing contact profile extraction from ATLAS P100 R1-R3",
+    "added": "2027-01-01T23:34:25",
+    "note": "Tier0 exploratory; positive QC against earlier DHFR pair occupancies"
+  },
+  {
+    "path": "05-analysis/scripts/summarize_hbond_contact_profiles.py",
+    "sha256": "20818c7283a3ec078d42ba7e28ebbf3c174f850bc27ce239414a8fedbdb031de",
+    "bytes": 21303,
+    "source": "round3 group summary/permutation/OLS HC3/matched-control analysis for contact profiles",
+    "added": "2027-01-01T23:34:25",
+    "note": "deterministic seed20271101 B20000; Tier0 exploratory"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_profiles.csv",
+    "sha256": "86f6afb1ec88e0148c7ddfe819b90f6b9bf55baa939383af11e93a27c7b0ad2c",
+    "bytes": 68307,
+    "source": "per-residue corrected raw backbone N-O proxy, side-chain polar partner and side-chain heavy packing contact metrics P100 R1-R3 mean",
+    "added": "2027-01-01T23:34:26",
+    "note": "393 rows; heavy-atom distance-only proxies; missingness structural (181 no sidechain N/O; 16 Gly no sidechain heavy)"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_profiles.provenance.json",
+    "sha256": "57644ce4ae2ec35b38b982794473699d9f74e5726584b4f1f98661cb9ed9d1a4",
+    "bytes": 981,
+    "source": "provenance and positive QC for systematic raw contact profiles",
+    "added": "2027-01-01T23:34:26",
+    "note": "definitions/cutoffs/mdtraj version/QC pair occupancies"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_profiles.audit.log",
+    "sha256": "83df883ffff77200b6329ccd40f7a337373c6928b5e71048a8c4f77c5c4316e0",
+    "bytes": 1089,
+    "source": "run log for audit_hbond_contact_profiles.py",
+    "added": "2027-01-01T23:34:26",
+    "note": "exit0, 393 rows, wall31.5s"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_summary.md",
+    "sha256": "98166f2340fd990cd111946a46af714525d70a1653db63bb6af4013545d7815e",
+    "bytes": 13187,
+    "source": "Tier0 descriptive summary systematic raw contact profiles by corrected group",
+    "added": "2027-01-01T23:34:27",
+    "note": "group means, permutation, OLS HC3 adjusted, matched controls, correlations, limitations"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_summary.json",
+    "sha256": "5587e055485a7d409b913c56415b2b0123172aed7c3c8415f63dd968effa16ee",
+    "bytes": 46931,
+    "source": "machine-readable summary systematic raw contact profiles",
+    "added": "2027-01-01T23:34:27",
+    "note": "seed20271101 B20000 deterministic"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/hbond_contact_group_summary.log",
+    "sha256": "754e43f7f028f78b566d33c63373a79566663dbdb45186f486e5273761545332",
+    "bytes": 44,
+    "source": "run log for summarize_hbond_contact_profiles.py",
+    "added": "2027-01-01T23:34:27",
+    "note": "exit0 deterministic_json True"
   }
 ]

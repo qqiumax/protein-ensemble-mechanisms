@@ -273,5 +273,10 @@
     "at": "2027-01-01T23:25:08",
     "stage": "S4",
     "msg": "Goal round2 done: matched_control_reanalysis.py outputs md/json/log deterministic. ENS-only raw quiet sidechain not robust (matched+.028 CI[-.093,.160], adj-.068 CI[-.161,.026] p.156). SLAE-only sidechain estimator-dependent (matched+.311 CI[.068,.602], all-type+.204 CI[-.074,.557], adj+.122 CI[-.026,.270] p.105); charged9/19 vs77/336 OR3.03 p.0249 perm.0262 uncorrected. Torsion sequential OLS chi2 amplitude+.120->+.102->+.092->+.043 CI[-.035,.121] p.28 after sidechain RMSF; chi3 null after type; matched chi2 positive but incomplete mobility balance (~.23A). Verdict weak longer-torsion not established beyond conventional; next Hbond/contact profiles. Docs/manifest updated; commit/push."
+  },
+  {
+    "at": "2027-01-01T23:34:28",
+    "stage": "S4",
+    "msg": "Goal round3 done: audit_hbond_contact_profiles.py + summarize_hbond_contact_profiles.py outputs csv/prov/summary deterministic. ENS-only BB degree raw1.994 vs other1.729; adj OLS +.429 [+.024,+.834] p=.038 n377, +.428 p=.037 n393; matched +.877 [+.327,+1.394] 13/18 positive per-protein all positive; all-type +.508 [+.042,+.949]. Tier0 new ENS-only candidate. Both-high donor occupancy adj-.223[-.384,-.062]. SLAE no BB excess. SLAE polar count raw.648 vs other.838; adj-.054[-.341,+.232]; matched-.349[-.719,+.042]; no enhanced network. Packing raw SLAE deficits perm p.043/.026 but adj collapses+.010/-.087 -> conventional RSA/mobility. Docs section9/reports/state/manifest updated, check0; commit/push."
   }
 ]

@@ -126,5 +126,13 @@
     "stage": "",
     "decision": "matched-control重分析完成：ENS-only原始quiet-sidechain签名控制后不稳健；SLAE-only带电残基富集为名义线索；chi2/chi3较长扭转幅度/占据差异在校正常规侧链迁移率/暴露/残基类型后不成立，仅保留prospective候选，Tier0",
     "why": "按round2 rank1执行；置换/OLS HC3/最近邻匹配均显示raw组签名单薄或估计器依赖；修正后canonical数据"
+  },
+  {
+    "at": "2027-01-01T23:34:27",
+    "date": "2027-01-01",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round3 raw H-bond/contact systematic profiles: ENS-only backbone N-O proxy degree adjusted/matched higher (exploratory new lead, Tier0 not mechanism); SLAE-only no enhanced side-chain polar network; packing raw deficit explained by RSA/mobility not group-specific",
+    "why": "rank1 ready task executed on corrected canonical data; heavy-atom distance-only proxies P100 R1-R3 positive QC; many metrics small n no multiplicity correction so only hypothesis-generating"
   }
 ]

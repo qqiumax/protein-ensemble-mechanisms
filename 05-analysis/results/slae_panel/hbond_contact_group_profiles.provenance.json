@@ -1,0 +1,29 @@
+{
+ "script": "05-analysis/scripts/audit_hbond_contact_profiles.py",
+ "ran_at_local": "2027-01-01T23:29:33+0800",
+ "mdtraj_version": "1.11.2",
+ "numpy_version": "2.5.4",
+ "frames": "P100 per replica at nearest saved times 1..100 ns",
+ "cutoffs_nm": {
+  "backbone_N_O": 0.35,
+  "sidechain_polar_N_O_proximity": 0.35,
+  "sidechain_heavy_packing": 0.45
+ },
+ "definitions": "see module docstring; heavy-atom geometric proxies only, angle/protonation/direction not modelled",
+ "qc_backbone_pair_occupancy_P100_mean_R1_R3": {
+  "3dau_A": {
+   "ILE14:N->THR123:O": 0.9633333333333333,
+   "ARG158:N->GLN108:O": 0.9500000000000001,
+   "GLY121:N->VAL119:O": 0.36999999999999994
+  },
+  "7rsa_A": {},
+  "2pu9_A": {}
+ },
+ "reference_all_saved_frame_distance_proxy_occupancy_from_dhfr_top_hbond_distance_lifetimes_all_reps_csv": {
+  "ILE14:N->THR123:O": 0.9677,
+  "ARG158:N->GLN108:O": 0.9414,
+  "GLY121:N->VAL119:O": 0.3924
+ },
+ "n_rows": 393,
+ "wall_seconds": 31.5
+}
