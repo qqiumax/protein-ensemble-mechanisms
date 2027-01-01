@@ -193,5 +193,15 @@
     "at": "2027-01-01T22:28:52",
     "stage": "S4",
     "msg": "Corrected consensus rankings rebuilt: DHFR top Gly121(1.98),Ala143(1.70),Asp122(1.50),Glu120(1.47),Thr123,His149,Tyr111,Asp142 -- Met20-end residues no longer top as pre-fix; consensus now strongly FG/C-term. RNase top Asp14/Gln101/Asn24/Gln28/Val118/Ser15/Ser16/His48. 2pu9 Lys2/Glu77/Thr3/Cys78/His79/Ala6/Cys80/Leu4. Old consensus CSV superseded; corrected CSV saved. Downstream triage lists must use corrected."
+  },
+  {
+    "at": "2027-01-01T22:37:21",
+    "stage": "S4",
+    "msg": "DHFR corrected top raw network partners from JSON: Gly121 N->Val119 O + contacts Val13/15/16/119/123; Ala143 H-bonds Asp142/His149/Ser150 + contacts141/147-151; Thr123 N-term12-16 H-bonds and OG1->Asp122, contacts to121/124/125; Arg158 strong hub H-bonds104-108,129,132,159; Glu120 no persistentHB but contacts16/118/122; Asp122 self/Thr123/Gly15; His149 Ser148/Ala143 H-bonds contacts22-24,115-117,143/147/151. Hypothesis-generating Tier0."
+  },
+  {
+    "at": "2027-01-01T22:40:13",
+    "stage": "S4",
+    "msg": "User asked to actually fix endless wait loop. Created .dsh/continuation_state.json and05-analysis/NEXT_ACTIONS.md; updated goal objective to require reading these first and executing ready tasks before waiting. Goal runtime reports paused/disarmed; resume attempt rejected as user must resume."
   }
 ]

@@ -1,0 +1,26 @@
+# NEXT ACTIONS — automatic continuation entry point
+
+## Protocol
+
+Read this file before acting on every goal round. Order: unfinished promises -> ready_now -> blocked_on. MD running is not a reason to skip ready CPU analyses. Before waiting, reconcile the previous round. Never cite superseded values as current.
+
+## Ready now (no new MD needed)
+
+- [ ] Finish replacing stale pre-correction numeric sentences in long report/concise report/shortlist with corrected values; retain correction notice until complete.
+- [ ] Rebuild detailed `ensembits_token_nuisance_check.json` using corrected chi1 residuals; corrected partials already reliable in `cross_model_partial_token_controls_corrected.json`.
+- [ ] H-bond lifetimes/transient occupancy and mutagenesis priority from `dhfr_top_raw_hbond_contact.json` partners.
+- [ ] Update downstream/novelty memos to corrected consensus; do not reuse old triage list.
+
+## Blocked
+
+- [ ] DHFR independent MD seed20271101: check `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns/state.csv` / `done.json`; only completed all100 ns enters frozen validation. At last check ~61 ns, ~200 ns/day.
+- [ ] Second condition 1RX7+CHARMM36 prepared/built, not launched; adequate frozen Holm power requires >=6 cohorts (18 trajectories) per condition all positive.
+- [ ] NMR/HDX coverage check.
+
+## Reliable corrected core
+
+- Full residual SLAE×ENSEMBITS Spearman: DHFR +0.274, RNase +0.390, 2pu9 +0.374.
+- Token-adjusted partial: +0.274/+0.220/+0.248; bootstrap CIs exclude zero.
+- Window overall: +0.195/+0.286/+0.234; 51/51 windows positive.
+- Corrected DHFR consensus top: Gly121, Ala143, Asp122, Glu120, Thr123, His149, Tyr111, Asp142; token-adjusted top Ala143/Gly121/Thr123/Arg158/Pro25/Tyr111.
+- Raw H-bond/contact partners for top residues are saved and logged; Tier1 applies only to continuous residual candidate, not mechanism/DHFR timing/2pu9 function.
