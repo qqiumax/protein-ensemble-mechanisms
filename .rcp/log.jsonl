@@ -113,5 +113,10 @@
     "at": "2027-01-01T16:49:58",
     "stage": "S4",
     "msg": "CPU/network partial pretraining audit: parsed BioEmu-CATH Zenodo ZIP central dirs by HTTP range only. MSR_cath2 45154 files/1043 domains; ONE_cath1 1449 files/50 domains. None of target PDB IDs2qev,3mx7,1utg,4xo1,3dau,7rsa,2pu9,1huf or alternative1RX2/3-9/1RA2 present exact. Homolog CATH H mapping, MISATO, SLAE CATH training still unaudited; fold familiarity risk remains."
+  },
+  {
+    "at": "2027-01-01T16:51:07",
+    "stage": "S4",
+    "msg": "Completed exact-ID audit of MISATO record7711953 split lists train13765+val1595+test1612=16972 unique PDB IDs. Zero hits for targets2QEV,3MX7,1UTG,4XO1,3DAU,7RSA,2PU9,1HUF or alternatives1RX2/1RX7/1RX9. Thus exact-ID overlap with both ENSEMBITS corpora BioEmu-CATH+MISATO absent; homolog mapping and SLAE CATH training remain unaudited."
   }
 ]

@@ -1,0 +1,75 @@
+{
+  "source": "MISATO Zenodo record7711953 train/val/test_MD.txt PDB ID lists only; no trajectory payload downloaded",
+  "splits": {
+    "train": {
+      "entries": 13765,
+      "unique": 13765
+    },
+    "val": {
+      "entries": 1595,
+      "unique": 1595
+    },
+    "test": {
+      "entries": 1612,
+      "unique": 1612
+    }
+  },
+  "all_unique": 16972,
+  "target_hits": {
+    "2QEV": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "3MX7": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "1UTG": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "4XO1": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "3DAU": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "7RSA": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "2PU9": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "1HUF": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "1RX2": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "1RX7": {
+      "train": false,
+      "val": false,
+      "test": false
+    },
+    "1RX9": {
+      "train": false,
+      "val": false,
+      "test": false
+    }
+  }
+}

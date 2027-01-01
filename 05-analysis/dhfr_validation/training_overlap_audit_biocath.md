@@ -23,6 +23,19 @@ Full parsed domain lists and exact hit results are in `biocath_directory_overlap
 ## What remains unresolved
 
 - Absence of exact PDB IDs is **not** absence of homologous folds. BioEmu-CATH contains ~1,093 CATH domains; our targets could be represented by homologous CATH domains with different PDB IDs. CATH H-superfamily mapping is still required.
-- BioEmu-CATH is only one ENSEMBITS training corpus. **MISATO** (PDBbind-derived MD, ~16,972 complexes) was not audited; E. coli DHFR inhibitor complexes could plausibly occur there under other IDs.
+- BioEmu-CATH is only one ENSEMBITS training corpus. **MISATO** (PDBbind-derived MD, 16,972 complexes) was audited for exact PDB IDs below; no target ID appears, but homologous complexes under other IDs are not excluded.
 - **SLAE** training used a sequence-augmented CATH set (~337,936 ESMFold/ProteinMPNN structures), not audited.
 - This audit does not remove homology/fold-familiarity risk and does not validate any candidate signal. It does establish that direct exact-ID overlap of the eight project targets with the BioEmu-CATH archive is absent.
+
+## MISATO split-list ID audit
+
+The public MISATO Zenodo record 7711953 distributes `train_MD.txt`, `val_MD.txt`, `test_MD.txt` (small PDB-ID lists; trajectory payloads were not downloaded). The downloaded lists contain:
+
+| Split | Entries | Unique PDB IDs |
+|---|---:|---:|
+| train | 13,765 | 13,765 |
+| val | 1,595 | 1,595 |
+| test | 1,612 | 1,612 |
+| union | 16,972 | 16,972 |
+
+Searching all 16,972 IDs found **zero hits** for any project target (`2QEV, 3MX7, 1UTG, 4XO1, 3DAU, 7RSA, 2PU9, 1HUF`) or alternative E. coli DHFR crystal IDs checked (`1RX2, 1RX7, 1RX9`). Thus direct same-PDB-ID overlap with both ENSEMBITS training corpora is not present for these targets. This is a cleaner exact-ID result, but still **not** a homology/fold audit: the models were trained on many other structures, and SLAE's 337,936-structure augmented CATH training set remains unaudited. Exact trajectory/token split provenance is recorded in `misato_audit/misato_id_overlap_audit.json`; source lists and SHA-256 prefixes are in the same folder.
