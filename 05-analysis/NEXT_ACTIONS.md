@@ -57,7 +57,7 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 
 **User preference:** 当前更希望先看老数据里的 nuances 有什么意义，而不是不停开新试验；这是优先级，不是禁止未来探索。 (Partial read-only scouting before pause: Start2Fold has 57 entries; exact UniProt overlap only discovery DHFR P0ABQ4 STF0011 and RNase A P61823 STF0046, 0/21 held-out panel; Zenodo S2 benchmark record14192555 is a single 3.17 GB zip not downloaded. Do not continue downloads without user reauthorization.)
 
-**Working style:** 以已修正结果和可靠统计为依据；每个 nuance 说清观察、可能意义、替代解释、证据强度与如何区分；结论与证据相称。有判别力的后续分析可做，不为凑阳性而钓鱼。
+**Working style:** 以已修正结果和可靠统计为依据；**每批分析跑完先看结果有没有 interesting 的地方——意外、矛盾、削弱/支持什么、意味着什么——写清解读后再决定下一步，不急着跳去下一个研究**；每个 nuance 说清观察、可能意义、替代解释、证据强度与如何区分；结论与证据相称。有判别力的后续分析可做，不为凑阳性而钓鱼。
 
 **当前可继续的方向（示例，不封闭）：**
 - [x] **P1 rank 1 — DONE goal round8: wrote `05-analysis/nuance_interpretation.md`** consolidated old-data nuance map `05-analysis/nuance_interpretation.md` (and JSON/table if useful): for each nuance below state observation with numbers, what it could mean physically/representationally, alternative artefacts, evidence tier, and decisive test using existing data or frozen MD. No new data.
