@@ -22,6 +22,8 @@ __pycache__/
 *.h5
 *.hdf5
 04-data/external/
+05-analysis/dhfr_validation/new_md/
+05-analysis/dhfr_validation/t4_homolog_320K/
 05-analysis/pilot_2027-01-01/descriptors/
 
 # Machine-local environment snapshot (recreate with rcp probe)

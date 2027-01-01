@@ -158,5 +158,13 @@
     "source": "mdCATH public domain list via hf-mirror.com; sha256 295c6da1c9f8846a1ea3993eca12a3232d16a2b3a4b0d8791c7c45392186709b",
     "added": "2027-01-01T14:58:57",
     "note": ""
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
+    "sha256": "0743042f96558fffd1efef0e65d29d2c9b74deb867676964be6e014fc4f9c824",
+    "bytes": 7012,
+    "source": "OpenMM CUDA independent E.coli DHFR MD runner; benchmark 224.9 ns/day",
+    "added": "2027-01-01T15:13:14",
+    "note": ""
   }
 ]

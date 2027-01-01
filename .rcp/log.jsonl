@@ -83,5 +83,10 @@
     "at": "2027-01-01T14:58:57",
     "stage": "S4",
     "msg": "DHFR validation data search: mdCATH 5398-domain list acquired; no exact E.coli 3dau domain. Only DHFR-like entry 1juvA00 is T4 phage DHFR homolog (file 908927984 B), not direct same-protein validation. No mdCATH trajectories downloaded/analyzed. Primary frozen test still requires independent E.coli DHFR trajectories."
+  },
+  {
+    "at": "2027-01-01T15:13:14",
+    "stage": "S4",
+    "msg": "CUDA actual: OpenMM enumerates CUDA. E.coli DHFR 3dau new explicit-solvent amber14/TIP3P benchmark seed20271101 23860 atoms 20ps equil+100ps prod 57.8s total production38.4s=224.9ns/day. Started six new 100ns CUDA trajectories seeds20271101-06 under 05-analysis/dhfr_validation/new_md (local ignored). All running; not complete, not analyzed, not confirmation."
   }
 ]

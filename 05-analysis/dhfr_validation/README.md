@@ -19,5 +19,13 @@ The primary confirmatory test still requires genuinely new **E. coli DHFR** traj
 
 ## Other background
 
-- No new E. coli DHFR validation trajectories have been generated or acquired at the time of this note.
+- At the time of the initial data search, no new E. coli DHFR validation trajectories had been generated or acquired; see the CUDA update below for newly started trajectories.
 - The fourth ATLAS panel archive (`1huf_A`) remains a background data acquisition only; it is not used to validate the DHFR timing prediction.
+
+## Update: genuinely new E. coli DHFR CUDA trajectories started 2027-01-01
+
+OpenMM 8.6.1 enumerates CUDA (PyTorch CUDA also available; RTX 3060 Laptop 6 GB). `run_e_coli_dhfr_cuda.py` rebuilds explicit solvent around the protein-only `3dau_A` coordinates: strip original hydrogens/non-protein atoms, `amber14-all.xml` + `amber14/tip3pfb.xml`, add hydrogens at pH 7, TIP3P with 0.9 nm padding and 0.15 M ionic strength, PME, HBonds constraints, 1 bar/300 K Monte Carlo barostat, LangevinMiddleIntegrator dt=2 fs, independent velocity seed. Each run starts from a fresh minimization, random solvent configuration and fresh 20 ps equilibration.
+
+**CUDA engineering benchmark (not a validation result):** seed 20271101, 23,860 atoms / 7,314 residues, 20 ps equilibration + 100 ps production completed in 57.8 s wall total; production 38.4 s = 224.9 ns/day with CUDA mixed precision. Output under ignored `new_md/ecoli_3dau_seed20271101_bench100ps`.
+
+**Running production:** six independent seeds `20271101`–`20271106`, each 100 ns production, same force-field condition (amber14/TIP3P, 300 K, 1 bar), fresh solvent/velocities but same starting coordinates. Output directories `new_md/ecoli_3dau_amber14_seed2027110N_100ns/` (local, gitignored): `equilibrated.pdb`, `production.dcd` (DCD every 100 ps starting at global step 50,000), `state.csv` every 10 ps, final `done.json` only upon completion. These are new independent integration trajectories, not ATLAS data; they will be analyzed by the frozen protocol only after completion. Even six completed replicas are one condition/cohort and cannot alone satisfy the pre-frozen requirement for independent starting structures and at least two force fields/conditions. Monitor actual progress in `state.csv`; do not count startup/partial runs as completed validation.
