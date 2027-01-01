@@ -148,5 +148,10 @@
     "at": "2027-01-01T21:21:55",
     "stage": "S4",
     "msg": "User requested recording both AGREE and DISAGREE as research directions. Added research_directions_agree_disagree.md. Raw-coordinate sidechain test: mean sidechain-heavy RMSF ENS-only1.222A(sidechain-CA.389) < other1.368(.458) < SLAE-only1.813(.965) ~ both-high1.857(.749). Raw sidechain RMSF rho with SLAE residual+.257 vs ENS+.059; within-protein partial after CA RMSF+chi1 SLAE residual rho DHFR.438,RNase.391,2pu9.219. Supports ENS-only backbone/packing with quiet sidechains vs SLAE-only backbone-silent sidechain/chemical plasticity; Tier0 exploratory, no function proof."
+  },
+  {
+    "at": "2027-01-01T21:23:20",
+    "stage": "S4",
+    "msg": "Temporal disagreement Tier0: mean|D_t|.93-.96, ~40% window-residue >1sd. Persistent ENS/SLAE dominance plentiful. DHFR Gly121 SLAE-dominant14/17 strong early;Glu120 early SLAE then ENS-dominant from window9;Asn23/Asn37/Leu24/His124 switches. Hypothesis backbone-geometry vs sidechain-chemistry temporal handoff, not mechanism; overlaps3 replicas."
   }
 ]

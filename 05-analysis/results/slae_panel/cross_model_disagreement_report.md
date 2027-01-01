@@ -102,6 +102,26 @@ Across 377 residues with sidechains, raw sidechain-heavy RMSF correlates only +0
 
 **Updated physical reading:** the ENS-selective group is not simply generic local flexibility hidden from SLAE; its raw sidechains are relatively quiet, supporting a backbone/packing-geometry origin (or ENS-specific sensitivity). The SLAE-selective group is not an artefact of angle normalization alone: those residues have elevated raw sidechain displacement while their backbone/Cα and ENSEMBITS latent are quiet. This is direct original-coordinate support that the two representations can disagree in a physically meaningful, modality-specific way. It still does not establish function or superiority; exposed sidechain motion can be functionally inert, and ENS-only geometry could include model-specific sensitivity. Raw sidechain RMSF is itself conventional and does not replace external validation.
 
+## 7. Time-resolved disagreement: persistent dominance and handoff between representations
+
+Using the existing joint SLAE×ENSEMBITS window tables (17 overlapping 20 ns windows per protein), define `D_t(w,r)=ENS_resid_z(w,r)−SLAE_resid_z(w,r)`. Positive = ENS-dominant in that window; negative = SLAE-dominant. Files: `cross_model_temporal_disagreement_per_residue.csv`, `cross_model_temporal_disagreement_summary.json`.
+
+| Protein | Protein×window observations | Mean absolute D_t | Fraction ENS-dominant | Fraction |D_t|>1 | Persistent ENS-dominant (≥12/17 windows) | Persistent SLAE-dominant | Intermittent both (≥4 windows each) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| DHFR | 2,703 | 0.961 | 48.7% | 39.7% | 55 residues | 54 | 76 |
+| RNase A | 2,108 | 0.946 | 49.1% | 39.9% | 49 | 50 | 42 |
+| `2pu9_A` | 1,870 | 0.926 | 50.5% | 39.3% | 44 | 43 | 39 |
+
+Disagreement is not confined to a few odd outliers: roughly 40% of window×residue observations differ by more than one residual-SD, and ~8–10% by more than two. Both model-dominant persistent classes are numerous, and a substantial intermittent class switches dominance during the 100 ns observation period.
+
+**Persistent examples.** DHFR ENS-dominant includes Ile5 (all17 windows ENS-dominant; meanD=+1.64), Ile94 (17/17; +1.33), Asp79 (14/17;+1.90), Ala145(+2.07). Persistent SLAE-dominant includes Asp127 (17/17; meanD=−2.22), Arg52 (17/17;−1.93), Lys106 (17/17;−1.84), Glu129 (−2.05). RNase persistent ENS-dominant includes Ser32 (17/17;+2.51), Val118 (17/17;+2.46), Pro114(+2.08), Gly88(+1.64); persistent SLAE-dominant includes Ser77(17/17;−2.15), Thr78(17/17;−1.89), Gln55(17/17;−1.88), Glu86(−1.65). `2pu9_A` persistent ENS-dominant is striking around the cofactor-free cluster: Arg75(17/17;+2.33), Glu77(+2.29), Met72(+2.26), Met81(+2.10), plus Cys50(+1.99); persistent SLAE-dominant includes Gln13(17/17;−1.84), Lys56(−1.81), Ser45(−1.72), Arg38(−1.55). These mirror the full-trajectory physical split: buried/backbone-special ENS dominance versus exposed polar/charged SLAE dominance.
+
+**Temporal handoff examples in DHFR.** Gly121 is SLAE-dominant in14/17 windows (meanD=−1.30), with very large negative D_t early (window1 −2.40 through window6 −4.24), fading around windows10–12 and briefly reversing positive only at windows12–14. Thr123 follows a similar early SLAE-dominant pattern (14/17). This complements the earlier observation that SLAE FG Gly121 plasticity is strong early while ENSEMBITS FG-core wave peaks later; Gly121 is not the ENSEMBITS peak residue itself, so this is a handoff/complementarity hypothesis, not proof that the same coordinate drives both waves.
+
+Clearer within-residue switches occur at DHFR Glu120: SLAE-dominant early (D_t≈−2.09 to−0.83 through mid), then switches to ENS-dominant from window9 onward (positive up to+2.48), with meanD+0.28 and9/8 split. Asn37 is strongly ENS-dominant in the first four windows (+4.54,+4.03,+4.57,+2.66), then fades and becomes mildly SLAE-dominant late; Asn23 is ENS-dominant early/mid then strongly SLAE-dominant late (window12 −2.61 etc); Leu24 is ENS-dominant mid-trajectory then reverses late; His124 moves from SLAE-dominant early to ENS-dominant late. Thus at least some residues show time-dependent representational handoff rather than a fixed per-residue property. These are discovery-set, three-replica, overlapping-window descriptions; statistical significance and reproducibility are not established.
+
+**Physical/computational interpretations to test:** (a) backbone geometric rearrangement can precede/follow side-chain chemical-environment reorganization around FG/Met20/C-terminal loop communication; (b) SLAE's all-atom embedding can respond to early side-chain rotamer relaxation not yet reflected in backbone latent; (c) some switches, especially near termini/cofactor-free `2pu9_A`, may be force-field/state artifacts or window estimation noise. Independent trajectories and raw sidechain/backbone state trajectories are needed to distinguish them.
+
 ## Reproducibility files
 
 - Per-residue table: `05-analysis/results/slae_panel/cross_model_disagreement_per_residue.csv`

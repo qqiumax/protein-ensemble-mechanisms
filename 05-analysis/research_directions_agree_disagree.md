@@ -56,7 +56,13 @@ Definitions: `ENS_resid_z`, `SLAE_resid_z` after same conventional adjustment; s
 
 ### B4. Temporal disagreement
 
-Already hinted in existing joint window tables: DHFR SLAE residual is high at FG Gly121 in early windows while ENSEMBITS FG-core wave peaks later; SLAE C-terminal peak is later than ENS C-terminal envelope. For each protein×window×residue, `D_t=ENS_t−SLAE_t` can be analyzed for time-dependent handoff between backbone geometry and chemical/sidechain plasticity. Current window SLAE scores come from only three replicas and are descriptive; confirm in independent trajectories before interpretation.
+**Initial temporal sweep completed.** For each protein×window×residue, `D_t=ENS_t−SLAE_t`; positive means ENS-dominant, negative SLAE-dominant. Files: `cross_model_temporal_disagreement_per_residue.csv`, `cross_model_temporal_disagreement_summary.json`.
+
+- Across proteins mean |D_t|≈0.93–0.96; roughly39–40% of observations have |D_t|>1 and8–10%>2—disagreement is pervasive, not rare outliers.
+- Persistent classes (≥12/17 windows one-side dominant): DHFR55 ENS/54 SLAE; RNase49/50; `2pu9_A`44/43. Intermittent both (≥4 windows each) counts76/42/39.
+- Persistent ENS-dominant examples: DHFR Ile5/Ile94 (17/17), Asp79; RNase Ser32/Val118 (17/17); `2pu9_A` Arg75/Glu77/Met72/Met81/Cys50 around the cofactor-free cluster. Persistent SLAE-dominant examples: DHFR Asp127/Arg52/Lys106 (17/17), Glu129; RNase Ser77/Thr78/Gln55 (17/17); `2pu9_A` Gln13/Lys56/Ser45/Arg38. This aligns with the raw mobility split.
+- **DHFR temporal handoff hypotheses:** Gly121 is SLAE-dominant14/17 windows (meanD−1.30), strongest early D_t down to−4.24, fading around windows10–12; Thr123 similar. Glu120 switches from SLAE-dominant early to ENS-dominant from window9 onward (D_t positive up to+2.48). Asn23 is ENS-dominant early/mid then SLAE-dominant late; Asn37 is strongly ENS-dominant first four windows then fades/flips toward SLAE-dominant; Leu24 is ENS-dominant mid then reverses late; His124 moves SLAE→ENS. This suggests possible time-dependent backbone-geometry vs sidechain/chemical-environment handoff around FG/Met20/C-terminal regions.
+- **Caveat:** discovery-set only, three replicas, overlapping windows; D_t is a difference of noisy standardized residuals and may partly reflect window estimation variance. Temporal handoff is a Tier0 hypothesis, not proven allosteric communication. Confirm with independent trajectories/raw per-window sidechain geometry and guard against multiple comparisons.
 
 ## Evidence guardrails for both directions
 
