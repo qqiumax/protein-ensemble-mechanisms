@@ -174,5 +174,13 @@
     "source": "sequential single-CUDA-worker queue for independent E.coli DHFR trajectories",
     "added": "2027-01-01T15:19:01",
     "note": ""
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
+    "sha256": "5bd742e94239b2deea99aef3d9e9858ef272d383cfad6860c8cf142903a1c506",
+    "bytes": 12318,
+    "source": "completion-gated frozen DHFR validation analysis runner; syntax checked; refuses partial trajectory",
+    "added": "2027-01-01T15:20:17",
+    "note": ""
   }
 ]
