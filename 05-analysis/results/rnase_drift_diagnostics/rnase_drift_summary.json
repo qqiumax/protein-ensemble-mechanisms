@@ -1,0 +1,68 @@
+{
+  "hotspot_correlations": {
+    "101": {
+      "spearman_torsion_vs_latent_resid": -0.3504901960784314
+    },
+    "118": {
+      "spearman_torsion_vs_latent_resid": -0.35294117647058826
+    },
+    "32": {
+      "spearman_torsion_vs_latent_resid": 0.0
+    },
+    "15": {
+      "spearman_torsion_vs_latent_resid": -0.31127450980392163
+    },
+    "16": {
+      "spearman_torsion_vs_latent_resid": 0.49509803921568635
+    },
+    "28": {
+      "spearman_torsion_vs_latent_resid": -0.465686274509804
+    },
+    "14": {
+      "spearman_torsion_vs_latent_resid": 0.07843137254901962
+    },
+    "121": {
+      "spearman_torsion_vs_latent_resid": 0.6740196078431374
+    },
+    "87": {
+      "spearman_torsion_vs_latent_resid": -0.6960784313725491
+    },
+    "24": {
+      "spearman_torsion_vs_latent_resid": 0.30147058823529416
+    },
+    "41": {
+      "spearman_torsion_vs_latent_resid": -0.9264705882352943
+    },
+    "48": {
+      "spearman_torsion_vs_latent_resid": 0.05147058823529412
+    },
+    "12": {
+      "spearman_torsion_vs_latent_resid": 0.40196078431372556
+    },
+    "119": {
+      "spearman_torsion_vs_latent_resid": 0.29411764705882354
+    },
+    "global_torsion_windows_trend": {
+      "spearman_window_vs_global_torsion_div": 0.8431372549019609
+    }
+  },
+  "final_rmsd_A": {
+    "R1": 2.3240043222904205,
+    "R2": 1.5626733005046844,
+    "R3": 3.3062514662742615
+  },
+  "rg_range_A": {
+    "R1_rg_mean_A": {
+      "min": 14.668722570236678,
+      "max": 15.021887987473338
+    },
+    "R2_rg_mean_A": {
+      "min": 14.757156382341885,
+      "max": 14.987432989029639
+    },
+    "R3_rg_mean_A": {
+      "min": 14.690916464465815,
+      "max": 15.15131771769842
+    }
+  }
+}
