@@ -182,5 +182,13 @@
     "source": "runner updated with optional charmm36 preset; amber14 branch running queue unaffected",
     "added": "2027-01-01T15:22:31",
     "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/cpu_2pu9_active_site_geometry.py",
+    "sha256": "9a6dde2ca77cb6414b78e72077c9262eae0ad9234c86a61f7122d3b8dfd71ea1",
+    "bytes": 4486,
+    "source": "CPU-only raw dihedral and cysteine SG geometry audit for 2pu9_A",
+    "added": "2027-01-01T16:39:27",
+    "note": ""
   }
 ]
