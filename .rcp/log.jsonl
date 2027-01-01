@@ -188,5 +188,10 @@
     "at": "2027-01-01T22:26:34",
     "stage": "S4",
     "msg": "Corrected disagreement groups after chi1 fix: pooled n393 counts both-high20,ENS-only18,SLAE-only19,other336. Raw sidechain RMSF means ENS-only1.284, other1.402, SLAE-only1.643,both1.605; per-protein2pu9 reversed SLAE-only1.342<ENS-only1.379, RNase ENS-only1.388<SLAE2.037,DHFR1.157<1.55. Residual-sidechain rho corrected SLAEres.172 vs ENSres.017. Directional raw-mobility support survives pooled but much weaker than pre-fix; must not cite old sidechain partials. Files corrected csv/json."
+  },
+  {
+    "at": "2027-01-01T22:28:52",
+    "stage": "S4",
+    "msg": "Corrected consensus rankings rebuilt: DHFR top Gly121(1.98),Ala143(1.70),Asp122(1.50),Glu120(1.47),Thr123,His149,Tyr111,Asp142 -- Met20-end residues no longer top as pre-fix; consensus now strongly FG/C-term. RNase top Asp14/Gln101/Asn24/Gln28/Val118/Ser15/Ser16/His48. 2pu9 Lys2/Glu77/Thr3/Cys78/His79/Ala6/Cys80/Leu4. Old consensus CSV superseded; corrected CSV saved. Downstream triage lists must use corrected."
   }
 ]
