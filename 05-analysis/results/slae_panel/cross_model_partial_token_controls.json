@@ -1,7 +1,7 @@
 {
   "3dau_A": {
     "base_spearman": 0.32141449725340343,
-    "partial_all9_token_metrics": 0.33918875265559495,
+    "partial_all9_token_metrics": 0.339,
     "partial_each": {
       "L0_rarity": 0.3206230506953255,
       "L0_modal": 0.3131784415188661,
@@ -12,11 +12,20 @@
       "L2_rarity": 0.3337205951262164,
       "L2_modal": 0.3155481452671015,
       "L2_entropy": 0.3256789989025446
-    }
+    },
+    "token_adjusted_inference": {
+      "partial_all9_token_metrics_pearson_on_rank_residuals": 0.339,
+      "nominal_p": 1.2219855730943077e-05,
+      "residue_bootstrap_95CI": [
+        0.198,
+        0.475
+      ]
+    },
+    "note": "p values are nominal, exploratory residue-level tests not adjusted across proteins or choices; bootstrap CIs descriptive."
   },
   "7rsa_A": {
     "base_spearman": 0.39384421715184886,
-    "partial_all9_token_metrics": 0.23449352490415026,
+    "partial_all9_token_metrics": 0.234,
     "partial_each": {
       "L0_rarity": 0.3048289268387322,
       "L0_modal": 0.2288761365807263,
@@ -27,11 +36,20 @@
       "L2_rarity": 0.38328797933780145,
       "L2_modal": 0.32034613808011053,
       "L2_entropy": 0.3396110538444885
-    }
+    },
+    "token_adjusted_inference": {
+      "partial_all9_token_metrics_pearson_on_rank_residuals": 0.234,
+      "nominal_p": 0.008756419643923574,
+      "residue_bootstrap_95CI": [
+        0.068,
+        0.393
+      ]
+    },
+    "note": "p values are nominal, exploratory residue-level tests not adjusted across proteins or choices; bootstrap CIs descriptive."
   },
   "2pu9_A": {
     "base_spearman": 0.35491287784865766,
-    "partial_all9_token_metrics": 0.21297340184458205,
+    "partial_all9_token_metrics": 0.213,
     "partial_each": {
       "L0_rarity": 0.26039961969841563,
       "L0_modal": 0.2656972319862626,
@@ -42,6 +60,15 @@
       "L2_rarity": 0.3487939525341033,
       "L2_modal": 0.2926381730677945,
       "L2_entropy": 0.30211046131655056
-    }
+    },
+    "token_adjusted_inference": {
+      "partial_all9_token_metrics_pearson_on_rank_residuals": 0.213,
+      "nominal_p": 0.025492205977202746,
+      "residue_bootstrap_95CI": [
+        0.031,
+        0.384
+      ]
+    },
+    "note": "p values are nominal, exploratory residue-level tests not adjusted across proteins or choices; bootstrap CIs descriptive."
   }
 }

@@ -44,6 +44,8 @@ We therefore computed rank-based partial Spearman correlations between SLAE angu
 
 The cross-model convergence is attenuated in RNase/2pu9 but not eliminated; DHFR is essentially unchanged. All partial correlations remain positive and moderate. Token metrics are same-encoder variables and cannot independently confirm a biological mechanism; they quantify residual coupling to quantization boundaries. Full-file token metrics are in `ensembits_token_nuisance_check.json` and partial correlations in `cross_model_partial_token_controls.json`.
 
+For the all-nine-metric partial rank correlations, residue-level nominal inference and percentile bootstrap (5,000 resamples) were: DHFR ρ=+0.339, nominal p≈1.2×10⁻⁵, 95% CI 0.198–0.475; `2pu9_A` ρ=+0.213, p≈0.0255, 95% CI 0.031–0.384; RNase A ρ=+0.234, p≈0.0088, 95% CI 0.068–0.393. All three token-adjusted intervals exclude zero. These p values are exploratory/nominal (not adjusted across proteins or analytic choices), and residue-level CIs are narrower than trajectory-level uncertainty would be.
+
 ## Where the signals converge
 
 - DHFR: SLAE residual highlights Gly121, Thr123, Ser148–150, His149, Ala143, Asn23 and others overlapping the Met20-end/FG/C-terminal ENSEMBITS regions; temporal profiles differ in detail, so the representations are complementary rather than identical.

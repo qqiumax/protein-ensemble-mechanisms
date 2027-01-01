@@ -169,6 +169,8 @@ Per-window correlations ranged +0.041–+0.373 (DHFR), +0.082–+0.440 (2pu9) an
 
 **Token-nuisance follow-up:** same-encoder token metrics are not fully independent of continuous residuals. Continuous residual-z associated weakly with token rarity/half-split instability in DHFR (|ρ|≤0.23), moderately in `2pu9_A` (L0 rarity +0.389, L0 modal half-frequency −0.306) and strongly in RNase A (L0 rarity +0.542, L0 modal half-frequency −0.563). Regressing all nine L0/L1/L2 token metrics out of both sides reduced the SLAE×ENSEMBITS partial correlation to +0.339/+0.213/+0.234 (DHFR/2pu9/RNase). The cross-model coupling therefore survives but is partly token-coupled; the Tier 1 promotion is explicitly for a candidate signal, not a pure token-independent physical quantity. Files: `ensembits_token_nuisance_check.json`, `cross_model_partial_token_controls.json`.
 
+Residue-level bootstrap for these token-adjusted partial correlations gave 95% CIs 0.198–0.475 (DHFR), 0.031–0.384 (`2pu9_A`) and 0.068–0.393 (RNase), all excluding zero; nominal exploratory p values were ≈1.2×10⁻⁵, 0.0255 and 0.0088 respectively. They are not adjusted for analytic choices and do not capture trajectory-level uncertainty.
+
 ## 5. Evidence tier and limitations
 
 - **Tier 1 candidate (measurement level) for continuous ENSEMBITS latent residuals only.** This candidate passes the pre-agreed package via independently pretrained SLAE residual plasticity with positive full-trajectory and time-window convergence in three non-homologous enzymes. The effect is moderate (full-residue Spearman ≈0.32–0.39) and correlational; both representations read the same trajectories. The DHFR temporal waves and `2pu9_A` functional interpretation remain Tier 0/open, no mechanism has reached Tier 2.
