@@ -93,6 +93,14 @@ Read this file and `.dsh/continuation_state.json` before acting on every goal ro
 - [ ] **Rank3 synthetic sensitivity probe (only if rank1/2 supportive and archived checkpoints runnable).** Controlled backbone helix perturbations vs sidechain-only rotamer/atom changes at matched magnitude: ENSEMBITS descriptors are sequence-free/backbone-only so sidechain-only changes should leave its input unchanged; SLAE all-atom should respond to sidechain geometry. Directly test architecture sensitivity, not retrain/fabricate checkpoint; high effort.
 - [ ] **Generalization after mechanism found in discovery 393 residues:** prespecify secondary analyses on independent DHFR MD when complete / held-out panel; no partial DCD scoring of frozen test.
 
+
+## Reporting cadence (user, 2027-01-02)
+
+- 报告间隔拉长；只在实质研究里程碑（有新结果并完成解读、独立 MD 完成、或用户询问）向用户汇报；不做每轮重复状态汇报。
+- 等待长时间运行或没有新的实质工作时保持安静；不为凑轮次做无意义分析或写报告。
+- 统一简明英文当前结论与目标见 `CONCISE_REPORT.md`（2027-01-02 重写）。
+- Round15 draft script `05-analysis/scripts/audit_ens_input_geometry.py` 已写但**尚未运行/验证，没有任何结果**；作为下一实质批次待执行。
+
 ## Running / blocked (do not claim results before completion)
 
 - [ ] **DHFR independent MD seed 20271101.** Outdir `05-analysis/dhfr_validation/new_md/ecoli_3dau_amber14_seed20271101_100ns`. Check `state.csv` last row/time and `done.json` status ok. At 2027-01-01 23:45:08 +08:00 state.csv last row step 35,350,000 / time 70,700 ps = 70.70 ns of 100 ns; PID 26268 worker + PID 15596 queue running; `done.json` absent; DCD buffered. ≈201 ns/day originally estimated; at 23:33 69.18 ns, ETA morning 2027-01-02 estimate only. Never treat progress as completion. Only a complete run with done.json enters frozen validation; never evaluate partial trajectory.

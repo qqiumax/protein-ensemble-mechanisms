@@ -673,10 +673,10 @@
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "c5a918e4c7116d98c5213b8849a4e6434c47eeb370b567538d409181a8ed010f",
-    "bytes": 20323,
-    "source": "concise status report corrected canonical incl round13 methods/evidence companion pointer",
-    "added": "2027-01-02T00:06:50",
-    "note": "round13 header updated"
+    "sha256": "cb84f93f6f347f2f714a6c2f7390ca37590b9f40e284ec893925f03eb0eed9e3",
+    "bytes": 12936,
+    "source": "2027-01-02 rewritten unified concise English report: current stable conclusions, boundaries, future goals, reporting cadence",
+    "added": "2027-01-02T00:12:25",
+    "note": "Single current synthesis requested by user; supersedes previous accumulating concise report; no new results claimed; draft script not yet run"
   }
 ]
