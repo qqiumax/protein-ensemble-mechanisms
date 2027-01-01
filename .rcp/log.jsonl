@@ -203,5 +203,10 @@
     "at": "2027-01-01T22:40:13",
     "stage": "S4",
     "msg": "User asked to actually fix endless wait loop. Created .dsh/continuation_state.json and05-analysis/NEXT_ACTIONS.md; updated goal objective to require reading these first and executing ready tasks before waiting. Goal runtime reports paused/disarmed; resume attempt rejected as user must resume."
+  },
+  {
+    "at": "2027-01-01T22:42:47",
+    "stage": "S4",
+    "msg": "CPU physical dynamics per shortlist: full-trajectory chi1/chi2/chi3 rotamer transitions >60deg between saveds frames per ns. Group means chi1 ENS-only.470 vs SLAE-only.464 similar; chi2 ENS7.22>SLAE5.41 (noisy sparse); chi3 SLAE-only12.56 vs ENS6.24 but small n and high rates/noisy. Residual correlations near0: chi1 vsENS-.017 vsSLAE.092; chi2 vsENS-.001 vsSLAE.021; chi3 vsENS-.185 vsSLAE.023. Thus simple rotamer switch frequency does not explain representation-specific residuals; need dwell-time/occupancy and secondary structure/contact analyses. Files raw_rotamer_transition_rates.csv, cross_model_disagreement_with_transition_rates.csv."
   }
 ]
