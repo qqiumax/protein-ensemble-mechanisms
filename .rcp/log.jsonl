@@ -213,5 +213,10 @@
     "at": "2027-01-01T22:43:40",
     "stage": "S4",
     "msg": "Shortlist ENS-dominant physical test DSSP: 100 P100 frames x3reps each; mean transitions/ns DHFR.057-.059,RNase.039-.051,2pu9.025-.033. Group ENS-only mean.0709 median.0067;SLAE-only mean.0688 median.0133;both-high mean.0078 median0;other mean.0451 median0. Residual correlations ENS-.064,SLAE+.124,D-.173. Secondary-structure switching rare and does not explain ENS-only broadly; only few ENS-only high-rate outliers DHFR Ile94.423/Asp131.237,RNase His12.227,2pu9 Arg75.237. both-high low DSSP transitions despite high residual => loop collective amplitude not helix/sheet conversion."
+  },
+  {
+    "at": "2027-01-01T22:46:28",
+    "stage": "S4",
+    "msg": "Hbond lifetime pilot bug caught: R2/R3 duplicated R1 due trajectory cache reused within loop; removed misleading file, kept R1-only geometric distance occupancy pilot. R1: Thr123 backbone Ile14N->O occ.955 mean run.293ns; Arg158N->Gln108O occ.943 mean.232ns; Arg158NE->Ala107O occ.374 mean.435ns max5.03; Gly121N->Val119O occ.338 mean.027 max.31 rapid flicker; Thr123OG1->Asp122O occ.276 mean.133. Must rerun all replicas before claim. Wrote STATUS_REPORT.md."
   }
 ]
