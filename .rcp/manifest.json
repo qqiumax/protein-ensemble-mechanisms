@@ -273,10 +273,18 @@
   },
   {
     "path": "05-analysis/research_directions_shortlist.md",
-    "sha256": "d757cee0c8211149a101e750bd0859cdda0c1a20966b683b2eb4371ca1f680dd",
-    "bytes": 8026,
-    "source": "short list of all current research directions after GPT review; only disagreement/decoupling suggestions adopted per user",
-    "added": "2027-01-01T21:25:48",
+    "sha256": "6efdd3b1f303897c7aff509a79795b145ab4cd36f3b18a8fbd9f34c0261b8f7f",
+    "bytes": 9124,
+    "source": "dual-core shortlist: Agreement Tier1 candidate and Disagreement/decoupling both first-class",
+    "added": "2027-01-01T21:28:51",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/audits/panel_and_estimator_audit.md",
+    "sha256": "858451137bb2f32912a09b3ad7a67b7a3f0ecfc8826074835a2cfb8ba802dff3",
+    "bytes": 5464,
+    "source": "CPU runnable audits: B/W decomposition and panel constructs/homology",
+    "added": "2027-01-01T21:28:51",
     "note": ""
   }
 ]

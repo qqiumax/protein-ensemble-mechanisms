@@ -1,0 +1,130 @@
+{
+  "n_panel": 24,
+  "uniprot_fetched": 23,
+  "n_with_uniprot_N_or_C_extension": 8,
+  "construct_extensions": [
+    {
+      "PDB": "1huf_A",
+      "Nprefix": "GGGGG",
+      "Csuffix": "H"
+    },
+    {
+      "PDB": "1o1x_A",
+      "Nprefix": "MGSDKIHHHHHH",
+      "Csuffix": ""
+    },
+    {
+      "PDB": "2j6a_A",
+      "Nprefix": "",
+      "Csuffix": "HHHHHH"
+    },
+    {
+      "PDB": "5opz_A",
+      "Nprefix": NaN,
+      "Csuffix": NaN
+    },
+    {
+      "PDB": "1v30_A",
+      "Nprefix": "",
+      "Csuffix": "LEHHHHHH"
+    },
+    {
+      "PDB": "2w9y_A",
+      "Nprefix": "GA",
+      "Csuffix": ""
+    },
+    {
+      "PDB": "2xrh_A",
+      "Nprefix": "AIDPFTM",
+      "Csuffix": ""
+    },
+    {
+      "PDB": "1rss_A",
+      "Nprefix": "M",
+      "Csuffix": ""
+    }
+  ],
+  "pairs_identity_ge20": [
+    [
+      "3dau_A",
+      "2jdd_A",
+      28.1
+    ],
+    [
+      "3dau_A",
+      "2z0x_A",
+      20.5
+    ],
+    [
+      "7rsa_A",
+      "1o1x_A",
+      23.3
+    ],
+    [
+      "2pu9_A",
+      "2xrh_A",
+      25.2
+    ],
+    [
+      "2x8w_A",
+      "3kz7_A",
+      22.1
+    ],
+    [
+      "1btk_A",
+      "1o4k_A",
+      21.9
+    ],
+    [
+      "1btk_A",
+      "2j6a_A",
+      21.3
+    ],
+    [
+      "1btk_A",
+      "2y44_A",
+      24.7
+    ],
+    [
+      "2au7_A",
+      "2z0x_A",
+      20.5
+    ],
+    [
+      "1o4k_A",
+      "1rlk_A",
+      33.1
+    ],
+    [
+      "3kz7_A",
+      "2xrh_A",
+      20.5
+    ],
+    [
+      "1gqv_A",
+      "2end_A",
+      31.1
+    ],
+    [
+      "1gqv_A",
+      "2xrh_A",
+      27.2
+    ],
+    [
+      "1o1x_A",
+      "1v30_A",
+      20.2
+    ],
+    [
+      "1v30_A",
+      "1rss_A",
+      26.8
+    ],
+    [
+      "2w9y_A",
+      "1rss_A",
+      39.0
+    ]
+  ],
+  "max_pair_identity_pct": 38.9937106918239
+}
