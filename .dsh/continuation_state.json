@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T00:10:00+08:00",
+  "updated": "2027-01-02T00:14:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件。每批数据/分析跑完后先停下来读结果：哪些有意思、意外、矛盾、支持/削弱什么、证据多强，先写成解读/更新 nuance map，再决定下一步；不要自动急着跳去下一个研究。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "S4-S5 old-data interpretation + internal manuscript-style writing synthesis (round13): Results/Discussion narrative draft + Methods skeleton/terminology ledger/claim-evidence map complete. Shared C moderate measurement-level signal; D unresolved; no further in-sample feature stacking. DHFR MD ~73.5ns pending. Exploration open.",
+  "current_phase": "Round14 user redirect: pause writing, deep-dive representation modality hypothesis: ENSEMBITS extremes prefer helix backbone-neighborhood ensemble geometry vs SLAE extremes prefer coil/exposed polar sidechain all-atom chemical environment. Literature anchors read: ENSEMBITS (Shi & Oliver 2026 arXiv:2605.13789) per-frame K=16 CA neighbors relative SE(3) frames + phi/psi sin/cos, no sequence, set encoder -> z128 -> RVQ 3-level tokens, trained on MD ensembles, no temporal order/kinetics. SLAE (Chen et al. 2025 bioRxiv/PMC12632552) heavy-atom graph within8A atom-type+distance/direction, local equivariant encoder pooled to residue z128, pretrained on static CATH structures via all-atom reconstruction+sequence recovery+Rosetta energy; paper reports residue latents track burial/packing/SS and conformer displacement correlates contact/solvent changes R2.55.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -17,9 +17,19 @@
   ],
   "ready_now": [
     {
-      "id": "writing_polish_or_wait_evidence",
+      "id": "helix_backbone_geometry_deep_dive",
       "rank": 1,
-      "note": "可按用户反馈润色叙事稿/补已核验文献框架/做图；或等独立 DHFR MD/新数据/替代表示。不要继续在同一393残基堆特征；DHFR只被动监控。"
+      "note": "Test whether E/BW_z and ENS-only helix tail are explained by explicit ENSEMBITS input-space geometry: K=16 CA-neighbor relative frames + phi/psi dispersion across P100 replicas/windows, local helix twist/rise/bend/fraying, within helix-dominant strata; continuous outcomes, matched controls, per-protein consistency."
+    },
+    {
+      "id": "coil_sidechain_environment_deep_dive",
+      "rank": 2,
+      "note": "Test whether A/SLAE-only coil/exposed-polar tail is explained by local all-atom heavy-atom environment remodeling within~8A: atom-type-resolved contact/distance/direction changes, rotamer/contact rewiring, beyond raw sidechain RMSF/RSA; matched within coil/exposed polar."
+    },
+    {
+      "id": "synthetic_sensitivity_probe",
+      "rank": 3,
+      "note": "If feasible with archived checkpoints: controlled backbone helix perturbations vs sidechain-only/rotamer perturbations on static structures to test encoder sensitivity causally (ENS input backbone-only should be invariant to sidechain-only changes; SLAE all-atom should respond); high effort, only after input-space analyses."
     }
   ],
   "incomplete_promises": [],
@@ -57,5 +67,6 @@
     "外部数据覆盖率侦查（已做部分只读侦查：Start2Fold 仅覆盖发现集 DHFR/RNase，0/21 held-out；Zenodo S2 记录14192555为3.17GB单一zip未下载）；可在有价值时继续。",
     "C/D 定义与评估指标整理；consensus 用途评估。"
   ],
-  "result_first_reflection": "User affirmed (2027-01-02): after running data, first look at whether results are interesting/meaningful before rushing to the next study. Pause, digest, interpret against existing evidence, then choose next."
+  "result_first_reflection": "User affirmed (2027-01-02): after running data, first look at whether results are interesting/meaningful before rushing to the next study. Pause, digest, interpret against existing evidence, then choose next.",
+  "user_redirect_round14": "User: 不要管写作；聚焦一个偏helix骨架几何、一个偏coil/暴露侧链怎么继续深挖。Writing polish paused."
 }
