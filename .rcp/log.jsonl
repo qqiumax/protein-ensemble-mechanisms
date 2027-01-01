@@ -78,5 +78,10 @@
     "at": "2027-01-01T14:55:51",
     "stage": "S4",
     "msg": "Frozen prediction DHFR-time-envelopes-v1 written before validation data: sha256 7aa4a5c37dd93c0b746509041e13744f992caebfbd65402521d4722bc3e1e3ba; 17 windows, three regions, primary contrasts, cohort-level criteria, physical correlates, downgrade rules. Focus returns to proving DHFR result; other proteins exploratory only."
+  },
+  {
+    "at": "2027-01-01T14:58:57",
+    "stage": "S4",
+    "msg": "DHFR validation data search: mdCATH 5398-domain list acquired; no exact E.coli 3dau domain. Only DHFR-like entry 1juvA00 is T4 phage DHFR homolog (file 908927984 B), not direct same-protein validation. No mdCATH trajectories downloaded/analyzed. Primary frozen test still requires independent E.coli DHFR trajectories."
   }
 ]

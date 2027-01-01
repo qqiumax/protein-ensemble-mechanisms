@@ -150,5 +150,13 @@
     "source": "frozen before validation data; discovery base commit edcac8c; sha256 7AA4A5C37DD93C0B746509041E13744F992CAEBFBD65402521D4722BC3E1E3BA",
     "added": "2027-01-01T14:55:29",
     "note": ""
+  },
+  {
+    "path": "05-analysis/dhfr_validation/mdCATH_domains.txt",
+    "sha256": "295c6da1c9f8846a1ea3993eca12a3232d16a2b3a4b0d8791c7c45392186709b",
+    "bytes": 43184,
+    "source": "mdCATH public domain list via hf-mirror.com; sha256 295c6da1c9f8846a1ea3993eca12a3232d16a2b3a4b0d8791c7c45392186709b",
+    "added": "2027-01-01T14:58:57",
+    "note": ""
   }
 ]
