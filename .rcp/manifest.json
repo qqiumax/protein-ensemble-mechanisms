@@ -120,11 +120,27 @@
     "note": ""
   },
   {
+    "path": "04-data/derived/panel_backbone/2pu9_A_extraction_qc.json",
+    "sha256": "980d0b261aa79ec2a55ca813bd5c3744e31eff837dda6f53a8752899144e024b",
+    "bytes": 7756,
+    "source": "P100 backbone extraction QC from verified ATLAS 2pu9_A archive",
+    "added": "2027-01-01T14:50:35",
+    "note": ""
+  },
+  {
     "path": "04-data/README.md",
-    "sha256": "191683e0c4a7abd69717948c4399a41159e77316bf22bd2f30ceea3dcce9e4c5",
-    "bytes": 6295,
-    "source": "ledger updated: 2pu9_A archive completed; self-audit added",
-    "added": "2027-01-01T14:46:38",
+    "sha256": "da29aa3d913ef1cdcc1731c0553e519239c2477d5657d427fce09c086ab74d04",
+    "bytes": 6434,
+    "source": "ledger updated: 2pu9_A extracted/analyzed",
+    "added": "2027-01-01T14:50:36",
+    "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/compute_flexibility_covariates.py",
+    "sha256": "6997b730c0c56d7ccc97661a1c6433eb0d7e50b71843734844d795799bd7ceab",
+    "bytes": 4074,
+    "source": "covariate script extended to 2pu9_A",
+    "added": "2027-01-01T14:50:36",
     "note": ""
   }
 ]

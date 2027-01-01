@@ -11,6 +11,7 @@
 - On the first newly downloaded independent enzyme, E. coli DHFR, strict L0 rDET was extremely sparse (1/159) and did not coincide with high continuous divergence. Time-resolved `BW_z` residual revealed sequential envelopes over known dynamic loop regions (Met20-end, FG-core, C-terminal 142–150). These envelopes were robust to window length, overlapping windows and random-split seeds, but remain a single-protein Tier 0 lead.
 - The second new enzyme, bovine pancreatic RNase A (`7rsa_A`, 124 aa), strongly reproduced the discrete-rDET ↔ continuous-residual association (15/124 strict L0 rDET; residual z p≈8.7×10⁻⁵, Cliff's δ≈0.60). In contrast to DHFR, its protein-wide median `BW_z` increased progressively across windows, defining a second temporal regime rather than DHFR-like localized waves.
 - We also completed new SLAE P100 embeddings for all three DHFR replicas. SLAE angular-plasticity residuals correlated moderately with ENSEMBITS latent residuals across residues (Spearman ≈+0.32) and concentrated on the same Met20-end, FG-core and C-terminal regions. Time-resolved residual coupling strengthened from ≈+0.04 in the first window to ≈+0.37 around 56–65 ns, while the two readouts retained distinct temporal profiles. This is exploratory Tier 0 evidence that two independently pretrained representations see partially shared, partially complementary local plasticity.
+- A third new enzyme, ferredoxin-thioredoxin reductase catalytic chain (`2pu9_A`, 110 aa), again replicated the continuous-residual association strongly (9/110 strict L0 rDET; `BW_z` median 4.58 vs 1.73, p≈2.0×10⁻⁴; residual-z p≈2.6×10⁻⁴, Cliff's δ≈0.70). Its highest-residual cluster, Glu77–Met81, includes the strict-rDET triad Cys78/His79/Cys80 mapped to a [4Fe–4S] ligand, a regulatory histidine and the redox-active disulfide partner; Glu77 is a UniProt binding-site residue. This is the first clear Tier 0 convergence on an annotated active-site region, but remains correlational/post hoc.
 
 ## 2. Data analyzed
 
@@ -23,6 +24,8 @@ All trajectories are ATLAS v2 protein-only, aligned, 100 ns, three independent r
 | `1utg_A` | rabbit uteroglobin; inherited exploratory protein | 70 | strict L0 rDET 7/70 |
 | `4xo1_A` | E. coli GnsA; inherited exploratory protein | 60 | strict L0 rDET 7/60 |
 | `3dau_A` | E. coli DHFR; first **new** downloaded, preselected panel protein | 159 | strict L0 rDET 1/159 |
+| `7rsa_A` | bovine pancreatic RNase A; second **new** downloaded panel protein | 124 | strict L0 rDET 15/124 |
+| `2pu9_A` | S. sp. ferredoxin-thioredoxin reductase catalytic chain; third **new** downloaded panel protein | 110 | strict L0 rDET 9/110 |
 
 `1utg_A` and `4xo1_A` were already present in the sibling archive and had been excluded from an earlier event study because of high flexibility/stability concerns. They are used here only as exploratory external samples. A 24-protein metadata-only panel (3392 aa) is frozen in `04-data/selected_panel.csv`. Both `3dau_A` and `7rsa_A` were completed and analyzed for this version of the report.
 
@@ -90,6 +93,24 @@ The `7rsa_A` archive was verified (261,874,356 bytes; SHA-256 `abcf28d272dc0dbd5
 - **Source of the RNase A global trend:** raw Cα RMSD to the starting frame rose to plateaus of ≈2.18 Å (R1), ≈1.58 Å after an initial decrease (R2), and ≈3.08 Å (R3), with replica-specific times. Whole-protein median `BW_z` tracked mean raw Cα RMSD across windows (Spearman ≈0.966) and mean raw φ/ψ divergence (≈0.801), while global φ/ψ divergence rose from ≈0.058 to a plateau ≈0.085–0.093. Thus RNase A's rising global scale is largely conventional non-stationary relaxation/drift, plausibly including post-ligand-removal relaxation and force-field sampling. In contrast, the persistent *residual hotspots* were not uniformly explained by local φ/ψ divergence (e.g. correlations −0.35, −0.35 and ≈0 for Gln101, Val118 and Ser32). The global rise is therefore a caution/quality signal, not by itself a new mechanism; the residue-level residual remains the candidate.
 
 RNase A therefore independently supports the continuous `BW_z`/residual signal and its dissociation from simple local flexibility/RSA/χ1. It does not replicate DHFR's specific wave pattern; instead it shows that the time-resolved readout distinguishes different modes of ensemble heterogeneity. Both new enzymes remain Tier 0 and require independent trajectories/force fields and formal functional testing.
+
+### 4.4c Ferredoxin-thioredoxin reductase catalytic chain (`2pu9_A`): third replication and active-site convergence
+
+The third new archive was verified (241,632,588 bytes; SHA-256 `81570429321a889a45fe13f7ebee67f41337138ea3477459639a33d37e1add2d`; ZIP CRC passed) and three `(100,110,3,3)` backbone ensembles were extracted.
+
+- L0 within-replica half agreement ≈0.852. Strict L0 rDET was **9/110**: Thr3, Leu26, Ser27, Arg73, **Cys78, His79, Cys80**, Leu84 and Ser108; strict L1/L2 were zero; at ≥90% stability, Ser27 converged across L0+L1.
+- Whole-protein median `BW_z` was low (≈1.81, mean Cα RMSF ≈0.85 Å), consistent with a stable enzyme. Nevertheless strict L0 rDET had much higher continuous divergence: median `BW_z` **4.576 vs 1.733** (one-sided p≈1.97×10⁻⁴).
+- Within-protein residualization on log RMSF, χ1 and RSA (R²≈0.127) replicated the separation: residual-z median **+1.308 vs −0.317**, p≈2.62×10⁻⁴, Cliff's δ≈**0.701**. This is the third new enzyme with a medium-to-large continuous-residual association.
+- The strongest full-trajectory residuals concentrated in **Glu77–Met81**: Glu77 (z≈3.78, `BW_z`≈11.43, highest in the protein), Cys78/His79/Cys80 (strict rDET; residual z≈1.93/1.31/1.82), Met81 (≈1.65) and Met72 (≈1.97). Thr3, Lys2 and Ser108 were also high.
+
+**Annotation mapping.** UniProt Q55389 has an 8-residue N-terminal extension relative to the ATLAS construct; after exact sequence alignment (UniProt position − 8 = ATLAS position), the mapped functional sites are:
+
+- active-site nucleophile Cys58 → ATLAS **Cys50**;
+- redox-active disulfide Cys58–Cys88 → ATLAS Cys50–**Cys80**;
+- [4Fe–4S] binding/ligand cysteines UniProt 56/75/77/86 → ATLAS Cys48/Cys67/Cys69/**Cys78**;
+- UniProt Site87 (enhances nucleophilicity of active-site Cys) → ATLAS **His79**.
+
+Thus strict rDET residues **Cys78 (Fe–S ligand), His79 (regulatory site) and Cys80 (redox disulfide partner)** all belong to the annotated catalytic/redox apparatus, and neighbouring Glu77 is a binding-site residue with the highest continuous residual. This is not a generic “all cysteines are dynamic” effect: Cys48, Cys67 and Cys50 had low/moderate residuals, whereas the Cys78–His79–Cys80–Glu77 cluster stood out. The convergence is post hoc and from one protein/trajectory set, but it is the clearest Tier 0 functional-microenvironment clue so far and motivates a preregistered redox-site/perturbation analysis.
 
 ### 4.5 Time-resolved `BW_z(r;τ)` reveals loop-region envelopes in DHFR
 
