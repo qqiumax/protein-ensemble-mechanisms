@@ -238,5 +238,13 @@
     "source": "in-sample cross-model consensus residue scores, hypothesis-generating only",
     "added": "2027-01-01T20:47:02",
     "note": ""
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "2a0a5c04e0e0259f9b880458c48260e76d14d166ae9d9b958d48f3e983849fc5",
+    "bytes": 10107,
+    "source": "concise English status report by evidence tier and next steps, 2027-01-01",
+    "added": "2027-01-01T20:49:08",
+    "note": ""
   }
 ]
