@@ -1,0 +1,186 @@
+{
+ "tier": "Tier 0 explanatory old-data bounding analysis; in-sample three discovery proteins; no new experiments/external data",
+ "data": [
+  "cross_model_disagreement_with_chi123.csv",
+  "backbone_geometry_collective_profiles.csv",
+  "hbond_contact_group_profiles.csv"
+ ],
+ "script": "05-analysis/scripts/d_axis_raw_explainability_audit.py",
+ "univariate_spearman": {
+  "rsa_median": {
+   "n": 393,
+   "D_rho": -0.07823796726031805,
+   "C_rho": 0.05419403664358646
+  },
+  "CA_RMSF_A": {
+   "n": 393,
+   "D_rho": -0.05557244791201249,
+   "C_rho": 0.015294853555790511
+  },
+  "sidechain_heavy_RMSF_A": {
+   "n": 377,
+   "D_rho": -0.12054833973395969,
+   "C_rho": 0.10133795038417195
+  },
+  "side_over_ca": {
+   "n": 377,
+   "D_rho": -0.12119153773592511,
+   "C_rho": 0.1480784235736547
+  },
+  "side_minus_ca": {
+   "n": 377,
+   "D_rho": -0.1274799627697647,
+   "C_rho": 0.1411123115084964
+  },
+  "chi1_circvar_mean": {
+   "n": 341,
+   "D_rho": -0.05444497910292377,
+   "C_rho": 0.03872874354248568
+  },
+  "chi2_circvar_mean": {
+   "n": 247,
+   "D_rho": -0.11768682888605039,
+   "C_rho": 0.060763783816498204
+  },
+  "chi3_circvar_mean": {
+   "n": 98,
+   "D_rho": -0.17006802721088435,
+   "C_rho": -0.0680208353256954
+  },
+  "dssp_H_occ": {
+   "n": 393,
+   "D_rho": -0.03326522590542807,
+   "C_rho": -0.0034862372468140454
+  },
+  "dssp_E_occ": {
+   "n": 393,
+   "D_rho": -0.037751264244911174,
+   "C_rho": 0.01901622088734928
+  },
+  "ca_pca_top10_var_fraction": {
+   "n": 393,
+   "D_rho": 0.01211366477850101,
+   "C_rho": -0.04950444547951316
+  },
+  "ca_pca_top10_rms_A": {
+   "n": 393,
+   "D_rho": -0.018492649123042874,
+   "C_rho": 0.019684186302877802
+  },
+  "ca_pca_top1_var_fraction": {
+   "n": 393,
+   "D_rho": -0.06450472621334348,
+   "C_rho": -0.0447412622583811
+  },
+  "bb_degree_total_mean": {
+   "n": 393,
+   "D_rho": -0.0017549997079864196,
+   "C_rho": -0.04107523733583829
+  },
+  "bb_acceptor_degree_mean": {
+   "n": 393,
+   "D_rho": -0.0009562312681023147,
+   "C_rho": 0.009697659227817143
+  },
+  "sc_pack_partner_count_mean": {
+   "n": 377,
+   "D_rho": 0.06670553784402204,
+   "C_rho": -0.04493663352404221
+  },
+  "sc_pack_persistent_partners_ge50": {
+   "n": 377,
+   "D_rho": 0.07632821801347896,
+   "C_rho": -0.06964873355981076
+  },
+  "sc_polar_partner_count_mean": {
+   "n": 212,
+   "D_rho": 0.06666028532930246,
+   "C_rho": 0.10445590009014358
+  },
+  "sc_polar_persistent_partners_ge50": {
+   "n": 212,
+   "D_rho": 0.06803578827868587,
+   "C_rho": 0.05140810944105999
+  },
+  "chi1_circvar": {
+   "n": 341,
+   "D_rho": -0.05444497910292377,
+   "C_rho": 0.03872874354248568
+  }
+ },
+ "blocks": {
+  "Cstd_z": {
+   "mobility/exposure": {
+    "n": 377,
+    "in_sample_R2": 0.028916767099403606,
+    "adjusted_R2": 0.013169471430745205,
+    "LOPO_R2": 0.02517883114535313
+   },
+   "secondary/collective": {
+    "n": 393,
+    "in_sample_R2": 0.014164918516177405,
+    "adjusted_R2": -0.0011589428540375035,
+    "LOPO_R2": -0.019228185678620724
+   },
+   "contact/H-bond": {
+    "n": 377,
+    "in_sample_R2": 0.005314722310765796,
+    "adjusted_R2": -0.005380818309548507,
+    "LOPO_R2": -0.009996166268398055
+   },
+   "core raw all": {
+    "n": 377,
+    "in_sample_R2": 0.11419505439236577,
+    "adjusted_R2": 0.08499269354815797,
+    "LOPO_R2": 0.04241680254394353
+   }
+  },
+  "Dstd_z": {
+   "mobility/exposure": {
+    "n": 377,
+    "in_sample_R2": 0.026893966865918495,
+    "adjusted_R2": 0.01111386903131173,
+    "LOPO_R2": 0.011798680418967034
+   },
+   "secondary/collective": {
+    "n": 393,
+    "in_sample_R2": 0.0059719713320753876,
+    "adjusted_R2": -0.00947924154877322,
+    "LOPO_R2": -0.042962711215417615
+   },
+   "contact/H-bond": {
+    "n": 377,
+    "in_sample_R2": 0.009564914569001326,
+    "adjusted_R2": -0.0010849250592890325,
+    "LOPO_R2": -0.008750354483513911
+   },
+   "core raw all": {
+    "n": 377,
+    "in_sample_R2": 0.05445722391411956,
+    "adjusted_R2": 0.023285484043156335,
+    "LOPO_R2": -0.08232151476793681
+   }
+  }
+ },
+ "extended_torsion_subset": {
+  "n": 98,
+  "group_n": {
+   "other": 80,
+   "SLAE_only": 9,
+   "both_high": 5,
+   "ENS_only": 4
+  },
+  "outcomes": {
+   "Cstd_z": {
+    "in_sample_R2": 0.35427094436467665,
+    "adjusted_R2": 0.2453527904020919,
+    "LOPO_R2": -0.2372250422612121
+   },
+   "Dstd_z": {
+    "in_sample_R2": 0.18424595636973673,
+    "adjusted_R2": 0.04664888876945128,
+    "LOPO_R2": -0.37353487682187736
+   }
+  }
+ }
+}

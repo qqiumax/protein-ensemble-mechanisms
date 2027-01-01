@@ -303,5 +303,10 @@
     "at": "2027-01-02T00:01:48",
     "stage": "S4",
     "msg": "Goal round10 done: token_continuous_mediation_audit.py deterministic -> token_continuous_mediation.md/json/log; N9 appended nuance map. L0div-BW_z rho+.443 overall RNase+.609 2pu9+.429 DHFR+.137. BW_z alone R2/LOPO E.643/+.295,C.470/+.211,D.175/+.081,A.109/+.045; adding token in-sample +.019(E)/+.041(A)/+.029(C)/+.032(D), LOPO +.014/-.012/-.005/+.014. After BW_z token coefficients mostly vanish for E; residual token increments only RNase/2pu9 SLAE/C. Refined: C token coupling mostly discrete shadow of continuous latent dispersion, not strong independent quantization contamination; same encoder not independent physical validation. D relatively token-independent unresolved. Tier0 explanatory. Docs/state/manifest updated check0; commit/push."
+  },
+  {
+    "at": "2027-01-02T00:03:56",
+    "stage": "S4",
+    "msg": "Goal round11 done: d_axis_raw_explainability_audit.py deterministic -> md/json/log; N10 added nuance memo. Max D raw |rho|≤.17; core raw block D R2.054 adj.023 LOPO−.082, C R2.114 LOPO+.042; mobility block D R2.027 LOPO+.012; extended chi1-3 n98 D LOPO−.374 overfit. D not explained by measured raw descriptors; open rep-specific sensitivity/noise vs unmeasured mode vs residualization artifact. N8-N10 old-data interpretation largely complete; avoid further in-sample stacking; next writing/new evidence decision. Docs/state/manifest updated check0; commit/push."
   }
 ]

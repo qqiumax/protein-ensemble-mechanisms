@@ -616,19 +616,51 @@
     "note": "exit0"
   },
   {
+    "path": "05-analysis/scripts/d_axis_raw_explainability_audit.py",
+    "sha256": "508ae9e7df375854443d3a87ff4b1bbd4b97253ce7b73241f49988a297e26942",
+    "bytes": 11657,
+    "source": "round11 old-data nuance bounding analysis: existing raw descriptors explain D poorly (OLS blocks/LOPO)",
+    "added": "2027-01-02T00:03:54",
+    "note": "Tier0 explanatory; corrected canonical old data only; deterministic; no new experiments/external data"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/d_axis_raw_explainability.md",
+    "sha256": "d7d765b5960ec660d867f510c5df26c3fdddf812bada91830fb6d7d5915eac30",
+    "bytes": 7319,
+    "source": "round11 D-axis raw explainability bound summary",
+    "added": "2027-01-02T00:03:55",
+    "note": "max raw |rho|<=.17; D core raw adjR2.023 LOPO-.082; C core LOPO+.042; N10"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/d_axis_raw_explainability.json",
+    "sha256": "f43248c939720ce164f805c836e6680737649b901810cd1f997f5fde77b59bcc",
+    "bytes": 4578,
+    "source": "machine-readable round11 D-axis raw explainability summary",
+    "added": "2027-01-02T00:03:55",
+    "note": "strict JSON verified; deterministic"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/d_axis_raw_explainability.log",
+    "sha256": "c55bd47eec69bf07868271ae9911a94b772ed5b9281499f632b2dc4930e97642",
+    "bytes": 42,
+    "source": "run log d_axis_raw_explainability_audit.py",
+    "added": "2027-01-02T00:03:55",
+    "note": "exit0"
+  },
+  {
     "path": "05-analysis/nuance_interpretation.md",
-    "sha256": "d4a37d14411b2d4decd23fcf44e7f39f4495feb304b2020ff39e764cfa3a303b",
-    "bytes": 36222,
-    "source": "consolidated old-data nuance map N1-N9 (round8 baseline, N8 round9 continuous axes, N9 round10 token-shadow refinement)",
-    "added": "2027-01-02T00:01:47",
-    "note": "round10 refined N8 token interpretation; added N9; updated can/cannot and next steps"
+    "sha256": "b8cd9048c764af54f0d22f604e5a8b7a41eb94fbeb295f93d17423c66a0659ef",
+    "bytes": 40776,
+    "source": "consolidated old-data nuance map N1-N10 (round8 baseline through round11 D-axis bound)",
+    "added": "2027-01-02T00:03:55",
+    "note": "round11 added N10; updated can/cannot and next steps; avoid more in-sample feature stacking"
   },
   {
     "path": "CONCISE_REPORT.md",
-    "sha256": "daf25a897bb48fb26ad7c03ff33721dad397198f37fe898397cfeefb6141cc8f",
-    "bytes": 19101,
-    "source": "concise status report corrected canonical incl round10 token-shadow refinement",
-    "added": "2027-01-02T00:01:47",
-    "note": "round10 header/summary updated"
+    "sha256": "8ee7aad5e3821d538bfac361d24a59dd16dfd58e47221d7f9d23a5eebe64c5e9",
+    "bytes": 19751,
+    "source": "concise status report corrected canonical incl round11 D-axis raw bound",
+    "added": "2027-01-02T00:03:55",
+    "note": "round11 header/summary updated"
   }
 ]

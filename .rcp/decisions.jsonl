@@ -174,5 +174,13 @@
     "stage": "",
     "decision": "round10 token方向细化：离散token不稳定主要随raw连续ENS latent divergence BW_z(rho+.443)，控制BW_z后token block仅增约2-4% in-sample R2、LOPO对A/C无增益；残余token增量仅RNase/2pu9 SLAE/C小量，DHFR无。C的token耦合主要是连续latent dispersion的离散影子而非独立大块量化污染，但同编码器重叠仍非独立物理验证；D相对token-independent未解。Tier0解释性",
     "why": "围绕N8的token耦合意义做有判别力旧数据复核；区分量化边界伪影vs连续离散化影子；只用修正canonical数据"
+  },
+  {
+    "at": "2027-01-02T00:03:56",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round11 D轴raw可解释性上界：所有已测raw描述符对D仅弱相关(最大|rho|≤.17)；core raw block D in-sample R2.054 adj.023 LOPO−.082(过拟合)，C R2.114 LOPO+.042小正；扩展chi1-3 n98 D LOPO−.374。D不是已知常规结构/迁移率/接触/扭转幅度轴，可能表示特异敏感/噪声或未测物理模态，旧数据不能判定；不建议继续在393残基堆特征。Tier0解释性",
+    "why": "objective要求辨别真实物理信息vs表示/结构效应；给D剩余方差设可解释性上界并避免继续钓鱼/过拟合"
   }
 ]
