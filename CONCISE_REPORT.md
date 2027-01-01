@@ -49,15 +49,16 @@ Corrected groups: both-high20, ENS-only18, SLAE-only19, other336. Raw sidechain 
 - High BW automatically functional/novel mechanism: rejected; RNase global drift follows raw RMSD/globalφψ and can be relaxation.
 - 2pu9 active cluster proves native redox/FeS mechanism: downgraded; protein-only free thiols, no FeS/disulfide geometry, R3 cluster collapse artifact alternative.
 - Rotamer transition rate explains SLAE-selective residual: not supported (χ1 flip rates similar; correlations near zero/noisy).
+- Elevated χ1 circular-variance amplitude explains SLAE-selective residual: not supported after correction (means ENS-only 0.169, SLAE-only 0.179, both-high 0.257, other 0.195). Raw χ2/χ3 amplitude values predate the fix and require corrected re-audit before citation.
 - DSSP secondary-structure switching explains ENS-selective residual broadly: not supported; only few outliers (Ile94,Asp131,His12,Arg75); both-high median transitions0.
 - SLAE-only uniformly higher raw sidechain mobility: weakened, not universal per protein.
-- χ1 alone sufficient for SLAE plasticity: rejected; sidechain displacement/χ2/χ3 contributes.
+- χ1 alone sufficient for SLAE plasticity: rejected; sidechain displacement contributes, raw χ2/χ3 contribution pending corrected re-audit.
 
 ## Not yet done / next
 
-1. Complete independent DHFR MD and frozen validation; six queued seeds only two cohorts, formal frozen Holm power requires ≥6 cohorts all positive; second structure1RX7+CHARMM36 prepared but not run.
-2. Temporal lead–lag with non-overlapping windows/independent trajectories; predictive future local rearrangement only after event validation.
-3. External NMR S²/HDX coverage and functional/allosteric benchmarks; held-out panel after masking tags and family grouping.
-4. Side-chain transition-rate results are raw dynamics context, not mechanism; hydrogen-bond on/off rates above are geometric proxies.
+1. Complete independent DHFR MD and frozen validation; seed20271101 was at 65.25 ns/100 ns on 2027-01-01 23:03 +08:00 (running). Six queued seeds give only two cohorts; formal frozen Holm power requires ≥6 cohorts all positive; second structure1RX7+CHARMM36 prepared but not run. No partial trajectory enters the frozen test.
+2. Temporal non-overlapping-window sensitivity (5 coarse windows) preserves the qualitative disagreement/handoff picture; an exploratory overlapping-window DHFR lag analysis shows descriptive ENS→SLAE lead in Met20-end/C-term and no clear lead in FG. Both remain Tier 0 descriptive: neither proves SLAE-first priming or a universal temporal-wave law. Formal non-overlap lag with uncertainty, raw state ordering, independent trajectories and predictive future local rearrangement (only after event validation) remain open.
+3. External NMR S²/HDX coverage and functional/allosteric benchmarks; held-out panel after masking tags and family grouping — not yet started.
+4. Side-chain transition-rate and DSSP results are raw dynamics context, not mechanism; corrected χ1 amplitude also does not isolate SLAE-only; χ2/χ3 occupancy needs corrected re-audit. Hydrogen-bond occupancies/lifetimes are donor–acceptor distance proxies (≤3.5 Å), not angle-resolved rates, and cover only DHFR top residues.
 
 Canonical corrected outputs are in `05-analysis/results/slae_panel/` with no `_corrected` duplicates. Full Chinese status: `REPORT.md`/`05-analysis/STATUS_REPORT.md`.

@@ -16,3 +16,4 @@
 | 2027-01-01 |  | 冻结DHFR时间包络预测v1，暂停用更多探索替代确认 | 最漂亮结果有事后选区/同数据复用风险；真正证明需独立轨迹/力场按冻结区段窗口和定量对比预注册检验 |
 | 2027-01-01 |  | 连续ENSEMBITS latent残差候选升级为Tier1候选信号（测量层） | 三非同源新酶DHFR/2pu9/RNase：独立预训练SLAE正交残差与ENSEMBITS残差全轨迹Spearman+0.321/+0.355/+0.394且bootstrap CI排除0，全部51个滑窗正耦合；满足预设稳定/反混杂/正交/多蛋白四项。仅Tier1候选，非Tier2非机制；rDET→BWz同编码器循环不作升级证据，DHFR时间波与2pu9功能仍Tier0 |
 | 2027-01-01 |  | 只采纳GPT review中disagreement/decoupling及其时间lead-lag/预测延伸；不采纳其审计清单 | 用户明确指示可接受disagreement建议但不要接受诡异审计。因此B/W分解、blocked-split审计等不进入本轮方向决策；保留现有Agreement Tier1 candidate、模拟QC、实验外部验证等自研方向 |
+| 2027-01-01 |  | 接手后按修正chi1规范结果重裁shortlist：Agreement Tier1候选继续；Disagreement/Temporal降为收窄Tier0探索；撤回SLAE-onlychi1宽度升高的旧说法，rawchi2/chi3待重算；DHFR时间波仍Tier0待独立MD冻结验证 | 核对发现shortlist与disagreement报告仍含pre-fix数值，且agree_disagree的chi1CV数值与修正后conventional_covariates不符；以修正后canonical文件为准刷新全部现行文档 |

@@ -59,16 +59,18 @@ Corrected descriptive groups: both-high20, ENS-only18, SLAE-only19, other336. Ra
 
 ## 4. Open / not yet done
 
-- Independent DHFR MD completion and frozen test; six seeds only two cohorts, need≥18 same-condition or more conditions for formal Holm power; second structure1RX7+CHARMM36 built but not run.
-- Hydrogen-bond/DSSP **lifetimes** full cross-replica: preliminary R1 distance-proxy lifetimes computed; R2/R3 columns in this pilot were duplicated R1 due cache bug and are invalid. Must rerun properly before citing occupancy/lifetime replication.
-- Non-overlapping/lagged cross-correlation lead–lag; predictive future local rearrangement models; external NMR S²/HDX/allosteric validation; full SLAE training-set overlap/homolog mapping.
-- Pending report prose cleanup to corrected values.
+- Independent DHFR MD completion and frozen test. Seed `20271101` is still running (65.25 ns / 100 ns at 2027-01-01 23:03 +08:00, `done.json` absent); the six queued seeds give at most two three-replica cohorts, while formal frozen sign-flip/Holm significance requires ≥18 same-condition trajectories (6 cohorts) all positive or more conditions. Second condition `1RX7`+CHARMM36 is prepared/built but not launched. No partial trajectory enters the frozen test.
+- Hydrogen-bond/DSSP dynamics: corrected all-replica donor–acceptor-distance lifetimes are saved in `05-analysis/results/slae_panel/dhfr_top_hbond_distance_lifetimes_all_reps.csv` (R1/R2/R3 distinct). They are **distance proxies (≤3.5 Å), not angle-resolved H-bond lifetimes**, and cover only DHFR top-residue contacts—not a systematic group-wide test. DSSP secondary-structure transition rates are computed (rare; not a broad explanation of ENS-only).
+- Corrected χ2/χ3 amplitude/occupancy re-audit: `raw_sidechain_rotamer_chi123.csv` and the appended `_mean` columns of `cross_model_disagreement_with_chi123.csv` predate the χ1 fix and must not be cited as corrected. Corrected χ1 circular variance is available from `conventional_covariates/*.csv`; it is not elevated in SLAE-only (see `research_directions_agree_disagree.md`).
+- Temporal: non-overlapping-window sensitivity and an exploratory DHFR lag cross-correlation are done (Tier 0, overlapping 5 ns windows, 3 discovery trajectories). A formal non-overlap lag estimate with uncertainty, raw side-chain→backbone state ordering, predictive future local rearrangement models and independent-trajectory replication remain open.
+- External NMR S²/HDX/functional-label coverage and benchmarking not started; full SLAE training-set overlap/homolog mapping pending.
+- Report prose cleanup completed: current reports/memos/shortlist overwritten with corrected canonical values; superseded numbers remain only in git history and append-only historical logs.
 
 ## 5. What next, in order
 
-1. Fix and rerun Hbond lifetime per replica; transient contacts; integrate lifetimes with rotamer state dwell/occupancy. Current physical picture: residual reflects conformational amplitude/occupancy more than switch frequency; chemical specificity remains hypothesis.
-2. Temporal non-overlapping lead–lag + raw state ordering; independent trajectories for any precedence claim.
-3. Agreement common score: held-out panel after masking tags and family splitting; external NMR/HDX/functional labels incremental value.
-4. Disagreement: match ENS-only/SLAE-only to controls on residue type/RSA/RMSF; raw higher-order backbone geometry and side-chain occupancy/χ3; explain complementarity vs model artifacts.
-5. Simulation QC apo/holo missing cofactor use case.
-6. Do not start new big MD until frozen DHFR validation and physical observables above are properly analyzed.
+1. Agreement (Tier 1 measurement-level candidate): freeze score definitions, then external label/coverage check and held-out non-homologous panel with incremental value over RMSF/RSA/single-model scores.
+2. Disagreement (Tier 0, narrowed): matched-control comparison for ENS-only/SLAE-only (residue type, RSA, RMSF, termini); corrected χ2–χ4 occupancy, H-bond/contact reorganization and packing for SLAE-selective; higher-order backbone collective geometry plus artifact/sensitivity checks for ENS-selective. Do not use a single consensus as the only readout.
+3. Temporal (Tier 0 descriptive only): formal non-overlap lag with uncertainty and raw state ordering; independent trajectories (completed DHFR seeds) for any precedence claim. Current exploratory DHFR lag suggests ENS→SLAE in Met20-end/C-term, not universal SLAE-first priming.
+4. Frozen DHFR validation: when a complete cohort of three independent seeds with `done.json` status ok exists, run `run_frozen_dhfr_validation.py` once; keep collecting the six queued seeds for two cohorts (descriptive only unless ≥6 cohorts all positive or more conditions). Decide separately whether to launch prepared `1RX7`+CHARMM36 condition. Do not start other new big MD before this.
+5. Simulation QC apo/holo/cofactor-state use case as applied direction, not primary biological novelty.
+6. Corrected side-chain torsional amplitude (χ2/χ3 circular variance/occupancy) recomputation before citing any χ2/χ3 width result.

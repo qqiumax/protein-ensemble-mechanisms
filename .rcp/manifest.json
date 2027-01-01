@@ -136,14 +136,6 @@
     "note": ""
   },
   {
-    "path": "05-analysis/scripts/compute_flexibility_covariates.py",
-    "sha256": "6997b730c0c56d7ccc97661a1c6433eb0d7e50b71843734844d795799bd7ceab",
-    "bytes": 4074,
-    "source": "covariate script extended to 2pu9_A",
-    "added": "2027-01-01T14:50:36",
-    "note": ""
-  },
-  {
     "path": "05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json",
     "sha256": "7aa4a5c37dd93c0b746509041e13744f992caebfbd65402521d4722bc3e1e3ba",
     "bytes": 5687,
@@ -168,22 +160,6 @@
     "note": ""
   },
   {
-    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
-    "sha256": "5bd742e94239b2deea99aef3d9e9858ef272d383cfad6860c8cf142903a1c506",
-    "bytes": 12318,
-    "source": "completion-gated frozen DHFR validation analysis runner; syntax checked; refuses partial trajectory",
-    "added": "2027-01-01T15:20:17",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
-    "sha256": "5f17a88973069296b276b690e3428a9dc58a9ef3c09b98df961a311fbb801b9e",
-    "bytes": 7326,
-    "source": "runner updated with optional charmm36 preset; amber14 branch running queue unaffected",
-    "added": "2027-01-01T15:22:31",
-    "note": ""
-  },
-  {
     "path": "05-analysis/scripts/cpu_2pu9_active_site_geometry.py",
     "sha256": "9a6dde2ca77cb6414b78e72077c9262eae0ad9234c86a61f7122d3b8dfd71ea1",
     "bytes": 4486,
@@ -200,67 +176,11 @@
     "note": ""
   },
   {
-    "path": "05-analysis/results/slae_panel/cross_model_three_enzymes_report.md",
-    "sha256": "424a564828c78ad055ab091ad46fd3fe488d85527729a08b0ff5a46f9f1018d7",
-    "bytes": 5211,
-    "source": "three-enzyme SLAE x ENSEMBITS residual convergence evidence and Tier1 candidate decision",
-    "added": "2027-01-01T18:12:08",
-    "note": ""
-  },
-  {
     "path": "05-analysis/scripts/analyze_slae_chain_full.py",
     "sha256": "666652e63e70d4091c81ee75a386ddf379faae1c9300381ef165c0de80e2fe46",
     "bytes": 3142,
     "source": "generic SLAE P100 full-trajectory residual analysis",
     "added": "2027-01-01T18:12:08",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/novelty_scan_2027-01-01.md",
-    "sha256": "dc3d3fecbc27c4fb555cb4b915109a10be9aa8079fd46761f2d9b81c5bc3fd04",
-    "bytes": 5205,
-    "source": "bounded preliminary novelty scan for continuous ENSEMBITS residual / SLAE cross-model convergence",
-    "added": "2027-01-01T20:43:54",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/tier1_downstream_uses.md",
-    "sha256": "cce6ca471238749eb4cc6eae1c126eb07b25b1c73996811300772b0a5743a113",
-    "bytes": 10419,
-    "source": "prioritized downstream applications and validation plan for Tier1 continuous residual candidate",
-    "added": "2027-01-01T20:47:02",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/results/slae_panel/tier1_consensus_scores_three_discovery_enzymes.csv",
-    "sha256": "c6baba7e43370801cf687129c99d69997430410396014ae74b5440877b057c70",
-    "bytes": 67163,
-    "source": "in-sample cross-model consensus residue scores, hypothesis-generating only",
-    "added": "2027-01-01T20:47:02",
-    "note": ""
-  },
-  {
-    "path": "CONCISE_REPORT.md",
-    "sha256": "2a0a5c04e0e0259f9b880458c48260e76d14d166ae9d9b958d48f3e983849fc5",
-    "bytes": 10107,
-    "source": "concise English status report by evidence tier and next steps, 2027-01-01",
-    "added": "2027-01-01T20:49:08",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
-    "sha256": "e07e1d628e579608fcc01bd23c1d8e68c2a239240cabd0af04131af8d0df37d5",
-    "bytes": 10185,
-    "source": "Tier0 exploratory analysis of ENSEMBITS-SLAE residual discordance",
-    "added": "2027-01-01T21:19:05",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/research_directions_agree_disagree.md",
-    "sha256": "a4a88b7a3e269b9d20ced44176a976c21bc6f1f02de19e3de0d0a18fa4c6585e",
-    "bytes": 8742,
-    "source": "tracked research directions for cross-representation agreement (Tier1 candidate) and disagreement (Tier0 exploratory)",
-    "added": "2027-01-01T21:21:54",
     "note": ""
   },
   {
@@ -272,27 +192,107 @@
     "note": ""
   },
   {
-    "path": "05-analysis/research_directions_shortlist.md",
-    "sha256": "6efdd3b1f303897c7aff509a79795b145ab4cd36f3b18a8fbd9f34c0261b8f7f",
-    "bytes": 9124,
-    "source": "dual-core shortlist: Agreement Tier1 candidate and Disagreement/decoupling both first-class",
-    "added": "2027-01-01T21:28:51",
-    "note": ""
-  },
-  {
-    "path": "05-analysis/audits/panel_and_estimator_audit.md",
-    "sha256": "858451137bb2f32912a09b3ad7a67b7a3f0ecfc8826074835a2cfb8ba802dff3",
-    "bytes": 5464,
-    "source": "CPU runnable audits: B/W decomposition and panel constructs/homology",
-    "added": "2027-01-01T21:28:51",
-    "note": ""
-  },
-  {
     "path": "05-analysis/audits/contiguous_window_split_audit.py",
     "sha256": "99d4531b478bbf296b6ef5b0b9d0938e8b64a07baf33c0b587fbbcf0d1ba94b6",
     "bytes": 5131,
     "source": "random pooled halves vs contiguous temporal-block split estimator audit",
     "added": "2027-01-01T21:30:12",
     "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/compute_flexibility_covariates.py",
+    "sha256": "457de02aa50f22826b4f6b6594e7def8b0c7a3327e110e8ab05058973df666ad",
+    "bytes": 4295,
+    "source": "covariate script extended to 2pu9_A; refreshed after chi1 axis-bug fix",
+    "added": "2027-01-01T22:54:51",
+    "note": "refreshed 2027-01-01 after committed update adb7411 Fix chi1 covariate axis bug; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
+    "sha256": "d31298c63d333f6e4e80b126a83fa1304f3149a9f30b3d8f2c82d6fbd30e4dd8",
+    "bytes": 13138,
+    "source": "completion-gated frozen DHFR validation runner; refreshed with Holm-adjusted contrasts",
+    "added": "2027-01-01T22:54:51",
+    "note": "refreshed 2027-01-01 after committed update c1bacf0 Holm-adjusted frozen DHFR contrasts; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/run_e_coli_dhfr_cuda.py",
+    "sha256": "19cd6c361c106d8b04502d18e5ac8223f136660c6582d22a3f88c9f8c2d78023",
+    "bytes": 8228,
+    "source": "OpenMM CUDA independent E.coli DHFR MD runner; refreshed with periodic progress checkpoints",
+    "added": "2027-01-01T22:54:51",
+    "note": "refreshed 2027-01-01 after committed update 4ba0e16 periodic progress checkpoints; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_three_enzymes_report.md",
+    "sha256": "b5e428bde83b1578eeb07c6e730424720b7211185a0bc6d9bbb402b93baad95c",
+    "bytes": 2230,
+    "source": "three-enzyme SLAE x ENSEMBITS residual convergence evidence; canonical corrected version",
+    "added": "2027-01-01T22:54:51",
+    "note": "refreshed 2027-01-01 after committed update 6f91b90 corrected canonical numbers; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/novelty_scan_2027-01-01.md",
+    "sha256": "9b7cb92335c05ab9f49f8dbc3f32b213509f7b30b704ac00d7a788d59446cf6e",
+    "bytes": 8362,
+    "source": "bounded preliminary novelty scan; canonical corrected version",
+    "added": "2027-01-01T22:54:52",
+    "note": "refreshed 2027-01-01 after committed update 6f91b90 corrected canonical numbers; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/tier1_downstream_uses.md",
+    "sha256": "9097cfe0fd8d29fd1a636ff3b44a82bc2fa861ef9c4d338af48287bafd8787f4",
+    "bytes": 10575,
+    "source": "prioritized downstream applications for Tier1 candidate; canonical corrected version",
+    "added": "2027-01-01T22:54:52",
+    "note": "refreshed 2027-01-01 after committed update 6f91b90 corrected canonical numbers; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/tier1_consensus_scores_three_discovery_enzymes.csv",
+    "sha256": "8d3fc98157a6646cfc99d0bb066caafb068961c555d4ee6f73c451f5d8617414",
+    "bytes": 51589,
+    "source": "in-sample cross-model consensus residue scores, hypothesis-generating only; canonical corrected version",
+    "added": "2027-01-01T22:54:52",
+    "note": "refreshed 2027-01-01 after committed update a71ffef consolidate corrected outputs; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/audits/panel_and_estimator_audit.md",
+    "sha256": "daa97113af684000153d2ee27dcf2ee7b70c8dd0d48d71056154f08c8419ca64",
+    "bytes": 7593,
+    "source": "CPU runnable audits: estimator and panel construct/homology; refreshed with split audit",
+    "added": "2027-01-01T22:54:53",
+    "note": "refreshed 2027-01-01 after committed update 35748b7 split estimator audit; supersedes earlier registered snapshot"
+  },
+  {
+    "path": "05-analysis/research_directions_shortlist.md",
+    "sha256": "ac0087cc4676b270020e26b304aba1343867be60d1bd27c278312448eef5a198",
+    "bytes": 15308,
+    "source": "dual-core research directions shortlist; refreshed with per-item corrected-evidence status overlay",
+    "added": "2027-01-01T23:10:50",
+    "note": "refreshed 2027-01-01 takeover after chi1 correction; supersedes pre-correction snapshot"
+  },
+  {
+    "path": "CONCISE_REPORT.md",
+    "sha256": "b1b55aed2ec0540ee0de7e65f79a121bdb4ea03abb1ca618f71bda88c3284d67",
+    "bytes": 7036,
+    "source": "concise English status report by evidence tier, 2027-01-01; corrected chi1 version with refreshed rejected/next items",
+    "added": "2027-01-01T23:10:50",
+    "note": "refreshed 2027-01-01 takeover; all-rep proxy lifetimes and temporal status current"
+  },
+  {
+    "path": "05-analysis/results/slae_panel/cross_model_disagreement_report.md",
+    "sha256": "02f52edd691867edde30259f86918d86ac5cd11631e8d98412d9a0d2211e4eaa",
+    "bytes": 21175,
+    "source": "Tier0 exploratory ENSEMBITS-SLAE residual discordance report; corrected chi1 canonical version incl time-resolved analyses",
+    "added": "2027-01-01T23:10:50",
+    "note": "overwritten with corrected chi1 groups/rho/mobility/temporal values; old pre-correction numeric text superseded"
+  },
+  {
+    "path": "05-analysis/research_directions_agree_disagree.md",
+    "sha256": "5091679ec49dc05dd8a5e16667ac1f278c1416f82aef12c310b5c5fe37b646bb",
+    "bytes": 6691,
+    "source": "tracked directions for agreement (Tier1 candidate) and disagreement (Tier0); corrected chi1 canonical version incl temporal status",
+    "added": "2027-01-01T23:11:11",
+    "note": "refreshed 2027-01-01; corrected chi1CV means, withdrew unsupported width claim, flagged raw chi2/chi3 pending re-audit"
   }
 ]

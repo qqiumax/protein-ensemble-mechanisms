@@ -253,5 +253,15 @@
     "at": "2027-01-01T22:51:54",
     "stage": "S4",
     "msg": "Corrected DHFR exploratory lag cross-correlation corr(A_t,E_{t+lag}), lag+ means SLAE leads ENS, 5ns/window overlapping. Region means: Met20-end22-26 negative lags strong (lag-4 corr+.854,lag-3+.830) vs lag0+.119,positive lags negative => ENS leads SLAE descriptively. Cterm142-150 negative lags+.668/.754/.749 at-4/-3/-2,lag0+.486,positive weaker => ENS leads SLAE. FG119-123 weak negative lags-.33 to0, positive.13-.14 => no clear lead. Per-residue posthoc positive-lag corr>0.5/0.6 candidates42/159 including Ala143 lag1 .878,Glu17? etc, selection-biased. Overlapping windows/3 trajectories=>hypothesis only, not causal priming; does not support universal SLAE-first."
+  },
+  {
+    "at": "2027-01-01T22:55:01",
+    "stage": "S4",
+    "msg": "New session took over project. Refreshed 11 manifest entries whose registered snapshots predated committed work (chi1 axis-bug fix and corrected canonical outputs/scripts); manifest verify clean. Pre-correction numerical outputs remain superseded, not reinstated."
+  },
+  {
+    "at": "2027-01-01T23:11:11",
+    "stage": "S4",
+    "msg": "Takeover batch: refreshed shortlist status overlay, overwrote disagreement report with corrected chi1 canonical values, corrected agree_disagree chi1CV claim (withdrew unsupported SLAE-only elevated width; flagged raw chi2/chi3 pending re-audit), updated REPORT/STATUS_REPORT/CONCISE_REPORT, appended discovery_log correction record, refreshed NEXT_ACTIONS/continuation_state. Manifest re-registered. DHFR MD seed20271101 alive at 66.18ns/100ns 23:10:20; frozen validation not yet eligible."
   }
 ]
