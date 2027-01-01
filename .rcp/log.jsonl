@@ -183,5 +183,10 @@
     "at": "2027-01-01T22:17:30",
     "stage": "S4",
     "msg": "Corrected chi1 joint window SLAE-ENSEMBITS rebuilt: overall Spearman DHFR.195,RNase.286,2pu9.234; all17 windows positive each; ranges DHFR.034-.350,RNase.197-.473,2pu9.108-.417. Earlier window values(.231/.291/.250) superseded."
+  },
+  {
+    "at": "2027-01-01T22:26:34",
+    "stage": "S4",
+    "msg": "Corrected disagreement groups after chi1 fix: pooled n393 counts both-high20,ENS-only18,SLAE-only19,other336. Raw sidechain RMSF means ENS-only1.284, other1.402, SLAE-only1.643,both1.605; per-protein2pu9 reversed SLAE-only1.342<ENS-only1.379, RNase ENS-only1.388<SLAE2.037,DHFR1.157<1.55. Residual-sidechain rho corrected SLAEres.172 vs ENSres.017. Directional raw-mobility support survives pooled but much weaker than pre-fix; must not cite old sidechain partials. Files corrected csv/json."
   }
 ]
