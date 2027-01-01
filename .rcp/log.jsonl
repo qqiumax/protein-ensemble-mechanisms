@@ -223,5 +223,10 @@
     "at": "2027-01-01T22:47:11",
     "stage": "S4",
     "msg": "Corrected all-replica Hbond distance-proxy lifetimes (donor-acceptor<=3.5A,10ps frames) saved dhfr_top_hbond_distance_lifetimes_all_reps.csv. Ile14N-Thr123O occ.968 mean run.532ns max22.92ns frequent brief breaks654runs; Arg158N-Gln108O occ.941 mean.246ns max5.77 1247runs; Gly121N-Val119O occ.392 mean.0318ns max.50ns3670runs rapid flicker; Arg158NE-Ala107O occ.296 mean.429ns max5.03; Arg158NH2-Leu104O occ.301 mean.162 max3.75; Thr123OG1-Asp122O occ.270 mean.0709 max3.10; Ala143N-Asp142OD2 occ.182 mean.281 max2.49 vs N-Ser150OG occ.209 mean.0435; Ser148OG-His149ND1 occ.178 mean.133 max7.94. Geometry proxy not full angle H bond; repeated brief off events reduce mean run even at high occupancy."
+  },
+  {
+    "at": "2027-01-01T22:48:39",
+    "stage": "S4",
+    "msg": "Workflow fix per user: corrected outputs now overwrite canonical filenames; removed corrected/pilot duplicates and updated references. Added batch rule: finish coherent batch (analysis+overwrite canonical+verify+state/report+commit/push) before ending round. Confirmed remaining corrected/pilot files none."
   }
 ]

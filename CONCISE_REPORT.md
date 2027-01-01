@@ -3,7 +3,7 @@
 **Date:** 2027-01-01  
 **Status:** interim, exploratory, not peer reviewed. No result has reached Tier 2, and no biological mechanism is confirmed.
 
-> **Correction notice (2027-01-01, later update):** an axis bug was found and fixed in the χ1 circular-variance covariate. Corrected core Tier 1 full-trajectory Spearman values are DHFR +0.274, RNase A +0.390, `2pu9_A` +0.374; token-adjusted partials +0.274/+0.220/+0.248 (CIs exclude zero). The three-enzyme Tier 1 candidate survives, and corrected discovery DHFR region envelopes remain qualitatively unchanged. Exact agreement/disagreement group counts, temporal-handoff values and raw sidechain partial correlations in the body below are from the earlier covariate version and are pending rebuild; do not cite those secondary numbers until refreshed. See `05-analysis/results/slae_panel/cross_model_partial_token_controls_corrected.json` and discovery log correction entries.
+> **Correction notice (2027-01-01, later update):** an axis bug was found and fixed in the χ1 circular-variance covariate. Corrected core Tier 1 full-trajectory Spearman values are DHFR +0.274, RNase A +0.390, `2pu9_A` +0.374; token-adjusted partials +0.274/+0.220/+0.248 (CIs exclude zero). The three-enzyme Tier 1 candidate survives, and corrected discovery DHFR region envelopes remain qualitatively unchanged. Exact agreement/disagreement group counts, temporal-handoff values and raw sidechain partial correlations in the body below are from the earlier covariate version and are pending rebuild; do not cite those secondary numbers until refreshed. See `05-analysis/results/slae_panel/cross_model_partial_token_controls.json` and discovery log correction entries.
 
 ## Bottom line
 

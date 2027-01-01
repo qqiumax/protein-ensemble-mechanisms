@@ -4,10 +4,12 @@
 
 Read this file before acting on every goal round. Order: unfinished promises -> ready_now -> blocked_on. MD running is not a reason to skip ready CPU analyses. Before waiting, reconcile the previous round. Never cite superseded values as current.
 
+**Batch rule:** finish a coherent batch (analysis + overwrite canonical output path + verify + update state/report + commit/push) before ending the round. Rebuilt outputs overwrite the canonical filename; do not leave `_corrected`, `_v2`, or pilot duplicates beside stale canonical files.
+
 ## Ready now (no new MD needed)
 
 - [ ] Finish replacing stale pre-correction numeric sentences in long report/concise report/shortlist with corrected values; retain correction notice until complete.
-- [x] Rebuilt corrected token nuisance per-metric detailed JSON: `ensembits_token_nuisance_check_corrected.json`; corrected partials in `cross_model_partial_token_controls_corrected.json`.
+- [x] Rebuilt corrected token nuisance per-metric detailed JSON: `ensembits_token_nuisance_check.json`; corrected partials in `cross_model_partial_token_controls.json`.
 - [x] Mutagenesis priority table `dhfr_top_mutagenesis_priority.md` from raw χ/mobility/H-bond partners.
 - [x] All-replica full-trajectory donor–acceptor distance occupancy/lifetime/on-off proxy completed: `dhfr_top_hbond_distance_lifetimes_all_reps.csv` (not angle-resolved H-bond lifetime).
 - [ ] Update downstream/novelty memos to corrected consensus; do not reuse old triage list.
