@@ -208,5 +208,10 @@
     "at": "2027-01-01T22:42:47",
     "stage": "S4",
     "msg": "CPU physical dynamics per shortlist: full-trajectory chi1/chi2/chi3 rotamer transitions >60deg between saveds frames per ns. Group means chi1 ENS-only.470 vs SLAE-only.464 similar; chi2 ENS7.22>SLAE5.41 (noisy sparse); chi3 SLAE-only12.56 vs ENS6.24 but small n and high rates/noisy. Residual correlations near0: chi1 vsENS-.017 vsSLAE.092; chi2 vsENS-.001 vsSLAE.021; chi3 vsENS-.185 vsSLAE.023. Thus simple rotamer switch frequency does not explain representation-specific residuals; need dwell-time/occupancy and secondary structure/contact analyses. Files raw_rotamer_transition_rates.csv, cross_model_disagreement_with_transition_rates.csv."
+  },
+  {
+    "at": "2027-01-01T22:43:40",
+    "stage": "S4",
+    "msg": "Shortlist ENS-dominant physical test DSSP: 100 P100 frames x3reps each; mean transitions/ns DHFR.057-.059,RNase.039-.051,2pu9.025-.033. Group ENS-only mean.0709 median.0067;SLAE-only mean.0688 median.0133;both-high mean.0078 median0;other mean.0451 median0. Residual correlations ENS-.064,SLAE+.124,D-.173. Secondary-structure switching rare and does not explain ENS-only broadly; only few ENS-only high-rate outliers DHFR Ile94.423/Asp131.237,RNase His12.227,2pu9 Arg75.237. both-high low DSSP transitions despite high residual => loop collective amplitude not helix/sheet conversion."
   }
 ]
