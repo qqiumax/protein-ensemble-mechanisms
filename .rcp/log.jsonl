@@ -363,5 +363,10 @@
     "at": "2027-01-02T00:59:23",
     "stage": "S4",
     "msg": "Round28 overnight quiet: wrote protocol timewave_external_prediction_protocol.md registered; no new compute. Await MD/next T2 raw targets."
+  },
+  {
+    "at": "2027-01-02T01:02:34",
+    "stage": "S4",
+    "msg": "Round29 overnight raw targets extracted registered. Validator torsion mapping/NaN bugs fixed and unit-tested on discovery; no scoring incomplete MD. MD78.6ns/100 at00:59:39 done absent. commit/push."
   }
 ]

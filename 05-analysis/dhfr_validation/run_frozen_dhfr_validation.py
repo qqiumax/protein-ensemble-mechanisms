@@ -63,18 +63,24 @@ def load_run(d):
     assert len(rmsf) == len(cv) == len(rsa) == 159
     # Raw phi/psi across every available saved frame (100 ps spacing) for physical validation.
     phi_idx, phi = md.compute_phi(t); psi_idx, psi = md.compute_psi(t)
+    # Implementation fix 2027-01-02: mdtraj returns atom indices. Map the central
+    # residue atom of each torsion to its 0-based protein-residue index so the
+    # per-residue divergence matrix can be populated. Frozen regions/contrasts unchanged.
+    _atoms = list(t.topology.atoms)
+    phi_res = np.array([_atoms[int(i)].residue.index for i in phi_idx[:, 1]], dtype=int)
+    psi_res = np.array([_atoms[int(i)].residue.index for i in psi_idx[:, 0]], dtype=int)
     return {"coords": coords, "rmsf": rmsf, "chi1": cv, "rsa": rsa, "all_bb": bb,
-            "phi_idx": phi_idx, "phi": phi, "psi_idx": psi_idx, "psi": psi, "done": done}
+            "phi_idx": phi_idx, "phi": phi, "psi_idx": psi_idx, "psi": psi,
+            "phi_res": phi_res, "psi_res": psi_res, "done": done}
 
 
 def torsion_divergence(runs, kind):
     arrs = []
     for run in runs:
-        idx = run[f"{kind}_idx"]; ang = run[kind]
+        idx = run[f"{kind}_res"]; ang = run[kind]
         ms = np.sin(ang).mean(axis=0); mc = np.cos(ang).mean(axis=0)
-        # phi atom row is [C(i-1), N(i), CA(i), C(i)] -> residue i is column 1;
-        # psi atom row is [N(i), CA(i), C(i), N(i+1)] -> residue i is column 0.
-        arrs.append((idx[:, 1 if kind == "phi" else 0], ms, mc))
+        # idx is the 0-based residue-index array mapped from mdtraj atom indices in load_run.
+        arrs.append((idx, ms, mc))
     assert all(np.array_equal(arrs[0][0], x[0]) for x in arrs)
     res = arrs[0][0]
     msin = np.mean([x[1] for x in arrs], axis=0); mcos = np.mean([x[2] for x in arrs], axis=0)
@@ -83,7 +89,8 @@ def torsion_divergence(runs, kind):
     for j, ri in enumerate(res):
         per_res[j, int(ri)] = div[j]
     out = np.nanmean(per_res, axis=0)
-    assert np.isfinite(out).all()
+    # First residue has no phi and last residue has no psi by construction; keep those undefined entries as NaN so regional means ignore them. All defined residues must be finite.
+    assert np.isfinite(out[np.isfinite(out)]).all() and np.isfinite(out).sum() >= 157
     return out
 
 

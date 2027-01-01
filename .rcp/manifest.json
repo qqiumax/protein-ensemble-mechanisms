@@ -998,5 +998,53 @@
     "source": "round28 prespecified overnight protocol for model-derived temporal-wave prediction of external protein behavior",
     "added": "2027-01-02T00:59:22",
     "note": "no results; defines T1 independent frozen DHFR validation rigour, T2 raw region events, T3 experimental validation, baselines/gates"
+  },
+  {
+    "path": "05-analysis/scripts/extract_dhfr_raw_regional_dynamics.py",
+    "sha256": "afc900da46b522647b30ecde1241fae43626d30ec328b908b8f63daaa64cec07",
+    "bytes": 7889,
+    "source": "round29 overnight raw model-free regional dynamics target extraction from existing DHFR ATLAS trajectories",
+    "added": "2027-01-02T01:02:33",
+    "note": "no ENS/SLAE features; P100 raw contacts phi/psi circvar region RMSF drift; target table only no modeling"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_raw_regional_contacts_per_frame.csv",
+    "sha256": "817ff85ad79a84f73b19a098aa20196b39f53e2dd4ef766d2564dd2be1470c49",
+    "bytes": 37134,
+    "source": "round29 raw region-pair minimum CA contact distances per frame R1-R3 P100",
+    "added": "2027-01-02T01:02:33",
+    "note": "900 rows; CA proxy only; deterministic"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_raw_regional_dynamics_windows.csv",
+    "sha256": "3cbc282176a4955234f820f116018dabff6756b6e90ecfe9355b1cc66463fc46",
+    "bytes": 29843,
+    "source": "round29 raw regional window dynamics and drift summaries n153",
+    "added": "2027-01-02T01:02:33",
+    "note": "3 reps x17 overlapping windows x3 frozen regions; model-free target table"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_raw_residue_torsions_windows.csv",
+    "sha256": "0b493eff5147f90d94b507d145e8f257926c596f8aeba116caed1a89282e9ca8",
+    "bytes": 163904,
+    "source": "round29 raw per-residue phi/psi circular variance windows n1938",
+    "added": "2027-01-02T01:02:33",
+    "note": "raw targets only"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_raw_regional_dynamics_metadata.json",
+    "sha256": "6bf899ace690638f39fb825878cdb73de5e22eeb6c32582d696a97dc418fc269",
+    "bytes": 2111,
+    "source": "round29 metadata/caveats raw targets",
+    "added": "2027-01-02T01:02:34",
+    "note": "no predictive claim"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_raw_regional_dynamics.log",
+    "sha256": "7a60c4b976f91aaa2ce5f026641ed529505588445f2dc8542c5705fd58e10725",
+    "bytes": 492,
+    "source": "run log extract_dhfr_raw_regional_dynamics.py",
+    "added": "2027-01-02T01:02:34",
+    "note": "exit0 ~9s"
   }
 ]

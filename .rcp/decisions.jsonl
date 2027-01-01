@@ -262,5 +262,13 @@
     "stage": "",
     "decision": "round27时间波预测pilot（Tier0）：用非重叠20ns窗W1/5/9/13/17的模型残差E/A/C/D预测下一窗raw CA/BB RMSF。当前rawflex基线已解释R².855/LOPO+.844；加模型特征ΔR²≤.0013、LOPO变化≈0；逐transition Spearman弱且符号不一致|ρ|≤.13。结论仅否定此简单未来raw flexibility目标：没有证据显示这些残差是anticipatory time-wave predictor beyond当前rawflex；不否定区域loop/contact事件/实验动力学等其他外靶。结合mdCATH静态pilot阴性，暂停无靶blind pilots；等独立DHFR MD完成/具体外部预测protocol。模型依赖可接受，但尚无validated predictive feature。",
     "why": "用户务实接受模型衍生信号用于外部预测；需要实际预测检验而不是再内省。该pilot给清晰阴性边界，避免继续包装时间波为预测器"
+  },
+  {
+    "at": "2027-01-02T01:02:34",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round29 overnight: 提取model-free DHFR discovery raw区域动态target表（contacts/torsion/region RMSF/global drift）备用T2预测；审计frozen validator发现并修复两个实现bug：mdtraj原子索引误当residue index、末端phi/psi NaN断言。未改冻结定义/阈值；unit test通过。未对未完成MD评分。",
+    "why": "夜间为独立MD完成和T2 temporal prediction做无副作用准备，避免正式validator运行时崩溃或误映射；保持冻结规则不变"
   }
 ]

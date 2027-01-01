@@ -1,0 +1,136 @@
+{
+ "tier": "Tier0 model-free raw target extraction only; no associations/model features computed",
+ "script": "05-analysis/scripts/extract_dhfr_raw_regional_dynamics.py",
+ "source": "ATLAS v2 3dau_A R1-R3 raw all-atom fit.xtc P100 frames",
+ "regions_1based": {
+  "Met20_end": [
+   22,
+   26
+  ],
+  "FG_core": [
+   119,
+   123
+  ],
+  "Cterm": [
+   142,
+   150
+  ]
+ },
+ "windows_overlapping_20ns_step5ns": [
+  [
+   1,
+   20
+  ],
+  [
+   6,
+   25
+  ],
+  [
+   11,
+   30
+  ],
+  [
+   16,
+   35
+  ],
+  [
+   21,
+   40
+  ],
+  [
+   26,
+   45
+  ],
+  [
+   31,
+   50
+  ],
+  [
+   36,
+   55
+  ],
+  [
+   41,
+   60
+  ],
+  [
+   46,
+   65
+  ],
+  [
+   51,
+   70
+  ],
+  [
+   56,
+   75
+  ],
+  [
+   61,
+   80
+  ],
+  [
+   66,
+   85
+  ],
+  [
+   71,
+   90
+  ],
+  [
+   76,
+   95
+  ],
+  [
+   81,
+   100
+  ]
+ ],
+ "n_window_rows": 153,
+ "n_contact_rows": 900,
+ "n_per_residue_torsion_rows": 1938,
+ "qc": {
+  "R1": {
+   "n_frames": 100,
+   "n_residues": 159,
+   "phi_count": 158,
+   "psi_count": 158,
+   "frames_times_first_last": [
+    1000.0,
+    100000.0
+   ]
+  },
+  "R2": {
+   "n_frames": 100,
+   "n_residues": 159,
+   "phi_count": 158,
+   "psi_count": 158,
+   "frames_times_first_last": [
+    1000.0,
+    100000.0
+   ]
+  },
+  "R3": {
+   "n_frames": 100,
+   "n_residues": 159,
+   "phi_count": 158,
+   "psi_count": 158,
+   "frames_times_first_last": [
+    1000.0,
+    100000.0
+   ]
+  }
+ },
+ "raw_metrics": [
+  "region CA RMSF within window (no global alignment beyond ATLAS fit coordinates)",
+  "CA circular variance of phi/psi within window per residue then mean over region",
+  "minimum CA distance between region pairs per frame and window summaries",
+  "global CA RMSD to first P100 frame via Kabsch and Rg for drift baselines"
+ ],
+ "limitations": [
+  "CA distance contacts only, not heavy-atom/H-bond/contacts with hydrogens",
+  "raw phi/psi gaps absent? mdtraj returns bonded dihedrals; regions fully covered",
+  "overlapping windows not independent",
+  "target table only; no predictive claim"
+ ]
+}

@@ -1,0 +1,4 @@
+R 1 done {'n_frames': 100, 'n_residues': 159, 'phi_count': 158, 'psi_count': 158, 'frames_times_first_last': [1000.0, 100000.0]} elapsed=3.0s
+R 2 done {'n_frames': 100, 'n_residues': 159, 'phi_count': 158, 'psi_count': 158, 'frames_times_first_last': [1000.0, 100000.0]} elapsed=5.8s
+R 3 done {'n_frames': 100, 'n_residues': 159, 'phi_count': 158, 'psi_count': 158, 'frames_times_first_last': [1000.0, 100000.0]} elapsed=8.7s
+wrote raw regional dynamics targets 153 900 1938 elapsed=8.7s
