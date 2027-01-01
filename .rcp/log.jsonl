@@ -348,5 +348,10 @@
     "at": "2027-01-02T00:51:49",
     "stage": "S4",
     "msg": "Goal round23 scoping written 05-analysis/prediction_benchmark_scoping.md; killed incomplete probe untracked draft/log removed; state/NEXT updated; no ENS/SLAE runs/downloads. Candidate BNGD raw geometry prediction pilot on local mdCATH single domain then multi-domain protocol. Manifest check commit push."
+  },
+  {
+    "at": "2027-01-02T00:56:27",
+    "stage": "S4",
+    "msg": "Goal round25 mdcath_bngd_pilot deterministic outputs fwd; single-domain model-free BNGD weak/negative vs baseline. User accepts model-derived signals for external prediction/explanation; state shifted to predictive utility with honest dependence. No downloads/new models; MD78.21ns at00:56:05 done absent. Manifest check"
   }
 ]

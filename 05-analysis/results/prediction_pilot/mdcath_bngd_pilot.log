@@ -1,0 +1,7 @@
+320K replica 0 frames 430 breaks 0 elapsed=0.5s
+320K replica 1 frames 450 breaks 0 elapsed=1.1s
+320K replica 2 frames 450 breaks 0 elapsed=1.5s
+320K replica 3 frames 440 breaks 0 elapsed=2.0s
+320K replica 4 frames 440 breaks 0 elapsed=2.7s
+columns ['bngd_total_rot_rms', 'bngd_within_rot_rms', 'bngd_between_rot_rms', 'bngd_rot_bw_ratio', 'bngd_total_trans_rms', 'bngd_within_trans_rms', 'bngd_between_trans_rms', 'bngd_trans_bw_ratio', 'bngd_total_own_dih_rms', 'bngd_total_nb_dih_rms', 'bngd_total_all_rms', 'bngd_within_all_rms', 'bngd_between_all_rms', 'bngd_all_bw_ratio', 'bngd_total_dih_rms', 'bngd_within_dih_rms', 'bngd_between_dih_rms', 'bngd_dih_bw_ratio']
+wrote pilot outputs elapsed=11.0s

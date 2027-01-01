@@ -902,5 +902,45 @@
     "source": "round23 prediction-benchmark scoping under user clarification: distill signals to model-free features BNGD and external/model-free prediction targets",
     "added": "2027-01-02T00:51:48",
     "note": "scoping only no results no new downloads; includes sources/links, local mdCATH existing asset inspection, recommended prediction question/kill criteria"
+  },
+  {
+    "path": "05-analysis/scripts/mdcath_bngd_pilot.py",
+    "sha256": "9b535f67a77e8853b72ca5a6d6d10f765d77d10abc3ad5cf06317dfa5d7fc7b0",
+    "bytes": 16599,
+    "source": "round25 model-free prediction feasibility pilot on existing local mdCATH domain1juvA00 raw320K backbone BNGD -> thermal RMSF",
+    "added": "2027-01-02T00:56:25",
+    "note": "standalone generic geometry no ENSEMBITS/SLAE imports/weights; single-domain within-domain pilot only; no downloads"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/mdcath_1juvA00_bngd_features.csv",
+    "sha256": "2045bf1227d3569ee7792e191fe19ecf6e8ccb04c5c1e1634cbb19ec7c5c6955",
+    "bytes": 76166,
+    "source": "round25 raw BNGD features and mdCATH RMSF targets per residue n193",
+    "added": "2027-01-02T00:56:25",
+    "note": "deterministic CSV hash stable"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/mdcath_1juvA00_bngd_pilot_summary.md",
+    "sha256": "bbb5204303475aa69a58049a8302393e1810c56552328fd5ac3cd06d97856a78",
+    "bytes": 4845,
+    "source": "round25 single-domain model-free prediction pilot summary: weak/negative incremental utility",
+    "added": "2027-01-02T00:56:26",
+    "note": "single domain feasibility only; not generalization/experimental; no ENS/SLAE features"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/mdcath_1juvA00_bngd_pilot_summary.json",
+    "sha256": "a9c4d4f20adc73dd06b6b6927365b851a31034f613cfb40de19d11385f512148",
+    "bytes": 14735,
+    "source": "machine-readable round25 pilot summary",
+    "added": "2027-01-02T00:56:26",
+    "note": "strict JSON; deterministic"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/mdcath_bngd_pilot.log",
+    "sha256": "f800c93fed8481ba530869539d563ec406554a02ba866d2bbc8e669442ce3079",
+    "bytes": 709,
+    "source": "run log mdcath_bngd_pilot.py",
+    "added": "2027-01-02T00:56:26",
+    "note": "exit0 deterministic_csv True ~11s"
   }
 ]
