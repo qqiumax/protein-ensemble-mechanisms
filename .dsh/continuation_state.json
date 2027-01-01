@@ -8,7 +8,7 @@
   ],
   "ready_now": [
     {"id": "replace_stale_numeric_sentences", "where": "REPORT.md CONCISE_REPORT.md 05-analysis/results/slae_panel/cross_model_three_enzymes_report.md 05-analysis/research_directions_agree_disagree.md", "note": "use corrected files; keep correction notices until replacement complete"},
-    {"id": "replace_stale_numeric_sentences", "where": "CONCISE_REPORT.md body", "note": "REPORT.md overwritten with corrected STATUS_REPORT content; concise report old body still needs rewrite"},
+    {"id": "update_downstream_and_novelty_memos", "where": "tier1_downstream_uses.md novelty_scan_2027-01-01.md research_directions_agree_disagree.md", "note": "REPORT.md and CONCISE_REPORT.md now overwritten with corrected content; check memo old numeric statements"},
     {"id": "hydrogen_bond_lifetimes", "where": "dhfr_top_raw_hbond_contact.json", "note": "mutagenesis priority table done in dhfr_top_mutagenesis_priority.md; continuous occupancy lifetimes not done"}
   ],
   "incomplete_promises": [],

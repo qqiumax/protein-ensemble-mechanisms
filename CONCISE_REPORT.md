@@ -1,85 +1,63 @@
-# Protein Ensemble Mechanisms — Concise Status Report
+# Protein Ensemble Mechanisms — Concise Corrected Report
 
-**Date:** 2027-01-01  
-**Status:** interim, exploratory, not peer reviewed. No result has reached Tier 2, and no biological mechanism is confirmed.
+**Date:** 2027-01-01 (after χ1 axis-bug correction). **Status:** interim, exploratory, not peer reviewed. No result is Tier 2 or proves a biological mechanism. “Tier 1 candidate” is the project's measurement-level candidate status.
 
-> **Correction notice (2027-01-01, later update):** an axis bug was found and fixed in the χ1 circular-variance covariate. Corrected core Tier 1 full-trajectory Spearman values are DHFR +0.274, RNase A +0.390, `2pu9_A` +0.374; token-adjusted partials +0.274/+0.220/+0.248 (CIs exclude zero). The three-enzyme Tier 1 candidate survives, and corrected discovery DHFR region envelopes remain qualitatively unchanged. Exact agreement/disagreement group counts, temporal-handoff values and raw sidechain partial correlations in the body below are from the earlier covariate version and are pending rebuild; do not cite those secondary numbers until refreshed. See `05-analysis/results/slae_panel/cross_model_partial_token_controls.json` and discovery log correction entries.
+## What was done
 
-## Bottom line
+- ATLAS v2 backbone/continuous analyses for DHFR (`3dau_A`), RNase A (`7rsa_A`), FTR catalytic chain (`2pu9_A`); ENSEMBITS tokens and pre-quantization latents; conventional covariates; SLAE embeddings for all three enzymes (R1–R3); raw φ/ψ, χ1–χ3, sidechain RMSF, DSSP, contacts, hydrogen-bond occupancy in DHFR; homology/construct audits; partial pretraining-ID audit.
+- A χ1 circular-variance axis bug was fixed. Corrected outputs overwrite canonical filenames; old pre-correction numerical outputs must not be cited. Independent E. coli DHFR CUDA MD is running separately.
 
-The strongest **methodological/measurement-level** result is now a **Tier 1 candidate signal**: the continuous ENSEMBITS latent residual is reproducible across independent split seeds and converges with independently pretrained SLAE plasticity residuals in three non-homologous enzymes. This is a moderate, partly token-coupled correlation—not proof of function or mechanism.
+## Conclusions that stand
 
-The most attractive **protein-specific** result remains the **DHFR time-wave pattern**, but it is still **Tier 0**. Its prediction was frozen before validation data existed; new independent E. coli DHFR trajectories are running and no validation result exists yet.
+### 1. Measurement-level Tier 1 candidate: continuous ENSEMBITS latent residual converges with SLAE plasticity
 
-## Evidence grading used here
-
-- **Tier 0 — lead:** exploratory observation, often single-protein/post hoc; useful for hypotheses only.
-- **Tier 1 — candidate signal:** stable to resampling, not exhausted by obvious trivial confounds, supported by at least one relatively independent orthogonal readout, and replicated in the same direction in at least two proteins/independent datasets with effect sizes.
-- **Tier 2 — validated/generalizable signal or mechanism evidence:** held-out protein or independent trajectories/force fields/experiments reproduce it, and/or external functional enrichment exceeds matched baselines, and/or perturbation produces the predicted functional/dynamic change.
-
-## Current conclusions by tier
-
-### Tier 1 candidate — continuous ENSEMBITS latent residual (measurement level only)
-
-**Claim.** After local Cα-RMSF/χ1/RSA adjustment, residue-level continuous ENSEMBITS latent divergence has a reproducible residual component shared with independently pretrained all-atom SLAE angular-plasticity residuals.
-
-| Protein | Residues | SLAE residual vs ENSEMBITS residual, Spearman (bootstrap 95% CI) | Positive 20 ns windows | Token-adjusted partial ρ (95% CI) |
+| Protein | Full-trajectory Spearman (bootstrap 95% CI) | Token-adjusted partial ρ (95% CI) | Window overall ρ | Positive windows |
 |---|---:|---:|---:|---:|
-| E. coli DHFR `3dau_A` | 159 | +0.321 (0.175–0.453) | 17/17 | +0.339 (0.198–0.475) |
-| FTR catalytic chain `2pu9_A` | 110 | +0.355 (0.158–0.525) | 17/17 | +0.213 (0.031–0.384) |
-| Bovine RNase A `7rsa_A` | 124 | +0.394 (0.231–0.535) | 17/17 | +0.234 (0.068–0.393) |
+| DHFR | +0.274 (0.126–0.407) | +0.274 (0.135–0.416) | +0.195 | 17/17 |
+| RNase A | +0.390 (0.233–0.531) | +0.220 (0.048–0.379) | +0.286 | 17/17 |
+| 2pu9_A | +0.374 (0.185–0.532) | +0.248 (0.067–0.409) | +0.234 | 17/17 |
 
-**Why Tier 1:** continuous `BW_z` rankings are stable to independent split seeds (DHFR ρ≈0.979; RNase ρ≈0.985); conventional covariates, raw φψ variance, residue type/termini and nine same-encoder token metrics were tested; SLAE residual convergence replicates in three different non-homologous enzymes.
+Both models are independently pretrained, but read the same trajectories. RNase/2pu9 residuals partly track same-encoder token rarity/instability (L0 rarity vs ENS residual +0.541/+0.373; DHFR weak +0.030); token-adjusted partial correlations remain positive. Continuous residual is not simply local RMSF/χ1/RSA or raw φψ circular variance. This is a moderate measurement-level candidate, not mechanism.
 
-**Important limitations:** Effects are moderate. Token metrics explain part of the RNase/2pu9 signal; all nine metrics combined attenuate cross-model ρ to ≈0.21–0.34, though CIs remain above zero. ENSEMBITS and SLAE read the same trajectories, so convergence may reflect shared physical motion. SLAE training overlap is unaudited. The same-encoder rDET→`BW_z` association is partly circular and is **not** used as confirmation.
+### 2. DHFR discovery temporal envelopes remain a Tier 0 lead after correction
 
-### Tier 0 — DHFR time-resolved residual waves (most attractive specific result)
+Corrected region residual-z: Met20-end22–26 rises to ≈+2.65 early/mid then declines; FG-core119–123 peaks ≈+2.52 late and stays high; C-term142–150 remains elevated ≈+1.7–1.9. They aligned with same-discovery raw inter-loop contact and φψ changes, but independent newly generated MD has not yet completed, so this is not validated.
 
-In discovery ATLAS `3dau_A` R1–R3, the windowed ENSEMBITS residual showed sequential envelopes over:
+### 3. Corrected DHFR consensus top shifts to FG/C-terminal contact loops
 
-- Met20-end 22–26: rises early/mid, peaks ≈36–55 ns, later declines;
-- FG-core 119–123: low early, turns positive, peaks ≈61–80 ns;
-- C-terminal 142–150: rises early and remains elevated.
+Raw C top: Gly121, Ala143, Asp122, Glu120, Thr123, His149, Tyr111, Asp142. Token-adjusted top: Ala143, Gly121, Thr123, Arg158, Pro25, Tyr111. In-sample Tier 0 triage, not validated functional sites.
 
-The pattern was robust to independent split seeds and 10 vs 20 ns windows. Region timing did not simply follow regional RMSF. Same-window raw outputs aligned: inter-loop minimum Cα distance between 22–26 and 142–150 showed replica-dependent closed/open separation; raw φ/ψ replica divergence correlated with residual envelopes (FG-core ρ≈+0.895; Met20-end ≈+0.576; C-term ≈+0.605).
+### 4. Raw DHFR networks yield concrete perturbation hypotheses
 
-**Why still Tier 0:** regions/phases were selected after seeing residual peaks and checked in the same trajectories. This is strong internal coherence, not independent validation. Predictions are frozen in `05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json`; new E. coli DHFR trajectories are the held-out test.
+- **Gly121:** no sidechain; backbone contact/H bond to Val119, packing Val13/Val16/Thr15/Thr123. Backbone/packing geometry node.
+- **Ala143:** no sidechain rotamer; backbone H bonds Asp142/His149/Ser150; contacts Leu141, Ala147–Ser151.
+- **Thr123:** N-terminal12–16 backbone H bonds; OG1–Asp122 dynamic H bond; links Gly121/His124/His125.
+- **Arg158:** multivalent H-bond/salt-bridge hub involving residues104–108, Glu129, Asp132, Arg159; χ2/χ3 plastic.
+- **Glu120:** high χ3/sidechain mobility and suggestive SLAE→ENS temporal handoff; no persistent H bond at ≥5%, transient candidate.
+- **His149:** C-term↔Met20-end/β-sheet packing contacts; lower persistent-H-bond counts.
 
-### Tier 0 — RNase A temporal regime and persistent hotspots
+All-distances proxy lifetimes (donor–acceptor ≤3.5 Å, not full angle-resolved H-bond lifetimes) were computed for R1–R3. Thr123 backbone Ile14 N→O occupancy≈96.8%, longest continuous run≈22.9 ns; Arg158 N→Gln108 O≈94.1%; Arg158 sidechain–Ala107/Leu104 contacts are faster, mean runs≈0.43/0.16 ns; Gly121–Val119 flickers rapidly (mean≈0.032 ns, occupancy≈39%).
 
-RNase A median `BW_z` rises from ≈1.24 to ≈2.9 across time windows with highly persistent residue rankings. The global rise is largely conventional drift: it tracks mean raw Cα RMSD (Spearman ≈0.966) and global raw φψ divergence (≈0.801). Persistent residual hotspots include Gln101, Val118, Ser32 and others; they overlap SLAE hotspots (e.g. Ser15, Gln28, Asp14, Gln101). They are hypothesis-generating, not a new global mechanism; global `BW_z` elevation must not be equated with functional dynamics.
+### 5. Agreement/disagreement structured but moderate, Tier 0
 
-### Tier 0, substantially weakened — `2pu9_A` active-site cluster
+Corrected groups: both-high20, ENS-only18, SLAE-only19, other336. Raw sidechain RMSF means ENS-only1.284<other1.402<SLAE-only1.643, both-high1.605 Å; direction pooled but 2pu9 reverses slightly. Temporal disagreement mean|D_t|≈0.95–0.98, many persistent/intermittent residues; DHFR Gly121 SLAE-dominant early14/17 windows, Glu120 switches SLAE→ENS from window9. These are hypothesis-generating.
 
-ENSEMBITS high-residual/strict-rDET residues and SLAE high residuals converge on Glu77–Met81, including annotated redox/Fe–S-site residues Cys78/His79/Cys80. However, CPU raw-geometry audit shows the protein-only ATLAS trajectories contain free CYS thiols and no Fe–S cofactor. Cys50–Cys80 Sγ–Sγ medians are ≈4.2/5.0/4.1 Å (R1/R2/R3), with zero fraction below 3 Å; the Cys78 cluster collapses in R3 relative to R1/R2. The high signal may therefore reflect **cofactor-free local relaxation**, not native holoenzyme/redox dynamics. Functional interpretation requires holo/oxidized-state simulation or experiments.
+## Rejected / downgraded / not supported
 
-### Tier 0 / downgraded or negative findings
+- Strict discrete rDET as robust main signal: sparse and partly circular with continuous latent; auxiliary only.
+- Continuous signal explained only by RMSF/χ1/RSA/raw φψ: rejected; not fully explained.
+- High BW automatically functional/novel mechanism: rejected; RNase global drift follows raw RMSD/globalφψ and can be relaxation.
+- 2pu9 active cluster proves native redox/FeS mechanism: downgraded; protein-only free thiols, no FeS/disulfide geometry, R3 cluster collapse artifact alternative.
+- Rotamer transition rate explains SLAE-selective residual: not supported (χ1 flip rates similar; correlations near zero/noisy).
+- DSSP secondary-structure switching explains ENS-selective residual broadly: not supported; only few outliers (Ile94,Asp131,His12,Arg75); both-high median transitions0.
+- SLAE-only uniformly higher raw sidechain mobility: weakened, not universal per protein.
+- χ1 alone sufficient for SLAE plasticity: rejected; sidechain displacement/χ2/χ3 contributes.
 
-- **Strict discrete L0 rDET is sparse and unstable as a primary signal:** DHFR 1/159, RNase 15/124, `2pu9_A` 9/110. DHFR's only hit, Glu80, is not a high continuous-residual site. Treat discrete tokens as auxiliary, not the main readout.
-- **Continuous latent residual is not simple local flexibility:** across the three new enzymes, raw full-trajectory φ+ψ circular variance correlates with latent residual z at only +0.175 (DHFR), −0.091 (RNase) and −0.309 (`2pu9_A`). This supports non-redundancy with coarse torsion variance, not functionality.
-- **SLAE raw plasticity is partly conventional:** it correlates with Cα RMSF/RSA; only the SLAE residual is used for cross-model convergence.
-- **Global `BW_z` scale can report ordinary drift:** RNase demonstrates that a rising whole-protein latent-divergence curve can largely track raw structural relaxation.
-- **No universal temporal law:** DHFR shows localized waves; RNase shows global drift plus persistent hotspots; `2pu9_A` shows a persistent cluster with moderate late drift. These are descriptive regime differences.
+## Not yet done / next
 
-## Cross-cutting audits
+1. Complete independent DHFR MD and frozen validation; six queued seeds only two cohorts, formal frozen Holm power requires ≥6 cohorts all positive; second structure1RX7+CHARMM36 prepared but not run.
+2. Temporal lead–lag with non-overlapping windows/independent trajectories; predictive future local rearrangement only after event validation.
+3. External NMR S²/HDX coverage and functional/allosteric benchmarks; held-out panel after masking tags and family grouping.
+4. Side-chain transition-rate results are raw dynamics context, not mechanism; hydrogen-bond on/off rates above are geometric proxies.
 
-- The six analyzed proteins are pairwise non-homologous (global sequence identity 0–11.5%; distinct ECOD families).
-- Exact target PDB IDs are absent from both BioEmu-CATH training archives (1,043 + 50 domain directories) and all 16,972 MISATO split IDs. This rules out direct exact-ID overlap only; homolog/CATH H-superfamily overlap and SLAE training overlap remain unresolved.
-- Initial bounded literature scan found closely related prior work: TokenMD shows structure-token semantic redundancy/synonyms recapitulate flexibility; structure-tokenizer benchmarks and PLM allosteric-residue prediction are active fields. The plausible novelty is narrow: a controlled cross-representation continuous-residual convergence result, not a new concept or mechanism.
-
-## Immediate next steps
-
-1. **Complete the frozen DHFR validation.** New explicit-solvent E. coli DHFR trajectories are running sequentially on one OpenMM CUDA worker (amber14/TIP3P, 300 K/1 bar, fresh velocities/solvent). At 2027-01-01 20:48, seed20271101 was at ≈46.3 ns/100 ns, ≈200 ns/day. Six queued seeds form only two non-overlapping triplicate cohorts; the frozen cohort-level sign-flip plus Holm rule needs at least six cohorts (18 trajectories) all positive for minimum adjusted p<0.05. Additional seeds are required. Second starting structure 1RX7 (Cα RMSD≈1.37 Å from discovery start) and CHARMM36/TIP3P build were CPU-validated, but second-condition dynamics is not yet running.
-2. **After completion, run only the frozen analysis** (`run_frozen_dhfr_validation.py`): three primary contrasts, template shape, raw φψ/contact associations, negative controls, cohort-level CIs and Holm-adjusted tests. Report independent replication honestly even if underpowered; do not reselect regions/windows.
-3. **Move the Tier 1 candidate toward Tier 2:** test the frozen cross-model consensus score in genuinely held-out non-homologous proteins; compare against external allosteric/regulatory-site labels and matched RMSF/RSA/residue-type controls; require added value beyond single-model scores and existing predictors. Longer-term, test cryptic-pocket labels or mutation-effect data.
-4. **Prioritize experiments with plausible impact.** DHFR loop-interface sites are natural candidates for perturbation/NMR/HDX tests; RNase polar loop hotspots are secondary. `2pu9_A` should wait for holo/redox-state validation. Current in-sample consensus rankings (DHFR: Asp142/Gly121/Asp122/Ala143/Asn23/Ser150; RNase: Gln101/Ser15/Gln28/Asp14) are hypothesis-generating only.
-5. **Practical near-term downstream use:** the cross-model heterogeneity score can serve as a simulation QC/triage metric for local relaxation or missing-cofactor artifacts, while external predictive utility is being established.
-
-## Key references and internal records
-
-- Full report: `REPORT.md`; discovery history: `05-analysis/discovery_log.md`.
-- Frozen DHFR prediction: `05-analysis/frozen_predictions/dhfr_time_envelopes_v1.json`.
-- Cross-model evidence: `05-analysis/results/slae_panel/cross_model_three_enzymes_report.md`.
-- CPU geometry audits: `05-analysis/results/cpu_geometry_2pu9/README.md`; `05-analysis/results/cpu_dihedral_audit/README.md`.
-- Downstream plan/novelty scan: `05-analysis/tier1_downstream_uses.md`; `05-analysis/novelty_scan_2027-01-01.md`.
-- ENSEMBITS: Shi & Oliver, arXiv:2605.13789. SLAE: Chen et al., DOI 10.1101/2025.10.03.680398. TokenMD: Liu et al., arXiv:2511.10056.
+Canonical corrected outputs are in `05-analysis/results/slae_panel/` with no `_corrected` duplicates. Full Chinese status: `REPORT.md`/`05-analysis/STATUS_REPORT.md`.

@@ -233,5 +233,10 @@
     "at": "2027-01-01T22:49:08",
     "stage": "S4",
     "msg": "Per overwrite canonical preference: REPORT.md overwritten with corrected STATUS_REPORT content; verified no old rho .321/.355/.394/.339/.231 values remain. CONCISE_REPORT body still stale warning pending rewrite."
+  },
+  {
+    "at": "2027-01-01T22:49:38",
+    "stage": "S4",
+    "msg": "CONCISE_REPORT.md overwritten with corrected English report; old stale numbers/pending warning removed. REPORT and CONCISE canonical now corrected. Remaining ready: update downstream/novelty/agree-disagree memo old numeric statements."
   }
 ]

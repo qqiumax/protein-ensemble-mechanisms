@@ -9,7 +9,7 @@ Read this file before acting on every goal round. Order: unfinished promises -> 
 ## Ready now (no new MD needed)
 
 - [x] `REPORT.md` overwritten with corrected `STATUS_REPORT.md` canonical content (pre-correction long version only in git history).
-- [ ] Rewrite `CONCISE_REPORT.md` body with corrected numbers; stale old body still carries a warning and must not be cited.
+- [x] `CONCISE_REPORT.md` overwritten with corrected English report; old pre-correction body only in git history.
 - [x] Rebuilt corrected token nuisance per-metric detailed JSON: `ensembits_token_nuisance_check.json`; corrected partials in `cross_model_partial_token_controls.json`.
 - [x] Mutagenesis priority table `dhfr_top_mutagenesis_priority.md` from raw χ/mobility/H-bond partners.
 - [x] All-replica full-trajectory donor–acceptor distance occupancy/lifetime/on-off proxy completed: `dhfr_top_hbond_distance_lifetimes_all_reps.csv` (not angle-resolved H-bond lifetime).
