@@ -283,5 +283,10 @@
     "at": "2027-01-01T23:41:08",
     "stage": "S4",
     "msg": "Goal round4 done: audit_backbone_geometry_collective.py + summarize_backbone_geometry_collective.py deterministic. ENS-only helix occupancy .652 vs other .283 perm p<.0001; bb degree rho helix+.666/coil-.595; base OLS ENS +.429 p=.038 -> +DSSP helix+strand −.269[-.679,+.140] p=.197 R2.341->.681 => round3 ENS-only backbone lead withdrawn as alpha-helix-confounded. Collective PCA top10 fraction adjusted ENS+.011 p=.597, SLAE−.031 p=.250; RMS ENS+.048 p=.080; matched CIs include0; isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only. Single ENS checkpoint only, no fabricated ablation. Docs section10/reports/state/manifest updated check0; commit/push."
+  },
+  {
+    "at": "2027-01-01T23:46:26",
+    "stage": "S4",
+    "msg": "Goal round5 done: helix_stratified_representation_audit.py deterministic -> helix_stratified_representation_summary.md/json/log. ENS-only helix-dominant12/18 vs other95/336 OR5.07 p=.00116; SLAE4/19 p=.606 both5/20 p=1. No global continuous residual helix bias adjusted H_occ OLS ENS+.014 p=.914, SLAE-.049 p=.657,D+.063 p=.658. Helix tokens overall more unstable L0div.491 vs coil.380/strand.429 BUT helical ENS-only L0 agreement.833 vs other helix.681 diff+.152 CI[-.030,+.309], divergence.333 vs.463 diff-.130 CI[-.401,+.163], L1/L2 diffs CIs include0. Token–residual coupling generic: L0div vs ENS ρ+.383 helix/+.335 nonhelix, SLAE+.314/+.261,D+.135/+.071 Fisher z p≥.19; OLS L0div main ENS+.740/SLAE+.601 positive both, interaction with H_occ null p=.778/.978/.831. Verdict no support global helix bias/helix-specific token-instability artifact; high continuous ENS residual with stable tokens compatible with but not proof of representation-specific sensitivity; single checkpoint no ablation. Docs section11/reports/state/manifest updated check0; commit/push."
   }
 ]
