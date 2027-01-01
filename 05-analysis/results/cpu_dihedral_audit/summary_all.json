@@ -1,0 +1,512 @@
+[
+  {
+    "chain": "3dau_A",
+    "n": 159,
+    "spearman": {
+      "phi_cv_mean": {
+        "BW_z": {
+          "rho": 0.032650347831245936,
+          "n": 158
+        },
+        "resid_z": {
+          "rho": 0.047868820537940455,
+          "n": 158
+        },
+        "CA_RMSF_A": {
+          "rho": -0.05801244069070325,
+          "n": 158
+        },
+        "rsa_median": {
+          "rho": -0.1151577985367203,
+          "n": 158
+        },
+        "chi1_zero_filled": {
+          "rho": -0.15129988005574768,
+          "n": 158
+        }
+      },
+      "psi_cv_mean": {
+        "BW_z": {
+          "rho": 0.21114946323089817,
+          "n": 158
+        },
+        "resid_z": {
+          "rho": 0.13893625857408204,
+          "n": 158
+        },
+        "CA_RMSF_A": {
+          "rho": 0.2314093212384709,
+          "n": 158
+        },
+        "rsa_median": {
+          "rho": 0.1355383769799611,
+          "n": 158
+        },
+        "chi1_zero_filled": {
+          "rho": -0.017399013379874928,
+          "n": 158
+        }
+      },
+      "raw_phi_psi_cv_sum": {
+        "BW_z": {
+          "rho": 0.23066689820700947,
+          "n": 157
+        },
+        "resid_z": {
+          "rho": 0.175131326788184,
+          "n": 157
+        },
+        "CA_RMSF_A": {
+          "rho": 0.17392814393540026,
+          "n": 157
+        },
+        "rsa_median": {
+          "rho": 0.06911821827416172,
+          "n": 157
+        },
+        "chi1_zero_filled": {
+          "rho": -0.08932501726364488,
+          "n": 157
+        }
+      }
+    },
+    "top10_raw_dihedral_percentile_of_latent_top12": [
+      {
+        "resid": 142,
+        "resname": "ASP",
+        "resid_z": 2.3602,
+        "BW_z": 3.1992,
+        "raw_phi_psi_cv_sum": 1.0332,
+        "raw_dihedral_percentile": 97.4522
+      },
+      {
+        "resid": 5,
+        "resname": "ILE",
+        "resid_z": 2.2566,
+        "BW_z": 2.4141,
+        "raw_phi_psi_cv_sum": 1.0144,
+        "raw_dihedral_percentile": 38.8535
+      },
+      {
+        "resid": 91,
+        "resname": "ILE",
+        "resid_z": 2.0242,
+        "BW_z": 2.2973,
+        "raw_phi_psi_cv_sum": 1.0269,
+        "raw_dihedral_percentile": 85.9873
+      },
+      {
+        "resid": 94,
+        "resname": "ILE",
+        "resid_z": 2.0216,
+        "BW_z": 2.3676,
+        "raw_phi_psi_cv_sum": 1.0206,
+        "raw_dihedral_percentile": 68.7898
+      },
+      {
+        "resid": 86,
+        "resname": "GLY",
+        "resid_z": 1.8562,
+        "BW_z": 2.8139,
+        "raw_phi_psi_cv_sum": 1.0156,
+        "raw_dihedral_percentile": 45.2229
+      },
+      {
+        "resid": 122,
+        "resname": "ASP",
+        "resid_z": 1.8341,
+        "BW_z": 3.3061,
+        "raw_phi_psi_cv_sum": 1.0005,
+        "raw_dihedral_percentile": 2.5478
+      },
+      {
+        "resid": 26,
+        "resname": "ALA",
+        "resid_z": 1.7864,
+        "BW_z": 2.4421,
+        "raw_phi_psi_cv_sum": 1.0224,
+        "raw_dihedral_percentile": 76.4331
+      },
+      {
+        "resid": 45,
+        "resname": "HIS",
+        "resid_z": 1.7739,
+        "BW_z": 2.5094,
+        "raw_phi_psi_cv_sum": 1.0135,
+        "raw_dihedral_percentile": 35.0318
+      },
+      {
+        "resid": 120,
+        "resname": "GLU",
+        "resid_z": 1.7363,
+        "BW_z": 3.2061,
+        "raw_phi_psi_cv_sum": 1.0218,
+        "raw_dihedral_percentile": 73.8854
+      },
+      {
+        "resid": 85,
+        "resname": "CYS",
+        "resid_z": 1.7351,
+        "BW_z": 2.2903,
+        "raw_phi_psi_cv_sum": 1.0133,
+        "raw_dihedral_percentile": 34.3949
+      },
+      {
+        "resid": 13,
+        "resname": "VAL",
+        "resid_z": 1.6943,
+        "BW_z": 2.2192,
+        "raw_phi_psi_cv_sum": 1.0029,
+        "raw_dihedral_percentile": 6.3694
+      },
+      {
+        "resid": 131,
+        "resname": "ASP",
+        "resid_z": 1.6299,
+        "BW_z": 2.8184,
+        "raw_phi_psi_cv_sum": 1.0138,
+        "raw_dihedral_percentile": 36.9427
+      }
+    ]
+  },
+  {
+    "chain": "7rsa_A",
+    "n": 124,
+    "spearman": {
+      "phi_cv_mean": {
+        "BW_z": {
+          "rho": -0.1196489146276973,
+          "n": 123
+        },
+        "resid_z": {
+          "rho": -0.051624511485728296,
+          "n": 123
+        },
+        "CA_RMSF_A": {
+          "rho": -0.14161432201313023,
+          "n": 123
+        },
+        "rsa_median": {
+          "rho": -0.07029446286001728,
+          "n": 123
+        },
+        "chi1_zero_filled": {
+          "rho": -0.0925780102251426,
+          "n": 123
+        }
+      },
+      "psi_cv_mean": {
+        "BW_z": {
+          "rho": -0.10916923553159381,
+          "n": 123
+        },
+        "resid_z": {
+          "rho": -0.023906566405695787,
+          "n": 123
+        },
+        "CA_RMSF_A": {
+          "rho": -0.2681056609614219,
+          "n": 123
+        },
+        "rsa_median": {
+          "rho": -0.018663502340999085,
+          "n": 123
+        },
+        "chi1_zero_filled": {
+          "rho": -0.008870618724028856,
+          "n": 123
+        }
+      },
+      "raw_phi_psi_cv_sum": {
+        "BW_z": {
+          "rho": -0.18726724186358515,
+          "n": 122
+        },
+        "resid_z": {
+          "rho": -0.0912329283162768,
+          "n": 122
+        },
+        "CA_RMSF_A": {
+          "rho": -0.2644330697473077,
+          "n": 122
+        },
+        "rsa_median": {
+          "rho": -0.058974757204556194,
+          "n": 122
+        },
+        "chi1_zero_filled": {
+          "rho": -0.054305714353830664,
+          "n": 122
+        }
+      }
+    },
+    "top10_raw_dihedral_percentile_of_latent_top12": [
+      {
+        "resid": 32,
+        "resname": "SER",
+        "resid_z": 2.6453,
+        "BW_z": 12.4146,
+        "raw_phi_psi_cv_sum": 0.9805,
+        "raw_dihedral_percentile": 22.1311
+      },
+      {
+        "resid": 101,
+        "resname": "GLN",
+        "resid_z": 2.5451,
+        "BW_z": 8.0974,
+        "raw_phi_psi_cv_sum": 0.9969,
+        "raw_dihedral_percentile": 77.8689
+      },
+      {
+        "resid": 118,
+        "resname": "VAL",
+        "resid_z": 2.4763,
+        "BW_z": 10.1362,
+        "raw_phi_psi_cv_sum": 0.9974,
+        "raw_dihedral_percentile": 80.3279
+      },
+      {
+        "resid": 24,
+        "resname": "ASN",
+        "resid_z": 1.9725,
+        "BW_z": 9.5553,
+        "raw_phi_psi_cv_sum": 0.9841,
+        "raw_dihedral_percentile": 33.6066
+      },
+      {
+        "resid": 15,
+        "resname": "SER",
+        "resid_z": 1.9418,
+        "BW_z": 7.6241,
+        "raw_phi_psi_cv_sum": 0.9741,
+        "raw_dihedral_percentile": 12.2951
+      },
+      {
+        "resid": 80,
+        "resname": "SER",
+        "resid_z": 1.9235,
+        "BW_z": 6.2209,
+        "raw_phi_psi_cv_sum": 0.9925,
+        "raw_dihedral_percentile": 59.8361
+      },
+      {
+        "resid": 28,
+        "resname": "GLN",
+        "resid_z": 1.874,
+        "BW_z": 5.9229,
+        "raw_phi_psi_cv_sum": 0.9859,
+        "raw_dihedral_percentile": 40.1639
+      },
+      {
+        "resid": 88,
+        "resname": "GLY",
+        "resid_z": 1.7995,
+        "BW_z": 8.327,
+        "raw_phi_psi_cv_sum": 0.9885,
+        "raw_dihedral_percentile": 49.1803
+      },
+      {
+        "resid": 16,
+        "resname": "SER",
+        "resid_z": 1.6098,
+        "BW_z": 6.9093,
+        "raw_phi_psi_cv_sum": 0.988,
+        "raw_dihedral_percentile": 45.082
+      },
+      {
+        "resid": 14,
+        "resname": "ASP",
+        "resid_z": 1.4284,
+        "BW_z": 6.5605,
+        "raw_phi_psi_cv_sum": 0.9856,
+        "raw_dihedral_percentile": 39.3443
+      },
+      {
+        "resid": 18,
+        "resname": "SER",
+        "resid_z": 1.3414,
+        "BW_z": 6.9756,
+        "raw_phi_psi_cv_sum": 0.9828,
+        "raw_dihedral_percentile": 30.3279
+      },
+      {
+        "resid": 48,
+        "resname": "HIS",
+        "resid_z": 1.268,
+        "BW_z": 5.4416,
+        "raw_phi_psi_cv_sum": 0.9959,
+        "raw_dihedral_percentile": 75.4098
+      }
+    ]
+  },
+  {
+    "chain": "2pu9_A",
+    "n": 110,
+    "spearman": {
+      "phi_cv_mean": {
+        "BW_z": {
+          "rho": -0.042526179223426934,
+          "n": 109
+        },
+        "resid_z": {
+          "rho": -0.20813640997127236,
+          "n": 109
+        },
+        "CA_RMSF_A": {
+          "rho": 0.2920118617366324,
+          "n": 109
+        },
+        "rsa_median": {
+          "rho": 0.06094893893059031,
+          "n": 109
+        },
+        "chi1_zero_filled": {
+          "rho": 0.312181720013401,
+          "n": 109
+        }
+      },
+      "psi_cv_mean": {
+        "BW_z": {
+          "rho": -0.260485589843388,
+          "n": 109
+        },
+        "resid_z": {
+          "rho": -0.2811046242238903,
+          "n": 109
+        },
+        "CA_RMSF_A": {
+          "rho": 0.07071633768881476,
+          "n": 109
+        },
+        "rsa_median": {
+          "rho": -0.04882772680937819,
+          "n": 109
+        },
+        "chi1_zero_filled": {
+          "rho": -0.01841049079481102,
+          "n": 109
+        }
+      },
+      "raw_phi_psi_cv_sum": {
+        "BW_z": {
+          "rho": -0.21008507435670257,
+          "n": 108
+        },
+        "resid_z": {
+          "rho": -0.30903045719130773,
+          "n": 108
+        },
+        "CA_RMSF_A": {
+          "rho": 0.23293987634208846,
+          "n": 108
+        },
+        "rsa_median": {
+          "rho": 0.01952994750731182,
+          "n": 108
+        },
+        "chi1_zero_filled": {
+          "rho": 0.134396862065519,
+          "n": 108
+        }
+      }
+    },
+    "top10_raw_dihedral_percentile_of_latent_top12": [
+      {
+        "resid": 77,
+        "resname": "GLU",
+        "resid_z": 3.7796,
+        "BW_z": 11.4301,
+        "raw_phi_psi_cv_sum": 0.7807,
+        "raw_dihedral_percentile": 68.5185
+      },
+      {
+        "resid": 3,
+        "resname": "THR",
+        "resid_z": 2.7476,
+        "BW_z": 7.0308,
+        "raw_phi_psi_cv_sum": 0.7447,
+        "raw_dihedral_percentile": 2.7778
+      },
+      {
+        "resid": 2,
+        "resname": "LYS",
+        "resid_z": 2.7412,
+        "BW_z": 6.455,
+        "raw_phi_psi_cv_sum": 0.7402,
+        "raw_dihedral_percentile": 1.8519
+      },
+      {
+        "resid": 108,
+        "resname": "SER",
+        "resid_z": 2.2197,
+        "BW_z": 9.2181,
+        "raw_phi_psi_cv_sum": 0.7749,
+        "raw_dihedral_percentile": 46.2963
+      },
+      {
+        "resid": 72,
+        "resname": "MET",
+        "resid_z": 1.969,
+        "BW_z": 5.2589,
+        "raw_phi_psi_cv_sum": 0.7703,
+        "raw_dihedral_percentile": 30.5556
+      },
+      {
+        "resid": 6,
+        "resname": "ALA",
+        "resid_z": 1.9539,
+        "BW_z": 3.6245,
+        "raw_phi_psi_cv_sum": 0.7712,
+        "raw_dihedral_percentile": 35.1852
+      },
+      {
+        "resid": 78,
+        "resname": "CYS",
+        "resid_z": 1.9316,
+        "BW_z": 5.7069,
+        "raw_phi_psi_cv_sum": 0.7805,
+        "raw_dihedral_percentile": 65.7407
+      },
+      {
+        "resid": 80,
+        "resname": "CYS",
+        "resid_z": 1.8204,
+        "BW_z": 5.4238,
+        "raw_phi_psi_cv_sum": 0.7606,
+        "raw_dihedral_percentile": 15.7407
+      },
+      {
+        "resid": 81,
+        "resname": "MET",
+        "resid_z": 1.6502,
+        "BW_z": 4.2677,
+        "raw_phi_psi_cv_sum": 0.777,
+        "raw_dihedral_percentile": 53.7037
+      },
+      {
+        "resid": 4,
+        "resname": "LEU",
+        "resid_z": 1.3179,
+        "BW_z": 3.6757,
+        "raw_phi_psi_cv_sum": 0.7378,
+        "raw_dihedral_percentile": 0.9259
+      },
+      {
+        "resid": 79,
+        "resname": "HIS",
+        "resid_z": 1.3083,
+        "BW_z": 4.5756,
+        "raw_phi_psi_cv_sum": 0.7741,
+        "raw_dihedral_percentile": 44.4444
+      },
+      {
+        "resid": 75,
+        "resname": "ARG",
+        "resid_z": 1.2885,
+        "BW_z": 3.6984,
+        "raw_phi_psi_cv_sum": 0.781,
+        "raw_dihedral_percentile": 69.4444
+      }
+    ]
+  }
+]

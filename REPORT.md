@@ -60,6 +60,8 @@ The direction persisted in the two inherited proteins (`1utg_A` p≈0.0018; `4xo
 
 Continuous `BW_z` residue rankings were also stable to an independent split-seed set in both new enzymes: Spearman 0.979 (`3dau_A`, top-10% overlap 10/10) and 0.985 (`7rsa_A`, overlap 9/10). This is good measurement reliability but does not by itself establish functional meaning.
 
+A CPU-only raw full-trajectory audit across the three new enzymes found only weak/non-positive overlap between the continuous latent residual and local raw mainchain φ+ψ circular variance: Spearman +0.175 for DHFR, −0.091 for RNase A and −0.309 for `2pu9_A` (and +0.231/−0.187/−0.210 against `BW_z`). High-latent sites such as DHFR Asp122, RNase Ser32/Ser15 and 2pu9 Thr3/Cys80 are not raw-dihedral-variance top sites. This supports non-redundancy with a coarse local raw-torsion measure, not functionality; see `05-analysis/results/cpu_dihedral_audit/README.md`.
+
 ### 4.3 A substantial residual beyond conventional flexibility and chemistry
 
 Across four proteins and 365 residues, variance in `log(BW_z)` decomposed as:

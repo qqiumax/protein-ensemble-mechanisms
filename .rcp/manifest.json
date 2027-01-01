@@ -190,5 +190,13 @@
     "source": "CPU-only raw dihedral and cysteine SG geometry audit for 2pu9_A",
     "added": "2027-01-01T16:39:27",
     "note": ""
+  },
+  {
+    "path": "05-analysis/scripts/cpu_raw_dihedral_vs_latent_new_enzymes.py",
+    "sha256": "b52f03fccb3397bbcfc25d1ba7cf3321e8c10b2787e37a70f571b6b1a2fe06ad",
+    "bytes": 3155,
+    "source": "CPU-only cross-protein raw phi/psi circular variance vs latent residual audit",
+    "added": "2027-01-01T16:41:16",
+    "note": ""
   }
 ]

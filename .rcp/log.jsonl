@@ -103,5 +103,10 @@
     "at": "2027-01-01T16:39:27",
     "stage": "S4",
     "msg": "CPU-only 2pu9 geometry audit: latent residual not raw phi/psi variance (rho -0.31), but ATLAS protein-only trajectories have free CYS no disulfide: Cys50-Cys80 SG medians4.23/4.96/4.14A, none<3A. Cys78 cluster R3 collapsed (Cys78-Cys80 3.88A vs R1 6.88,R2 7.18). 2pu9 functional clue downgraded likely cofactor-free relaxation artifact. CUDA MD untouched."
+  },
+  {
+    "at": "2027-01-01T16:41:17",
+    "stage": "S4",
+    "msg": "CPU-only cross-protein dihedral audit: raw phi+psi CV vs latent residual z Spearman DHFR +0.175 (BW +0.231), RNase -0.091(BW -0.187), 2pu9 -0.309(BW -0.210). High-latent sites DHFR Asp122 percentile2.5, RNase Ser32 22.1/Ser15 12.3, 2pu9 Thr3 2.8/Cys8030.8? see file. Supports latent residual nonredundant with coarse raw torsion variance, not mechanism. GPU queue untouched."
   }
 ]
