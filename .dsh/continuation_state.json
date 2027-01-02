@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T12:50:00+08:00",
+  "updated": "2027-01-02T15:00:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Round34: first seed raw regional descriptive table saved; raw phenotype differs from discovery drift trends (Met20-Cterm closes vs opens; Cterm flexibility lower). No frozen model wave scoring; second seed running. Formal validation pending cohorts. Morning brief already delivered completion/not eligible.",
+  "current_phase": "Two independent DHFR seeds completed and verified (20271101,20271102); third seed20271103 running started14:55:36. No model waves/BW scored on singles/doubles. Formal frozen validation pending complete triple and more cohorts. Synthesis ledger updated.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -100,7 +100,7 @@
     "formal_validation_eligible": false,
     "reason": "single trajectory; requires completed triples/conditions/multi-cohort; no scoring performed"
   },
-  "next_seed": "20271102 running sequentially; done absent",
+  "next_seed": "20271103 started14:55:36; worker new PID launched; running",
   "first_seed_raw_descriptive": "Single completed seed raw regional behavior (no model waves/scoring): raw region CA RMSF new vs discovery-mean DHFR: Met20 .766 vs.791, FG .966 vs1.037, Cterm .728 vs1.321 A; Cterm raw phi/psi circvar lower (.027/.019 vs.076/.076). Met20-Cterm CA distance new decreases 5.57->4.55 A mean4.92SD~ whereas discovery increases4.82->7.88 A mean6.31; new FG-Cterm mean12.03 vs12.22 similar. Window correlation new-vs-discovery across17 overlapping windows: Met20-FG distance +.64, Met20 phi circvar+.60, FG psi+.51; Met20-Cterm contact −.78 (opposite trend), Cterm psi −.72, Cterm RMSF−.36. Descriptive single seed only; cannot confirm/refute frozen model waves; suggests discovery global drift/Cterm flexibility pattern not reproduced in this seed. Need eligible model validation/cohorts.",
   "md_health_check_20270102_1118": "Seed20271101 completed: T300.277±1.912K range292.88-308.13; density1.039±.003; PE-390286.9±612.3 kJ/mol drift last-first -87; KE61546±392; no NaNs; one |dT|10.06K within normal; aligned RMSF mean.803Å. Seed20271102 running72.8ns at11:18: T300.330±1.910K range294.12-306.97; density1.039±.003; PE-388044.7±598.7 drift-39.9; KE61212±389; speed221ns/day; no |dT|>10K; no NaN. Thermo looks healthy/stable; structural scientific validation pending triple.",
   "candidate_olddata_predictive_signals": [
@@ -124,5 +124,28 @@
   "round53_bone_side_interaction_proxy": "First cheap proxy for backbone-sidechain coupling: standardized product interactions of raw own backbone dihedral dispersion with chi1 circvar/sidechain RMSF/RSA and chi1*RSA added beyond B15. Joint F/Wald tests all n.s.: E p.707, A p.145, C p.467, D p.442; R2 gains tiny; LOPO all decreased (A .323→.308,C .231→.219,E−.021→−.051,D−.033→−.078). This coarse multiplicative interaction proxy does not support ENS/SLAE residual coupling beyond main effects; true time-resolved backbone-sidechain coupling (lag/canonical correlation) remains untested and would need raw trajectory angles. Saved bone_side_interaction_proxy_check.json. Not evidence models lack coupling, only product proxy null.",
   "round54_raw_chi1_transition_prediction": "Tested whether ENS/SLAE residual and temporal-shape features from old17 windows predict raw chi1 rotamer transition rate (log1p transitions/ns old ATLAS, n341 chi1-available residues) beyond strong traditional dynamic baseline chi1_circvar+chi1_occ_entropy+chi1_dominant_occ+CA_RMSF+sidechain_RMSF+RSA+chain FE. Baseline R2.544 LOPO.461. E/A/BW near zero: resid_z ΔR2.0037 p.117 LOPO.459; slae A Δ.0009 p.508 LOPO.448; BW Δ.0072 p.121 LOPO.458. Temporal shape small nominal negative coefficients: shape_E_sd Δ.008 p.035 LOPO.457; shape_C_sd Δ.0084 p.0475 LOPO.446; shape_D_max_abs Δ.0072 p.036 LOPO.469 tiny; most others no. No robust incremental prediction of raw rare rotamer transition rate beyond traditional occupancy/flexibility; rare-event idea not supported for this target on discovery. Saved raw_chi1_transition_prediction_check.json.",
   "round55_raw_temporal_backbone_chi1_coupling": "Built genuine raw time-block target: Ridge maps [sin/cos own phi/psi] -> [sin/cos chi1] at P100, 5 contiguous-block CV, clipped OOS R2>=0, averaged3 replicas, discovery3 proteins n336. Initial frame-index bug all frames clipped to last produced nonsense huge R2; fixed P100 indices100..10000 of10001 and reran. Raw coupling mean.045 median0,80/336>.05,24>.2; top DHFR7 .488,DHFR54 .477,2pu9_85 .407 consistent across reps -> genuine residue-level coupling heterogeneity exists raw. Model E/A/BW/temporal features vs coupling controlling traditional baseline (chi1 circvar,chi1 occupancy entropy,CA/sidechain RMSF,RSA,own/nb phi-psi dispersion): baseline R2.26 LOPO.205. No robust model increment: E Δ.016 p.065 LOPO.209; A Δ.011 p.184 LOPO.205; BW Δ.012 p.179 LOPO.188; shape_A_lag1 Δ.019 p.021 coef positive LOPO.207 (+.002 negligible); all other shape/geometry LOPO <=.209 mostly lower. Raw trans_rms rho.186 with coupling but no incremental significant. Raw backbone-chi1 time predictability real/heterogeneous but ENS/SLAE features do not robustly explain/predict beyond traditional marginals. Saved CSV/metadata/log/JSON; script registered.",
-  "representation_value_ledger": "Round56 wrote/registered 05-analysis/representation_value_ledger.md synthesizing rounds25-55: stable old N1-N14; independent seed raw flexibility rho.938/chi1rho.629 but nonlinear old RMSF baseline R2.699 removes model increments; strong traditional B12 including raw backbone phi-psi leaves only tiny translation increment A+.047/C+.019 LOPO3folds; chi2/chi3 entropy and product coupling proxy no; raw chi1 transitions baselineR2.544/LOPO.461 no model increment; genuine raw temporal backbone phi->chi1 coupling target mean OOS R2.045/80of336>.05/top.49 but model features no increment beyond baseline LOPO.205; DHFR seed1 completed100ns healthy, seed2~79.07ns at12:19 running, formal frozen wave pending eligible triple; graded claims/what cannot say/next decision."
+  "representation_value_ledger": "Round56 wrote/registered 05-analysis/representation_value_ledger.md synthesizing rounds25-55: stable old N1-N14; independent seed raw flexibility rho.938/chi1rho.629 but nonlinear old RMSF baseline R2.699 removes model increments; strong traditional B12 including raw backbone phi-psi leaves only tiny translation increment A+.047/C+.019 LOPO3folds; chi2/chi3 entropy and product coupling proxy no; raw chi1 transitions baselineR2.544/LOPO.461 no model increment; genuine raw temporal backbone phi->chi1 coupling target mean OOS R2.045/80of336>.05/top.49 but model features no increment beyond baseline LOPO.205; DHFR seed1 completed100ns healthy, seed2~79.07ns at12:19 running, formal frozen wave pending eligible triple; graded claims/what cannot say/next decision.",
+  "second_independent_run_completion": {
+    "seed": 20271102,
+    "done_status": "ok",
+    "done_mtime": "2027-01-02T14:55:36+08:00",
+    "checked_at": "2027-01-02T14:55:58+08:00",
+    "production_ps": 100000,
+    "wall_s": 41547.5,
+    "ns_per_day": 207.95,
+    "dcd_frames": 1000,
+    "atoms": 23857,
+    "residues": 7313,
+    "protein_residues": 159,
+    "protein_atoms": 2491,
+    "temperature_mean_K": 300.337,
+    "temperature_sd_K": 1.932,
+    "density_mean": 1.039009,
+    "density_sd": 0.002747,
+    "PE_mean": -388048.6,
+    "PE_sd": 595.6,
+    "nan_cells": 0,
+    "formal_validation_eligible": false,
+    "reason": "only2 completed seeds; need complete triple first"
+  }
 }

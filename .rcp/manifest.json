@@ -1288,11 +1288,19 @@
     "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
   },
   {
+    "path": "05-analysis/dhfr_validation/second_run_completion.md",
+    "sha256": "0f750a7200bee6f0f4b57afea3e847c78c68721b27b14c3a870ff9240152f885",
+    "bytes": 2504,
+    "source": "verified completion record of second independent DHFR MD seed20271102: status ok,1000frames,health stats; third seed started",
+    "added": "2027-01-02T14:56:18",
+    "note": "QC only; only2 completed no model scoring/formal validation yet"
+  },
+  {
     "path": "05-analysis/representation_value_ledger.md",
-    "sha256": "d513bf03cd57d67f1adcbacab9727d46a1892e22678d289210d3c819d61839db",
-    "bytes": 9684,
-    "source": "round56 synthesis ledger rounds25-55: stable findings, negative prediction/incremental tests, corrected strong-traditional baseline, pending DHFR frozen validation",
-    "added": "2027-01-02T12:19:43",
-    "note": "graded evidence; no new claims; guides next decisions"
+    "sha256": "98397edb82c279246c82ab6276d9f359816604ca7988e94bc5a85cb469ef54b5",
+    "bytes": 9758,
+    "source": "round56-61 synthesis ledger updated: seed20271102 completed verified and seed20271103 started",
+    "added": "2027-01-02T14:56:18",
+    "note": "pending status updated; graded evidence unchanged"
   }
 ]

@@ -46,7 +46,7 @@
 ## C. DHFR 时间波冻结验证状态（待完成）
 
 - 发现集探索性：SLAE A 区域时间波与 raw 局部柔性/global drift 强相关（Cterm A–raw CA RMSF +.93、Rg+.94；Met20 A–raw CA RMSF+.59）；ENS E 波不同（Met20 E 与 raw CA RMSF−.47、Rg−.64、contacts负），提示 E residual wave 不是 raw mobility 复刻；仍 discovery-only n17重叠窗口。
-- 独立 MD：seed20271101 完成100 ns，热力学健康；seed20271102运行中（2027-01-02 12:19约79.07ns，T300.33±1.91K，density1.039）；更多 seeds 顺序队列。**单条不做模型波/BW评分。至少完整三条才首次形成可分析 cohort；正式符号置换/Holm还需更多独立 cohort/条件。**
+- 独立 MD：seed20271101 完成100 ns，热力学健康；seed20271102已于2027-01-02 14:55:58完成并验证（status ok，1000帧，T300.337±1.932K，density1.039009±.002747，无NaN/持续漂移）；第三条 seed20271103于14:55:36启动。**单条不做模型波/BW评分。至少完整三条才首次形成可分析 cohort；正式符号置换/Holm还需更多独立 cohort/条件。**
 - 第一条 raw 表型：Cterm CA RMSF .728 vs discovery均值1.321Å；Met20–Cterm mean contact decreases5.57→4.55Å vs discovery increases4.82→7.88Å。单条 raw 描述性，不能确认/否定冻结模型波。
 - 冻结 validator 已完成实现修复与单测（torsion atom→residue mapping/terminal NaN、χ1 per-residue aggregation、P100 Kabsch alignment RMSF artifact 13.5→.803Å；signflip/Holm单测；frozen rules未动）；正式评分等待 eligible completed cohorts。
 
