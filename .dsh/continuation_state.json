@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T03:35:00+08:00",
+  "updated": "2027-01-02T11:25:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
   "current_phase": "Round34: first seed raw regional descriptive table saved; raw phenotype differs from discovery drift trends (Met20-Cterm closes vs opens; Cterm flexibility lower). No frozen model wave scoring; second seed running. Formal validation pending cohorts. Morning brief already delivered completion/not eligible.",
@@ -17,14 +17,14 @@
   ],
   "ready_now": [
     {
-      "id": "await_more_completed_seeds",
+      "id": "monitor_seed2_then_triple",
       "rank": 1,
-      "note": "Passively monitor sequential seeds; formal frozen validator only when completed independent triples/conditions exist. Second seed20271102 running (~12h). Do not score single seed or partial."
+      "note": "Watcher job pwsh-28780cc2814c45dc waits seed20271102 done.json; progress ~73ns at11:18. Once complete and third seed eventually available, one eligible triple; frozen formal significance needs more cohorts/conditions. Passive."
     },
     {
-      "id": "morning_brief",
+      "id": "prepare_temporal_shape_features_discovery",
       "rank": 2,
-      "note": "Morning first-result summary: first independent trajectory completed successfully and validator ready, but formal frozen temporal validation not yet eligible with one seed; clearly say no confirmation, next seeds running."
+      "note": "Optional quiet work while waiting: define model-derived temporal-shape/discordance-spike features from existing17-window E/A per residue; and raw contractility/substate targets; prespecify rare-event prediction before running. No blind fishing; wait independent seeds for validation."
     }
   ],
   "incomplete_promises": [],
@@ -102,5 +102,13 @@
   },
   "next_seed": "20271102 running sequentially; done absent",
   "first_seed_raw_descriptive": "Single completed seed raw regional behavior (no model waves/scoring): raw region CA RMSF new vs discovery-mean DHFR: Met20 .766 vs.791, FG .966 vs1.037, Cterm .728 vs1.321 A; Cterm raw phi/psi circvar lower (.027/.019 vs.076/.076). Met20-Cterm CA distance new decreases 5.57->4.55 A mean4.92SD~ whereas discovery increases4.82->7.88 A mean6.31; new FG-Cterm mean12.03 vs12.22 similar. Window correlation new-vs-discovery across17 overlapping windows: Met20-FG distance +.64, Met20 phi circvar+.60, FG psi+.51; Met20-Cterm contact −.78 (opposite trend), Cterm psi −.72, Cterm RMSF−.36. Descriptive single seed only; cannot confirm/refute frozen model waves; suggests discovery global drift/Cterm flexibility pattern not reproduced in this seed. Need eligible model validation/cohorts.",
-  "md_health_check_20270102_1118": "Seed20271101 completed: T300.277±1.912K range292.88-308.13; density1.039±.003; PE-390286.9±612.3 kJ/mol drift last-first -87; KE61546±392; no NaNs; one |dT|10.06K within normal; aligned RMSF mean.803Å. Seed20271102 running72.8ns at11:18: T300.330±1.910K range294.12-306.97; density1.039±.003; PE-388044.7±598.7 drift-39.9; KE61212±389; speed221ns/day; no |dT|>10K; no NaN. Thermo looks healthy/stable; structural scientific validation pending triple."
+  "md_health_check_20270102_1118": "Seed20271101 completed: T300.277±1.912K range292.88-308.13; density1.039±.003; PE-390286.9±612.3 kJ/mol drift last-first -87; KE61546±392; no NaNs; one |dT|10.06K within normal; aligned RMSF mean.803Å. Seed20271102 running72.8ns at11:18: T300.330±1.910K range294.12-306.97; density1.039±.003; PE-388044.7±598.7 drift-39.9; KE61212±389; speed221ns/day; no |dT|>10K; no NaN. Thermo looks healthy/stable; structural scientific validation pending triple.",
+  "candidate_olddata_predictive_signals": [
+    "1 cryptic persistent backbone geometry/between-within replica substate score (BNGD/raw G; high raw BW_z/geometry with ordinary RMSF low) -> predict independent-trajectory local geometry switches/functional/allosteric hotspots",
+    "2 temporal-shape features of E/A/C/D per residue (variance, autocorr, slope, excursions, discordance spikes D_t) -> predict future raw rare events/state switches beyond current flexibility",
+    "3 temporal handoff/lead-lag features between E/A per residue/region -> predict directionality/allosteric timing/regional responses",
+    "4 actual SLAE sidechain-rotamer sensitivity map -> predict mutation/rotamer plasticity/stability/functional sensitivity (needs external labels)",
+    "5 raw non-Gaussian/rare-event statistics and directional contact turnover -> hidden substates/functional communication",
+    "6 protein-specific drift/regime/representation-coupling scores -> MD QC/reliability rather than biology"
+  ]
 }
