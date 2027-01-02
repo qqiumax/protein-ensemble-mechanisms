@@ -408,5 +408,10 @@
     "at": "2027-01-02T11:28:04",
     "stage": "S4",
     "msg": "Round44 independent-seed raw chi1 target check: old chi1 rho.629 baseline R2.342; model-derived E/A/BW/geometry increments negligible; only shape_E_sd nominal tiny negative p.021 uncorrected, not robust. Extended raw target CSV, log registered."
+  },
+  {
+    "at": "2027-01-02T11:33:38",
+    "stage": "S4",
+    "msg": "Round46 strong traditional baseline incremental G saved/registered: A/C ΔCV+.248/+.240, E+.088, D+.011; supports knowable incremental geometry beyond traditional scalar suite, randomCV optimistic not heldout. Tier0."
   }
 ]

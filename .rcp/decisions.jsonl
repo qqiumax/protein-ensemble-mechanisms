@@ -302,5 +302,13 @@
     "stage": "",
     "decision": "round41快速外部seed预测检验：旧DHFR候选特征预测独立seed20271101 raw per-residue CA RMSF。旧raw CA_RMSF rank rho.938强重复；baseline in-sample R².426。增量提示ens_knn_turnover partial rho+.280 p.0013 ΔR²+.075/blockedCV Δ+.112；ens_within_rot_rms partial+.205 p.0005 Δ+.067/CV+.148；但绝对blockedCV仍全负（单蛋白n159空间线性外推差），时间形状特征多弱/负。仅探索性hint raw局部几何周转/within-replica frame dispersion可能补足旧RMSF预测独立轨迹柔性，不是validated predictor/无多重校正/非冻结模型波确认。",
     "why": "用户要求立刻做而非空等；利用已完成的独立seed raw target做真实外部预测检验，快速得到可解释初步结果并保留限制"
+  },
+  {
+    "at": "2027-01-02T11:33:37",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round46方向对齐：用户要ENS/SLAE超出传统测量的可知贡献，不要求独立预测。强传统B10指标(n341)下，加显式ENS backbone-neighborhood几何G对SLAE A R2.177→.418(randomCV.105→.353,Δ+.248)、shared C .152→.383(CV.074→.313,Δ+.240)、ENS E .070→.167(CV−.004→.084,Δ+.088)都有实质增量；D仅ΔCV+.011弱。说明这些残差携带超出强传统标量套件的可知局部几何信息，尤其A/C，不只是旧RMSF/RSA复述。限制randomCV乐观/空间自相关/Tier0 in-sample解释，不是独立外样本或机制。",
+    "why": "用户明确要可知增量而非independent prediction；该强传统基线嵌套比较给出正面可解释证据，突出ENS几何对SLAE共享残差increment"
   }
 ]

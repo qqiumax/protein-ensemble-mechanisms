@@ -1190,5 +1190,13 @@
     "source": "round44 independent-seed raw chi1 variability prediction check from old features",
     "added": "2027-01-02T11:28:04",
     "note": "exploratory negative/weak; baseline R2.342; no robust increment"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/strong_traditional_vs_G_incremental.json",
+    "sha256": "2c936bc3aa1a44924ba0c9a629d154f4202e4045ab86418f160a1fea9d66739e",
+    "bytes": 1996,
+    "source": "round46 incremental explanation of ENS/SLAE residuals by explicit ENS geometry beyond strong traditional descriptor suite",
+    "added": "2027-01-02T11:33:37",
+    "note": "Tier0 explanatory n341; random10foldCV optimistic spatial autocorr; not independent generalization; E/A/C increments substantial, D weak"
   }
 ]
