@@ -1,0 +1,4 @@
+3dau_A residues 134 elapsed 17.1
+7rsa_A residues 107 elapsed 30.5
+2pu9_A residues 95 elapsed 43.4
+{'tier': 'Tier0 exploratory raw temporal coupling target; discovery only; P100 autocorrelated frames, blocked CV conservative, score clipped at0;3 proteins', 'n_residues': 336, 'mean_coupling': 0.04483420041108888, 'positive_fraction': 0.40773809523809523, 'formula': 'max(0, OOS R2 of Ridge predicting sin/cos chi1 from sin/cos own phi/psi across contiguous time blocks), averaged over3 replicas', 'logs': ['3dau_A R1: frames=10001 phi=158 psi=158 chi1=136', '3dau_A R2: frames=10001 phi=158 psi=158 chi1=136', '3dau_A R3: frames=10001 phi=158 psi=158 chi1=136', '7rsa_A R1: frames=10001 phi=123 psi=123 chi1=109', '7rsa_A R2: frames=10001 phi=123 psi=123 chi1=109', '7rsa_A R3: frames=10001 phi=123 psi=123 chi1=109', '2pu9_A R1: frames=10001 phi=109 psi=109 chi1=96', '2pu9_A R2: frames=10001 phi=109 psi=109 chi1=96', '2pu9_A R3: frames=10001 phi=109 psi=109 chi1=96']}

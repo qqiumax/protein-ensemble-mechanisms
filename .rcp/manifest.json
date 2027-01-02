@@ -1246,5 +1246,45 @@
     "source": "round54 raw chi1 rotamer transition rate prediction from ENS/SLAE residual temporal features vs strong traditional baseline",
     "added": "2027-01-02T12:15:52",
     "note": "discovery-only n341; baseline R2.544 LOPO.461; no robust incremental signal; E/A/BW near zero temporal shapes tiny nominal negative; not independent validation"
+  },
+  {
+    "path": "05-analysis/scripts/audit_raw_backbone_sidechain_temporal_coupling.py",
+    "sha256": "95d5f3494216a1cd9b2c5a2fb9608cca6e4b38f91e7dfc6f727715c1dbc0f3a9",
+    "bytes": 5052,
+    "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
+    "added": "2027-01-02T12:18:57",
+    "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/raw_backbone_to_chi1_temporal_coupling_discovery.csv",
+    "sha256": "c7255e7e6b21df3c9c6e7b7408e8c35b7a6c35c6dc94660a72f17750923942cb",
+    "bytes": 19350,
+    "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
+    "added": "2027-01-02T12:18:58",
+    "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/raw_backbone_to_chi1_temporal_coupling_metadata.json",
+    "sha256": "a78406c3e941db0034c1a01ad323bd644c001e85d5e553a67a5d4e7f30e39fab",
+    "bytes": 919,
+    "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
+    "added": "2027-01-02T12:18:58",
+    "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/raw_backbone_to_chi1_temporal_coupling.log",
+    "sha256": "5bb0a2b96c075c274990d1d407d93291f06c8e278f487eaa56cbfd257ce90bf9",
+    "bytes": 976,
+    "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
+    "added": "2027-01-02T12:18:58",
+    "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/raw_temporal_coupling_vs_model_features.json",
+    "sha256": "3e53920148c9109ea4575cd014473c5dd9d1da4be271858bc32d3196f9e57ee8",
+    "bytes": 5303,
+    "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
+    "added": "2027-01-02T12:18:58",
+    "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
   }
 ]

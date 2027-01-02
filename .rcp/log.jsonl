@@ -438,5 +438,10 @@
     "at": "2027-01-02T12:15:53",
     "stage": "S4",
     "msg": "Round54 raw chi1 transition rare-event target check saved/registered: baseline R2.544 LOPO.461; E/A/BW no increment; shape tiny negative nominal no robust LOPO gain. Rare-event target not supported for old chi1 transitions. Seed2 running healthy."
+  },
+  {
+    "at": "2027-01-02T12:18:59",
+    "stage": "S4",
+    "msg": "Round55 raw temporal coupling target + model-feature test saved/registered; corrected P100 index bug. Raw coupling real heterogeneous (mean.045,80/336>.05) but ENS/SLAE no robust increment beyond traditional marginals (baseline LOPO.205). Diagnostic negative."
   }
 ]
