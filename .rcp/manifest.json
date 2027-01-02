@@ -1110,5 +1110,37 @@
     "source": "round34 raw descriptive comparison new seed vs discovery mean log",
     "added": "2027-01-02T03:26:25",
     "note": "single seed descriptive; not confirmation"
+  },
+  {
+    "path": "05-analysis/scripts/build_candidate_predictive_feature_table.py",
+    "sha256": "712fe9d72190868f4a342ffcc018d4f7c898e58c6130171e5345789e85bf7634",
+    "bytes": 5145,
+    "source": "round40 discovery-only candidate predictive-feature inventory: temporal-shape/discordance features plus raw geometry metrics",
+    "added": "2027-01-02T11:23:38",
+    "note": "no target fitting/claims; deterministic; not validated predictors"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/candidate_predictive_features_discovery_n393.csv",
+    "sha256": "b3f8b67778d961d9bb2d6a9acb0a908bbc5d85aa76c284959207934a5de8eef9",
+    "bytes": 483529,
+    "source": "round40 candidate predictive features discovery n393 x87 (77 candidate features)",
+    "added": "2027-01-02T11:23:39",
+    "note": "inventory only; model-derived shape features+raw geometry; no targets fitted"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/candidate_predictive_features_metadata.json",
+    "sha256": "2cddb5e1b85f009350d96ee0da8239621034c43797526a2ce248d361943a8fc2",
+    "bytes": 2764,
+    "source": "round40 feature inventory metadata/guardrails",
+    "added": "2027-01-02T11:23:39",
+    "note": "no outcome/prediction claim"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/candidate_predictive_features.log",
+    "sha256": "5429f00cd9a16c0432b337f2270a445d8d6376292f9c9b7fa40cf90a2876b3bf",
+    "bytes": 71,
+    "source": "run log build_candidate_predictive_feature_table.py",
+    "added": "2027-01-02T11:23:39",
+    "note": "exit0 393x87 n_features77"
   }
 ]

@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:25:00+08:00",
+  "updated": "2027-01-02T11:27:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
   "current_phase": "Round34: first seed raw regional descriptive table saved; raw phenotype differs from discovery drift trends (Met20-Cterm closes vs opens; Cterm flexibility lower). No frozen model wave scoring; second seed running. Formal validation pending cohorts. Morning brief already delivered completion/not eligible.",
@@ -19,12 +19,12 @@
     {
       "id": "monitor_seed2_then_triple",
       "rank": 1,
-      "note": "Watcher job pwsh-28780cc2814c45dc waits seed20271102 done.json; progress ~73ns at11:18. Once complete and third seed eventually available, one eligible triple; frozen formal significance needs more cohorts/conditions. Passive."
+      "note": "Watcher waits seed20271102 done; ~73.5ns at11:23 running thermodynamically healthy. After complete plus later third seeds only eligible triple model waves; no single-seed model score."
     },
     {
-      "id": "prepare_temporal_shape_features_discovery",
+      "id": "validate_candidate_features_independent",
       "rank": 2,
-      "note": "Optional quiet work while waiting: define model-derived temporal-shape/discordance-spike features from existing17-window E/A per residue; and raw contractility/substate targets; prespecify rare-event prediction before running. No blind fishing; wait independent seeds for validation."
+      "note": "When eligible independent seeds/triples or external labels available, prespecify small hypotheses (cryptic persistent geometry substates; temporal-shape/discordance spikes; handoff) before testing; feature inventory saved, no blind fitting."
     }
   ],
   "incomplete_promises": [],
@@ -110,5 +110,6 @@
     "4 actual SLAE sidechain-rotamer sensitivity map -> predict mutation/rotamer plasticity/stability/functional sensitivity (needs external labels)",
     "5 raw non-Gaussian/rare-event statistics and directional contact turnover -> hidden substates/functional communication",
     "6 protein-specific drift/regime/representation-coupling scores -> MD QC/reliability rather than biology"
-  ]
+  ],
+  "candidate_feature_inventory": "Round40 built discovery-only candidate_predictive_features_discovery_n393.csv (393x87 incl77 candidate features): model-derived temporal-shape stats for E/A/C/D over17 windows (mean,sd,min,max,range,slope,lag1 autocorr,sign flips,peak/trough window,maxabs,frac>1/1.5,positive frac,late-early, A-E peak lead, D spikes) + existing raw generic ENS input geometry metrics between/within ratios. No target fitting/p-values; not validated predictors. Future independent seeds/external labels required; avoid treating 77 features as fishing license."
 }
