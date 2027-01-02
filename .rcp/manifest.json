@@ -1222,5 +1222,13 @@
     "source": "round48 extended traditional baseline including raw backbone dihedral dispersion; remaining non-dihedral geometry adds little LOPO",
     "added": "2027-01-02T11:35:09",
     "note": "Tier0 n341; corrects overstatement of beyond-traditional increment; A/C mostly ordinary φψ dispersion"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/slae_A_residual_vs_sidechain_rotamer_features.json",
+    "sha256": "9b22024f7e1a57d08c3c40a0a9cbe5002b74fb5a1b818f6e6af735d4ff6bb8d8",
+    "bytes": 863,
+    "source": "round51-52 check: sidechain chi2/chi3 rotamer mobility/occupancy entropy do not explain SLAE A residual beyond strong backbone baseline",
+    "added": "2027-01-02T12:14:12",
+    "note": "Tier0 n341 missing chi zero-filled; joint p.269, LOPO no increment; not robust sidechain residual explanation"
   }
 ]

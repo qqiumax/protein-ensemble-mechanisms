@@ -423,5 +423,10 @@
     "at": "2027-01-02T11:35:09",
     "stage": "S4",
     "msg": "Round48 correction saved components and raw-dihedral extended baseline JSONs: A LOPO B12.275 -> +remainingG .323 (+.047); C .212->.231(+.019); mostly own raw dihedral; previous beyond-traditional claim downgraded. Tier0 3folds."
+  },
+  {
+    "at": "2027-01-02T12:14:12",
+    "stage": "S4",
+    "msg": "Round51-52 sidechain residual check saved/registered: A residual beyond B15 not explained by chi2/chi3 circvar/entropy; joint p.269 LOPO.323->.318 no. chi1 entropy nominal only. seed2 78.84ns healthy."
   }
 ]
