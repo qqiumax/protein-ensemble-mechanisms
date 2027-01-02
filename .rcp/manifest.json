@@ -1334,5 +1334,13 @@
     "source": "round56 synthesis ledger updated with section F non-frozen two-run exploratory result and validator fixes",
     "added": "2027-01-02T17:28:58",
     "note": "graded caveat prominent; not confirmation"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/probe_sensitivity_external_seed_check.json",
+    "sha256": "1be5323b1febfcbc018213296e5d869826ced3e6b938da4a1529dc26735c3d60",
+    "bytes": 1990,
+    "source": "round63 external independent-seed check of stable SLAE actual probe sidechain sensitivity map as predictor of raw CA RMSF/chi1",
+    "added": "2027-01-02T20:04:42",
+    "note": "n126 rotatable DHFR residues; raw correlations indirect, no incremental beyond traditional nonlinear baseline; not validated predictor"
   }
 ]
