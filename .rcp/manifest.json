@@ -1238,5 +1238,13 @@
     "source": "round53 exploratory coarse proxy test for backbone-sidechain coupling interactions predicting ENS/SLAE residuals beyond main effects",
     "added": "2027-01-02T12:14:46",
     "note": "null for standardized product proxies n341 LOPO decreased; true time-resolved coupling untested; not evidence of absence"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/raw_chi1_transition_prediction_check.json",
+    "sha256": "8bcd9024818b2f7ee887f2864910a7370ef18de3cfa21a156da5c0a09315b379",
+    "bytes": 4518,
+    "source": "round54 raw chi1 rotamer transition rate prediction from ENS/SLAE residual temporal features vs strong traditional baseline",
+    "added": "2027-01-02T12:15:52",
+    "note": "discovery-only n341; baseline R2.544 LOPO.461; no robust incremental signal; E/A/BW near zero temporal shapes tiny nominal negative; not independent validation"
   }
 ]
