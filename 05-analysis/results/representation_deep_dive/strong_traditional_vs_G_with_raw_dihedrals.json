@@ -1,0 +1,112 @@
+{
+ "tier": "Tier0 strong traditional baseline extended by raw own/neighbor backbone dihedral dispersion; n341 LOPO3 folds descriptive",
+ "B12": [
+  "rsa_median",
+  "CA_RMSF_A",
+  "sidechain_heavy_RMSF_A",
+  "chi1_circvar_mean",
+  "dssp_H_occ",
+  "dssp_E_occ",
+  "ca_pca_top10_var_fraction",
+  "ca_pca_top10_rms_A",
+  "bb_degree_total_mean",
+  "sc_pack_partner_count_mean",
+  "ens_own_dih_rms",
+  "ens_nb_dih_rms"
+ ],
+ "Grem": [
+  "ens_rot_rms",
+  "ens_trans_rms_A",
+  "ens_knn_turnover"
+ ],
+ "results": {
+  "E": {
+   "B10": 0.0011012763490408917,
+   "B12_trad_plus_raw_dih": 0.036951447987178754,
+   "B12+Grem": -0.021115907892377495,
+   "B12+G5": -0.021305510194876698,
+   "delta_add_Grem": -0.05806735587955625,
+   "delta_add_G5": -0.05825695818205545
+  },
+  "A": {
+   "B10": 0.07995647216099544,
+   "B12_trad_plus_raw_dih": 0.2753891018355631,
+   "B12+Grem": 0.3228218837027722,
+   "B12+G5": 0.32429340028669806,
+   "delta_add_Grem": 0.04743278186720912,
+   "delta_add_G5": 0.048904298451134975,
+   "std_coeff_Grem": {
+    "ens_rot_rms": {
+     "beta": 0.005393929375637862,
+     "p": 0.9398552864940473
+    },
+    "ens_trans_rms_A": {
+     "beta": 0.2938594648231451,
+     "p": 3.113215389206087e-05
+    },
+    "ens_knn_turnover": {
+     "beta": 0.015346640250674991,
+     "p": 0.8098578728036235
+    }
+   },
+   "std_coeff_B12": {
+    "chi1_circvar_mean": {
+     "beta": -0.2771550059240664,
+     "p": 6.100395511412079e-06
+    },
+    "ens_own_dih_rms": {
+     "beta": 0.5849286091845104,
+     "p": 6.77290135697986e-23
+    },
+    "ens_nb_dih_rms": {
+     "beta": -0.13951691128460758,
+     "p": 0.020317456308370063
+    }
+   }
+  },
+  "C_shared": {
+   "B10": 0.058482525447741796,
+   "B12_trad_plus_raw_dih": 0.21168135069962335,
+   "B12+Grem": 0.23098875178079503,
+   "B12+G5": 0.23200924212073237,
+   "delta_add_Grem": 0.019307401081171682,
+   "delta_add_G5": 0.020327891421109023,
+   "std_coeff_Grem": {
+    "ens_rot_rms": {
+     "beta": 0.05281316166289445,
+     "p": 0.4573085407586114
+    },
+    "ens_trans_rms_A": {
+     "beta": 0.24411969238750228,
+     "p": 0.00015206799517287808
+    },
+    "ens_knn_turnover": {
+     "beta": 0.00011597586877928115,
+     "p": 0.9983284538557752
+    }
+   },
+   "std_coeff_B12": {
+    "chi1_circvar_mean": {
+     "beta": -0.2046104575666341,
+     "p": 4.8201180497638627e-05
+    },
+    "ens_own_dih_rms": {
+     "beta": 0.45419060001339573,
+     "p": 4.4722549923380376e-18
+    },
+    "ens_nb_dih_rms": {
+     "beta": -0.07611961236810195,
+     "p": 0.15701442533274085
+    }
+   }
+  },
+  "D_discord": {
+   "B10": -0.0007638249870451919,
+   "B12_trad_plus_raw_dih": 0.028796348884760348,
+   "B12+Grem": -0.033008877600685604,
+   "B12+G5": -0.033240506278655824,
+   "delta_add_Grem": -0.06180522648544595,
+   "delta_add_G5": -0.06203685516341617
+  }
+ }
+}

@@ -1206,5 +1206,21 @@
     "source": "round47 protein-heldout LOPO check: explicit ENS geometry adds over strong traditional descriptors for SLAE A and shared C, not E/D",
     "added": "2027-01-02T11:34:12",
     "note": "Tier0 n341, 3 folds preliminary; Ridge alpha prespecified descriptive; positive A/C"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/strong_traditional_vs_G_components.json",
+    "sha256": "c41bf28eb4344dc685794d7289b6d8af1bfc244634c1d2101c9a9864bab10f35",
+    "bytes": 2639,
+    "source": "round48 component ablation: A/C geometry increment overwhelmingly raw own backbone dihedral dispersion + secondary translation; rotation/turnover negligible",
+    "added": "2027-01-02T11:35:09",
+    "note": "Tier0 n341 LOPO3 folds standardized OLS descriptive; correction context"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/strong_traditional_vs_G_with_raw_dihedrals.json",
+    "sha256": "fdcee57b3acf2068449293ecd42b220b53b36e8b13284cf7cff1e3061d4e0d91",
+    "bytes": 2909,
+    "source": "round48 extended traditional baseline including raw backbone dihedral dispersion; remaining non-dihedral geometry adds little LOPO",
+    "added": "2027-01-02T11:35:09",
+    "note": "Tier0 n341; corrects overstatement of beyond-traditional increment; A/C mostly ordinary φψ dispersion"
   }
 ]
