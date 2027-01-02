@@ -1080,14 +1080,6 @@
     "note": "exit0"
   },
   {
-    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
-    "sha256": "ba73fc2cee3e8095254deb87479f41b047bdd41f6bb74a9dda1d59aa2794acfb",
-    "bytes": 14998,
-    "source": "frozen DHFR validator implementation fixes rounds29+33: torsion atom->residue mapping, terminal NaN, chi1 per-residue time aggregation, Kabsch alignment before RMSF; frozen rules unchanged",
-    "added": "2027-01-02T03:25:09",
-    "note": "unit-tested on discovery/completed seed; formal scoring still requires completed eligible cohorts"
-  },
-  {
     "path": "05-analysis/dhfr_validation/first_run_completion_and_validator_fixes.md",
     "sha256": "6b1826e455af8246e313b691d51f35733fcfec1bf31de4628c4ad8f6b18520eb",
     "bytes": 5220,
@@ -1296,11 +1288,51 @@
     "note": "QC only; only2 completed no model scoring/formal validation yet"
   },
   {
+    "path": "05-analysis/dhfr_validation/run_frozen_dhfr_validation.py",
+    "sha256": "bc871d880965f570af45e409129b355442226f1293562d938fc0fa2bee8513a4",
+    "bytes": 15570,
+    "source": "frozen validator implementation fixes round62: return fully aligned N/CA/C coords for window RMSF; window-specific torsion divergence on matching frames; frozen rules untouched",
+    "added": "2027-01-02T17:28:57",
+    "note": "two-run exploratory integration test passed; formal scoring still requires completed triples"
+  },
+  {
+    "path": "05-analysis/scripts/explore_two_run_bw_frozen_waves.py",
+    "sha256": "967accaf24a7729115f5507d286114449e877e345e654cc4632f2c825d563c91",
+    "bytes": 6908,
+    "source": "round62 user-requested non-frozen exploratory two-run ENS latent BW/frozen-template diagnostic",
+    "added": "2027-01-02T17:28:58",
+    "note": "EXPLORATORY ONLY; B single pair d12 not frozen 3-pair; no partial third scored; not confirmation"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/exploratory_two_seed_results/two_run_exploratory_window_rows.csv",
+    "sha256": "f28b7fd5e463ef337bb7919ce31bcd315502c7a465af5cdde6dc37c3ef5bdfd7",
+    "bytes": 415713,
+    "source": "two-run exploratory ENS latent window rows n2703=17windowsx159residues",
+    "added": "2027-01-02T17:28:58",
+    "note": "non-frozen B/W definitions; 34 NaN expected terminal torsions; not formal"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/exploratory_two_seed_results/two_run_exploratory_summary.json",
+    "sha256": "109cdde382e8241b4e0b522adfba3ce6ae5aba7245c70101e669ce065e6136bd",
+    "bytes": 10817,
+    "source": "two-run exploratory region waves/template correlations/contrasts",
+    "added": "2027-01-02T17:28:58",
+    "note": "FG matches; Met20/Cterm mismatch; interim only not confirmation"
+  },
+  {
+    "path": "05-analysis/dhfr_validation/exploratory_two_seed_results/two_run_exploratory.log",
+    "sha256": "384427fee3ed39afca625739e1a5e4cdbc60833d4c49e4a4ef863a8935858c0b",
+    "bytes": 10760,
+    "source": "run log two-run exploratory inference",
+    "added": "2027-01-02T17:28:58",
+    "note": "exit0 elapsed28s; corrected torsion divergence rerun"
+  },
+  {
     "path": "05-analysis/representation_value_ledger.md",
-    "sha256": "98397edb82c279246c82ab6276d9f359816604ca7988e94bc5a85cb469ef54b5",
-    "bytes": 9758,
-    "source": "round56-61 synthesis ledger updated: seed20271102 completed verified and seed20271103 started",
-    "added": "2027-01-02T14:56:18",
-    "note": "pending status updated; graded evidence unchanged"
+    "sha256": "24d21ea1929f91d1632dfbcc6608f0fb8dba8c81dab223c7f11a77cd567ab8d4",
+    "bytes": 12531,
+    "source": "round56 synthesis ledger updated with section F non-frozen two-run exploratory result and validator fixes",
+    "added": "2027-01-02T17:28:58",
+    "note": "graded caveat prominent; not confirmation"
   }
 ]

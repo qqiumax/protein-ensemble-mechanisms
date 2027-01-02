@@ -54,12 +54,14 @@ def load_run(d):
     # descriptors are SE(3)-invariant, but RMSF residualization is frame dependent.
     ca_raw = coords[:, :, 1, :].astype(float)
     ref_ca = ca_raw[0]; mu_ref = ref_ca.mean(axis=0)
-    aligned_ca = np.empty_like(ca_raw)
+    aligned_ca = np.empty_like(ca_raw); aligned_coords = np.empty_like(coords, dtype=np.float32)
     for fi in range(ca_raw.shape[0]):
         P = ca_raw[fi]; mu_p = P.mean(axis=0); H = (P - mu_p).T @ (ref_ca - mu_ref)
         U, S, Vt = np.linalg.svd(H); ds = np.sign(np.linalg.det(Vt.T @ U.T)); R = Vt.T @ np.diag([1.0, 1.0, ds]) @ U.T
         aligned_ca[fi] = (R @ (P - mu_p).T).T + mu_ref
-    ca = aligned_ca
+        # Apply the same rigid transform to N/CA/C so cohort window RMSF computed from coords is not a raw global-frame artifact. ENS descriptors are SE(3)-invariant.
+        aligned_coords[fi] = ((R @ (coords[fi].astype(float).reshape(-1, 3) - mu_p).T).T + mu_ref).reshape(coords.shape[1:])
+    coords = aligned_coords; ca = aligned_ca
     rmsf = np.sqrt(((ca - ca.mean(0)) ** 2).sum(-1).mean(0))
     # chi1 circular variance on identical P100 frames
     ci, chi = md.compute_chi1(tp)
@@ -92,10 +94,10 @@ def load_run(d):
             "phi_res": phi_res, "psi_res": psi_res, "done": done}
 
 
-def torsion_divergence(runs, kind):
+def torsion_divergence(runs, kind, frame_idx=None):
     arrs = []
     for run in runs:
-        idx = run[f"{kind}_res"]; ang = run[kind]
+        idx = run[f"{kind}_res"]; ang = run[kind] if frame_idx is None else run[kind][frame_idx]
         ms = np.sin(ang).mean(axis=0); mc = np.cos(ang).mean(axis=0)
         # idx is the 0-based residue-index array mapped from mdtraj atom indices in load_run.
         arrs.append((idx, ms, mc))
@@ -118,7 +120,7 @@ def cohort_encode(seeds, dirs, model, ens, device, freeze):
     has = np.isfinite(chi).astype(int); chi0 = np.nan_to_num(chi, nan=0.0)
     rows = []
     times_ps = (np.arange(1000) + 1) * 100.0
-    tors_tables = {kind: torsion_divergence(runs, kind) for kind in ("phi", "psi")}
+    # Window-specific torsion divergence is computed inside the window loop on matching P100 DCD frames (fix round62).
     contact_dist = []  # 3,100 minimum CA distance 22-26 vs142-150
     for run in runs:
         ca = run["all_bb"][:, :, 1, :].astype(float)
@@ -128,6 +130,7 @@ def cohort_encode(seeds, dirs, model, ens, device, freeze):
     contact_dist = np.stack(contact_dist)
     for w, (start, end) in enumerate([(i * 5 + 1, i * 5 + 20) for i in range(17)]):
         idx = np.arange(w * 5, w * 5 + 20)
+        tors_tables = {kind: torsion_divergence(runs, kind, pidx[idx]) for kind in ("phi", "psi")}
         Hs_all, rmsfs = [], []
         for ri, run in enumerate(runs):
             coords = run["coords"][idx]

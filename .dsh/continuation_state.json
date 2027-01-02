@@ -1,8 +1,8 @@
 {
-  "updated": "2027-01-02T15:00:00+08:00",
+  "updated": "2027-01-02T17:30:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
-  "current_phase": "Two independent DHFR seeds completed and verified (20271101,20271102); third seed20271103 running started14:55:36. No model waves/BW scored on singles/doubles. Formal frozen validation pending complete triple and more cohorts. Synthesis ledger updated.",
+  "current_phase": "Third seed20271103 running started14:55:36; ~13.9ns at17:25. Two complete seeds1&2. Exploratory two-run waves computed at user request: FG matches discovery template, Met20/Cterm do not; NOT formal confirmation. Validator implementation bugs aligned coords/window torsion fixed; formal run still waits complete triple. Next: continue waiting third seed completion (background watcher pwsh-2572d0d769b94e75), then run formal validator on complete triple with patched code.",
   "blocked_on": [
     {
       "id": "DHFR_MD_seed20271101",
@@ -147,5 +147,32 @@
     "nan_cells": 0,
     "formal_validation_eligible": false,
     "reason": "only2 completed seeds; need complete triple first"
-  }
+  },
+  "round62_exploratory_two_run_waves": {
+    "status": "EXPLORATORY ONLY not frozen confirmation",
+    "runs": [
+      20271101,
+      20271102
+    ],
+    "third_progress_ns": 13.86,
+    "B_definition": "single pair distance d12 between two runs, not frozen mean3pairs",
+    "W_definition": "mean within-run split-half instability over2 runs",
+    "template_spearman": {
+      "Met20_end": 0.1103,
+      "FG_core": 0.8603,
+      "Cterm": -0.326
+    },
+    "primary_contrast": {
+      "Met20_end": -0.5003,
+      "FG_core": 2.0443,
+      "Cterm": -0.0476
+    },
+    "discovery": {
+      "Met20_end": 1.6773,
+      "FG_core": 2.2721,
+      "Cterm": 1.3826
+    },
+    "interp": "FG matches discovery late elevation shape; Met20 oscillatory/multi-peak mismatch; Cterm flat/no elevation. Interim only; no formal signflip/confirmation; wait third complete."
+  },
+  "validator_fixes_round62": "Implementation only, frozen rules unchanged: load_run now returns Kabsch-aligned full N/CA/C coords float32 so cohort window RMSF uses aligned coords (previously raw unaligned artifact); torsion_divergence accepts frame_idx and cohort_encode computes window-specific phi/psi divergence on matching pidx[idx] frames (previously constant full-run value replicated across windows). Two-run exploratory script successfully exercised both; formal triples still required."
 }

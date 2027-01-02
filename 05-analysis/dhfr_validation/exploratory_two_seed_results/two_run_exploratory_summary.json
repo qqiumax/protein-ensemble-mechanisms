@@ -1,0 +1,462 @@
+{
+ "EXPLORATORY_ONLY": true,
+ "warning": "NOT frozen validation/confirmation. Only 2 completed independent seeds; B is a single two-run pair distance d12 rather than frozen mean of 3 pairs; W split-half within each run averaged over2 runs; standardized residual wave has different null distribution. Third seed not scored. Do not report as confirmation.",
+ "frozen_id": "DHFR-time-envelopes-v1",
+ "n_runs": 2,
+ "seeds": [
+  20271101,
+  20271102
+ ],
+ "result": {
+  "cohort": "EXPLORATORY two completed runs only 20271101+20271102",
+  "n_runs": 2,
+  "not_frozen_confirmation": true,
+  "regions": {
+   "Met20_end_22_26": [
+    {
+     "window": 1,
+     "mean_resid_z": 0.906784,
+     "mean_BW_z": 1.629673,
+     "mean_CA_RMSF_A": 0.846951,
+     "phi_div": 0.04376,
+     "psi_div": 0.039154
+    },
+    {
+     "window": 2,
+     "mean_resid_z": 1.658689,
+     "mean_BW_z": 2.068506,
+     "mean_CA_RMSF_A": 0.726628,
+     "phi_div": 0.038868,
+     "psi_div": 0.02329
+    },
+    {
+     "window": 3,
+     "mean_resid_z": 1.916117,
+     "mean_BW_z": 2.252498,
+     "mean_CA_RMSF_A": 0.703329,
+     "phi_div": 0.033409,
+     "psi_div": 0.020864
+    },
+    {
+     "window": 4,
+     "mean_resid_z": 1.825157,
+     "mean_BW_z": 2.14748,
+     "mean_CA_RMSF_A": 0.725799,
+     "phi_div": 0.027125,
+     "psi_div": 0.024607
+    },
+    {
+     "window": 5,
+     "mean_resid_z": 0.09069,
+     "mean_BW_z": 1.325219,
+     "mean_CA_RMSF_A": 0.775563,
+     "phi_div": 0.02652,
+     "psi_div": 0.027994
+    },
+    {
+     "window": 6,
+     "mean_resid_z": -0.825218,
+     "mean_BW_z": 1.012145,
+     "mean_CA_RMSF_A": 0.821401,
+     "phi_div": 0.025921,
+     "psi_div": 0.029473
+    },
+    {
+     "window": 7,
+     "mean_resid_z": -0.35066,
+     "mean_BW_z": 1.207423,
+     "mean_CA_RMSF_A": 0.826197,
+     "phi_div": 0.03834,
+     "psi_div": 0.033857
+    },
+    {
+     "window": 8,
+     "mean_resid_z": 1.076915,
+     "mean_BW_z": 2.137272,
+     "mean_CA_RMSF_A": 0.666884,
+     "phi_div": 0.046153,
+     "psi_div": 0.030882
+    },
+    {
+     "window": 9,
+     "mean_resid_z": 0.944678,
+     "mean_BW_z": 2.284328,
+     "mean_CA_RMSF_A": 0.668242,
+     "phi_div": 0.055174,
+     "psi_div": 0.032689
+    },
+    {
+     "window": 10,
+     "mean_resid_z": 0.997652,
+     "mean_BW_z": 2.468962,
+     "mean_CA_RMSF_A": 0.703757,
+     "phi_div": 0.055539,
+     "psi_div": 0.034758
+    },
+    {
+     "window": 11,
+     "mean_resid_z": 0.55636,
+     "mean_BW_z": 2.05078,
+     "mean_CA_RMSF_A": 0.731031,
+     "phi_div": 0.055746,
+     "psi_div": 0.033104
+    },
+    {
+     "window": 12,
+     "mean_resid_z": 0.24461,
+     "mean_BW_z": 1.866785,
+     "mean_CA_RMSF_A": 0.756838,
+     "phi_div": 0.063837,
+     "psi_div": 0.033702
+    },
+    {
+     "window": 13,
+     "mean_resid_z": -0.488183,
+     "mean_BW_z": 1.497335,
+     "mean_CA_RMSF_A": 0.802194,
+     "phi_div": 0.071414,
+     "psi_div": 0.03462
+    },
+    {
+     "window": 14,
+     "mean_resid_z": -1.348558,
+     "mean_BW_z": 1.249641,
+     "mean_CA_RMSF_A": 0.805883,
+     "phi_div": 0.070235,
+     "psi_div": 0.039216
+    },
+    {
+     "window": 15,
+     "mean_resid_z": -0.064927,
+     "mean_BW_z": 1.496405,
+     "mean_CA_RMSF_A": 0.795606,
+     "phi_div": 0.065077,
+     "psi_div": 0.054427
+    },
+    {
+     "window": 16,
+     "mean_resid_z": 0.808232,
+     "mean_BW_z": 1.978783,
+     "mean_CA_RMSF_A": 0.712358,
+     "phi_div": 0.064698,
+     "psi_div": 0.069173
+    },
+    {
+     "window": 17,
+     "mean_resid_z": 1.581768,
+     "mean_BW_z": 2.449021,
+     "mean_CA_RMSF_A": 0.679327,
+     "phi_div": 0.063499,
+     "psi_div": 0.079554
+    }
+   ],
+   "FG_core_119_123": [
+    {
+     "window": 1,
+     "mean_resid_z": -0.672387,
+     "mean_BW_z": 1.10214,
+     "mean_CA_RMSF_A": 0.926225,
+     "phi_div": 0.061582,
+     "psi_div": 0.026857
+    },
+    {
+     "window": 2,
+     "mean_resid_z": -0.476392,
+     "mean_BW_z": 1.188309,
+     "mean_CA_RMSF_A": 0.824269,
+     "phi_div": 0.062155,
+     "psi_div": 0.028224
+    },
+    {
+     "window": 3,
+     "mean_resid_z": -0.761591,
+     "mean_BW_z": 1.173993,
+     "mean_CA_RMSF_A": 0.899648,
+     "phi_div": 0.067347,
+     "psi_div": 0.028691
+    },
+    {
+     "window": 4,
+     "mean_resid_z": -0.773517,
+     "mean_BW_z": 1.182354,
+     "mean_CA_RMSF_A": 0.900053,
+     "phi_div": 0.076056,
+     "psi_div": 0.031149
+    },
+    {
+     "window": 5,
+     "mean_resid_z": -1.10586,
+     "mean_BW_z": 1.014298,
+     "mean_CA_RMSF_A": 0.907143,
+     "phi_div": 0.074543,
+     "psi_div": 0.029225
+    },
+    {
+     "window": 6,
+     "mean_resid_z": -0.403654,
+     "mean_BW_z": 1.102521,
+     "mean_CA_RMSF_A": 0.863701,
+     "phi_div": 0.073615,
+     "psi_div": 0.032401
+    },
+    {
+     "window": 7,
+     "mean_resid_z": 0.768827,
+     "mean_BW_z": 1.508739,
+     "mean_CA_RMSF_A": 0.891862,
+     "phi_div": 0.087067,
+     "psi_div": 0.072862
+    },
+    {
+     "window": 8,
+     "mean_resid_z": 1.298477,
+     "mean_BW_z": 2.402352,
+     "mean_CA_RMSF_A": 0.98012,
+     "phi_div": 0.101436,
+     "psi_div": 0.108125
+    },
+    {
+     "window": 9,
+     "mean_resid_z": 2.045014,
+     "mean_BW_z": 3.453334,
+     "mean_CA_RMSF_A": 0.920467,
+     "phi_div": 0.119312,
+     "psi_div": 0.143193
+    },
+    {
+     "window": 10,
+     "mean_resid_z": 2.368479,
+     "mean_BW_z": 4.220905,
+     "mean_CA_RMSF_A": 0.849312,
+     "phi_div": 0.137425,
+     "psi_div": 0.15322
+    },
+    {
+     "window": 11,
+     "mean_resid_z": 2.173296,
+     "mean_BW_z": 3.842897,
+     "mean_CA_RMSF_A": 0.812915,
+     "phi_div": 0.151136,
+     "psi_div": 0.153156
+    },
+    {
+     "window": 12,
+     "mean_resid_z": 2.219357,
+     "mean_BW_z": 3.902667,
+     "mean_CA_RMSF_A": 0.767349,
+     "phi_div": 0.155632,
+     "psi_div": 0.15236
+    },
+    {
+     "window": 13,
+     "mean_resid_z": 2.215703,
+     "mean_BW_z": 3.090046,
+     "mean_CA_RMSF_A": 0.83399,
+     "phi_div": 0.15595,
+     "psi_div": 0.14233
+    },
+    {
+     "window": 14,
+     "mean_resid_z": 1.266454,
+     "mean_BW_z": 2.379989,
+     "mean_CA_RMSF_A": 1.008908,
+     "phi_div": 0.144709,
+     "psi_div": 0.145666
+    },
+    {
+     "window": 15,
+     "mean_resid_z": 0.347806,
+     "mean_BW_z": 1.759192,
+     "mean_CA_RMSF_A": 1.007291,
+     "phi_div": 0.123328,
+     "psi_div": 0.117706
+    },
+    {
+     "window": 16,
+     "mean_resid_z": -0.262185,
+     "mean_BW_z": 1.532921,
+     "mean_CA_RMSF_A": 0.899022,
+     "phi_div": 0.104777,
+     "psi_div": 0.090376
+    },
+    {
+     "window": 17,
+     "mean_resid_z": -0.268122,
+     "mean_BW_z": 1.54538,
+     "mean_CA_RMSF_A": 0.863297,
+     "phi_div": 0.069541,
+     "psi_div": 0.059296
+    }
+   ],
+   "Cterm_142_150": [
+    {
+     "window": 1,
+     "mean_resid_z": 0.188646,
+     "mean_BW_z": 1.323629,
+     "mean_CA_RMSF_A": 0.823654,
+     "phi_div": 0.025137,
+     "psi_div": 0.019453
+    },
+    {
+     "window": 2,
+     "mean_resid_z": -0.132805,
+     "mean_BW_z": 1.301022,
+     "mean_CA_RMSF_A": 0.808305,
+     "phi_div": 0.025062,
+     "psi_div": 0.019773
+    },
+    {
+     "window": 3,
+     "mean_resid_z": 0.409746,
+     "mean_BW_z": 1.544447,
+     "mean_CA_RMSF_A": 0.78249,
+     "phi_div": 0.025359,
+     "psi_div": 0.019007
+    },
+    {
+     "window": 4,
+     "mean_resid_z": 0.510509,
+     "mean_BW_z": 1.590725,
+     "mean_CA_RMSF_A": 0.818576,
+     "phi_div": 0.027543,
+     "psi_div": 0.0186
+    },
+    {
+     "window": 5,
+     "mean_resid_z": 0.110708,
+     "mean_BW_z": 1.339356,
+     "mean_CA_RMSF_A": 0.833558,
+     "phi_div": 0.030316,
+     "psi_div": 0.018544
+    },
+    {
+     "window": 6,
+     "mean_resid_z": -0.434653,
+     "mean_BW_z": 1.08425,
+     "mean_CA_RMSF_A": 0.842046,
+     "phi_div": 0.032154,
+     "psi_div": 0.019095
+    },
+    {
+     "window": 7,
+     "mean_resid_z": -0.443018,
+     "mean_BW_z": 1.126165,
+     "mean_CA_RMSF_A": 0.855185,
+     "phi_div": 0.030274,
+     "psi_div": 0.019887
+    },
+    {
+     "window": 8,
+     "mean_resid_z": 0.710625,
+     "mean_BW_z": 1.781204,
+     "mean_CA_RMSF_A": 0.693697,
+     "phi_div": 0.027414,
+     "psi_div": 0.018287
+    },
+    {
+     "window": 9,
+     "mean_resid_z": 0.500798,
+     "mean_BW_z": 1.831491,
+     "mean_CA_RMSF_A": 0.67187,
+     "phi_div": 0.031453,
+     "psi_div": 0.020106
+    },
+    {
+     "window": 10,
+     "mean_resid_z": 0.40257,
+     "mean_BW_z": 1.842388,
+     "mean_CA_RMSF_A": 0.683213,
+     "phi_div": 0.028483,
+     "psi_div": 0.018312
+    },
+    {
+     "window": 11,
+     "mean_resid_z": 0.219286,
+     "mean_BW_z": 1.727375,
+     "mean_CA_RMSF_A": 0.673036,
+     "phi_div": 0.029538,
+     "psi_div": 0.017776
+    },
+    {
+     "window": 12,
+     "mean_resid_z": -0.151896,
+     "mean_BW_z": 1.500445,
+     "mean_CA_RMSF_A": 0.714246,
+     "phi_div": 0.030927,
+     "psi_div": 0.019296
+    },
+    {
+     "window": 13,
+     "mean_resid_z": -0.101581,
+     "mean_BW_z": 1.422634,
+     "mean_CA_RMSF_A": 0.719246,
+     "phi_div": 0.024813,
+     "psi_div": 0.018768
+    },
+    {
+     "window": 14,
+     "mean_resid_z": -0.370742,
+     "mean_BW_z": 1.293841,
+     "mean_CA_RMSF_A": 0.70449,
+     "phi_div": 0.026436,
+     "psi_div": 0.020835
+    },
+    {
+     "window": 15,
+     "mean_resid_z": -0.127195,
+     "mean_BW_z": 1.411874,
+     "mean_CA_RMSF_A": 0.773296,
+     "phi_div": 0.026293,
+     "psi_div": 0.01867
+    },
+    {
+     "window": 16,
+     "mean_resid_z": 0.351984,
+     "mean_BW_z": 1.709641,
+     "mean_CA_RMSF_A": 0.76843,
+     "phi_div": 0.024434,
+     "psi_div": 0.01918
+    },
+    {
+     "window": 17,
+     "mean_resid_z": 0.731485,
+     "mean_BW_z": 1.886858,
+     "mean_CA_RMSF_A": 0.753708,
+     "phi_div": 0.024803,
+     "psi_div": 0.019621
+    }
+   ]
+  },
+  "template_correlations": {
+   "Met20_end_22_26": {
+    "spearman": 0.11029411764705883,
+    "pearson": 0.0762480150330722
+   },
+   "FG_core_119_123": {
+    "spearman": 0.8602941176470589,
+    "pearson": 0.7695882708269982
+   },
+   "Cterm_142_150": {
+    "spearman": -0.32598039215686275,
+    "pearson": -0.21319235027802466
+   }
+  },
+  "primary_contrasts": {
+   "Met20_end_22_26": {
+    "value": -0.5003224847814951,
+    "direction_positive": false,
+    "discovery_value": 1.6773367557605945
+   },
+   "FG_core_119_123": {
+    "value": 2.0439892815891794,
+    "direction_positive": true,
+    "discovery_value": 2.2720766770665968
+   },
+   "Cterm_142_150": {
+    "value": -0.047628704122186935,
+    "direction_positive": false,
+    "discovery_value": 1.3825717994864222
+   }
+  }
+ }
+}

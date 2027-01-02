@@ -453,5 +453,10 @@
     "at": "2027-01-02T14:56:18",
     "stage": "S4",
     "msg": "Independent MD task milestone: seed20271102 completed14:55:58 verified status ok1000frames/health stable; third seed20271103 started14:55:36. No model scoring on first2. Completion note registered/state ledger updated."
+  },
+  {
+    "at": "2027-01-02T17:28:59",
+    "stage": "S4",
+    "msg": "Round62 two-run exploratory waves saved/registered: FG rho.860/contrast+2.04 matches; Met20 rho.110/contrast-.50 mismatch; Cterm rho-.326/contrast-.05 mismatch. NOT frozen confirmation. Validator aligned coords/window torsion fixes registered; triple pending (third~13.9ns)."
   }
 ]

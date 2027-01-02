@@ -72,3 +72,16 @@
 2. 若独立 cohort 复现区域时间波并显示超出 raw drift/mobility 的区域事件信息，再推进时间波预测/机制候选；若不复现，按冻结降级规则停止该线，不继续包装。
 3. “超出传统测量”的新分析必须用强 baseline（含 raw backbone φψ dispersion、occupancy/mobility/RSA/contacts/collective PCA）；优先外部实验/功能标签或独立轨迹真实 rare-event/定向化学目标，不再用缺失关键传统项的不完整 baseline 或手工径向代理。
 4. 当前未找到可靠的模型衍生外部增量预测器；不用 77 个候选特征做探索性 p-hacking。负面结果本身可写入诚实的表示层/测量价值论文。
+
+
+## F. 非正式探索：仅两条完成 seed 的 ENS latent BW_z /残差波初看（2027-01-02 17:27，用户明确要求 mid-run 查看）
+
+**这不是冻结验证/确认。** 仅 seed20271101/20271102 两条100ns完成轨迹；第三条在约14ns且未评分。由于冻结定义需要三条，本计算是两运行适配：B 为唯一的跨运行对 d(R1,R2)（不是冻结三对均值），W 为每条运行内 split-half 不稳定性的两条均值；同一17窗口、冻结区域/模板/contrast仅作描述性对照。`run_frozen_dhfr_validation.py` 仍拒绝任何非完整triple，本结果放在独立目录 `dhfr_validation/exploratory_two_seed_results/`，不得写入/冒充正式结果。
+
+- 利用这次运行同时发现并修复了两个正式 validator 潜在实现 bug（冻结规则未动）：(a) `load_run` 之前只保存对齐CA用于全局RMSF，但返回的 `coords` 仍是 raw unaligned，`cohort_encode` 窗口RMSF会重演13.5Å全局漂移假象；现在同一 Kabsch 刚体变换应用于 N/CA/C 全部 backbone 三段并返回对齐 coords（float32），ENS descriptors SE(3)-invariant不受影响；(b) φ/ψ divergence 之前在整个1000帧上只算一次、同一数值填入所有17窗口，导致物理相关性无效；现按每窗口匹配P100 DCD帧 `pidx[idx]` 计算，区域均值随窗口变化（Met20 φ .026–.071等）。两运行计算成功运行是这些路径的集成 smoke test。
+- 探索性结果（`two_run_exploratory_summary.json`）：
+  - **FG_core 119–123**：残差 z 早期负（w1–6约−1.1~−0.4）→ w7转正→ w9–13峰值+2.0~+2.4 →末回落；与发现模板 Spearman **+.860**（Pearson+.770），冻结定义contrast **+2.044**（发现值+2.272），方向一致、量级接近。raw BW 也 w9–13升高。
+  - **Met20_end 22–26**：残差z呈多峰振荡，早期w2–4高+1.7~1.9，w5–7下降，w8–11再高，w13–14低，w16–17又升高；与模板Spearman仅 **+.110**，冻结contrast **−.500**（发现+1.677），方向不符（缺少中段单峰且后期不降）。
+  - **Cterm 142–150**：残差z幅度小、无持续升高（约−.44~+.73），Spearman **−.326**，contrast **−.048**（发现+1.383），不符。
+- 初步解读（极谨慎）：两条独立新轨迹的 ENS latent 波里，**FG_core 的早期低→中后期高再回落模式已初步像发现模板**；但 Met20_end 和 Cterm 不像，尤其 Met20 的发现模板“中段峰、后期降”未复现。两运行 B定义不同、样本只有2、且第三未完成；可能第三运行或正式三对 B修正后变化。只能作为“值得继续等第三条”的 interim 信号，不能宣称冻结预测已复现/确认，也不能用两运行 signflip（n=1 cohort无意义）。
+
