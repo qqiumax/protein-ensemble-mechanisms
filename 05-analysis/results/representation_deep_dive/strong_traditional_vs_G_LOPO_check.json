@@ -1,0 +1,50 @@
+{
+ "tier": "Tier0 protein-heldout LOPO check n341; Ridge standardized; alpha prespecified descriptive",
+ "n": 341,
+ "B": [
+  "rsa_median",
+  "CA_RMSF_A",
+  "sidechain_heavy_RMSF_A",
+  "chi1_circvar_mean",
+  "dssp_H_occ",
+  "dssp_E_occ",
+  "ca_pca_top10_var_fraction",
+  "ca_pca_top10_rms_A",
+  "bb_degree_total_mean",
+  "sc_pack_partner_count_mean"
+ ],
+ "G": [
+  "ens_rot_rms",
+  "ens_trans_rms_A",
+  "ens_own_dih_rms",
+  "ens_nb_dih_rms",
+  "ens_knn_turnover"
+ ],
+ "LOPO_R2": {
+  "E": {
+   "B": 0.001891502850683735,
+   "G": -0.014522121970187651,
+   "B+G": -0.021115907892377717,
+   "B+G_strongreg": -0.004963531369747365
+  },
+  "A": {
+   "B": 0.1051622105465354,
+   "G": 0.1269181272119877,
+   "B+G": 0.3228218837027723,
+   "B+G_strongreg": 0.30636408012613414
+  },
+  "C_shared": {
+   "B": 0.08381390352087714,
+   "G": 0.10880447002237359,
+   "B+G": 0.23098875178079503,
+   "B+G_strongreg": 0.22463565348455528
+  },
+  "D_discord": {
+   "B": -0.014474993777682021,
+   "G": -0.05980371407688434,
+   "B+G": -0.033008877600685604,
+   "B+G_strongreg": -0.018601468964396073
+  }
+ },
+ "note": "B+G random10foldCV optimistic; protein-LOPO may be lower/negative due small3 protein folds; interpret cautiously."
+}

@@ -1198,5 +1198,13 @@
     "source": "round46 incremental explanation of ENS/SLAE residuals by explicit ENS geometry beyond strong traditional descriptor suite",
     "added": "2027-01-02T11:33:37",
     "note": "Tier0 explanatory n341; random10foldCV optimistic spatial autocorr; not independent generalization; E/A/C increments substantial, D weak"
+  },
+  {
+    "path": "05-analysis/results/representation_deep_dive/strong_traditional_vs_G_LOPO_check.json",
+    "sha256": "8ba582850e3180d4fe5877e7322401681950e5a211cd4890e9d28df79669f414",
+    "bytes": 1255,
+    "source": "round47 protein-heldout LOPO check: explicit ENS geometry adds over strong traditional descriptors for SLAE A and shared C, not E/D",
+    "added": "2027-01-02T11:34:12",
+    "note": "Tier0 n341, 3 folds preliminary; Ridge alpha prespecified descriptive; positive A/C"
   }
 ]

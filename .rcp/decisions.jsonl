@@ -310,5 +310,13 @@
     "stage": "",
     "decision": "round46方向对齐：用户要ENS/SLAE超出传统测量的可知贡献，不要求独立预测。强传统B10指标(n341)下，加显式ENS backbone-neighborhood几何G对SLAE A R2.177→.418(randomCV.105→.353,Δ+.248)、shared C .152→.383(CV.074→.313,Δ+.240)、ENS E .070→.167(CV−.004→.084,Δ+.088)都有实质增量；D仅ΔCV+.011弱。说明这些残差携带超出强传统标量套件的可知局部几何信息，尤其A/C，不只是旧RMSF/RSA复述。限制randomCV乐观/空间自相关/Tier0 in-sample解释，不是独立外样本或机制。",
     "why": "用户明确要可知增量而非independent prediction；该强传统基线嵌套比较给出正面可解释证据，突出ENS几何对SLAE共享残差increment"
+  },
+  {
+    "at": "2027-01-02T11:34:12",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round47强传统基线蛋白heldout LOPO验证：SLAE A B.105,G.127,B+G.323(alpha5) -> +.218 cross-protein increment; shared C .084,.109,B+G.231 ->+.147; ENS E B.002,G-.015,B+G-.021 none; D none. 强化round46：SLAE A/共享C超出强传统10指标的增量几何信息在留一酶上仍存在，不只是randomCV过拟合。仅3蛋白fold、Ridge超参描述性、Tier0 in-sample解释，非外部seed/实验机制。",
+    "why": "用户要ENS/SLAE超出传统测量的可知贡献；LOPO正面增量A/C是核心支持，同时诚实排除E/D"
   }
 ]
