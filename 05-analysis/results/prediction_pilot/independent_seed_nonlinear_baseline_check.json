@@ -1,0 +1,63 @@
+{
+ "tier": "Exploratory post-check of round41 independent-seed raw flexibility candidate increments; shows prior linear-baseline increments largely reflect omitted nonlinearity of old raw CA RMSF",
+ "n_complete": 149,
+ "baseline_features": [
+  "CA_RMSF_A",
+  "CA_RMSF_A_squared",
+  "rsa_median",
+  "sidechain_heavy_RMSF_A"
+ ],
+ "baseline": {
+  "R2": 0.699,
+  "adj_R2": 0.691,
+  "random10fold_CV_R2": 0.621
+ },
+ "note": "Compare round41 linear baseline R2 .426: adding old RMSF squared alone raises R2 to ~.698. After quadratic baseline, candidate increments mostly vanish; random10foldCV is optimistic spatial autocorr but used only relative comparison.",
+ "increments": [
+  {
+   "feature": "ens_knn_turnover",
+   "delta_R2": 0.0131,
+   "p_HC3": 0.06267,
+   "CV_R2": 0.656
+  },
+  {
+   "feature": "ens_within_rot_rms",
+   "delta_R2": 0.0026,
+   "p_HC3": 0.2307,
+   "CV_R2": 0.629
+  },
+  {
+   "feature": "shape_A_sd",
+   "delta_R2": 0.0004,
+   "p_HC3": 0.818,
+   "CV_R2": 0.58
+  },
+  {
+   "feature": "shape_D_sd",
+   "delta_R2": 0.0001,
+   "p_HC3": 0.8632,
+   "CV_R2": 0.615
+  },
+  {
+   "feature": "shape_E_sd",
+   "delta_R2": 0.0016,
+   "p_HC3": 0.4502,
+   "CV_R2": 0.619
+  },
+  {
+   "feature": "ens_between_rot_rms",
+   "delta_R2": 0.0116,
+   "p_HC3": 0.03076,
+   "CV_R2": 0.643,
+   "coef": -3.551
+  },
+  {
+   "feature": "ens_trans_bw_ratio",
+   "delta_R2": 0.0192,
+   "p_HC3": 0.02963,
+   "CV_R2": 0.664,
+   "coef": -1.953
+  }
+ ],
+ "conclusion": "Raw old CA RMSF predicts independent-seed raw RMSF strongly nonlinearly. Round41 weak incremental hint for knn_turnover/within_rot largely disappears or shrinks after nonlinear control; nominal small increments for between-rot/trans-BW ratios (negative coef, no multiple correction) are not established predictive signals. No validated predictor claim; seed2/3 raw targets needed."
+}

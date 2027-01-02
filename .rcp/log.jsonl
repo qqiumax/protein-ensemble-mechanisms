@@ -398,5 +398,10 @@
     "at": "2027-01-02T11:26:10",
     "stage": "S4",
     "msg": "Round41 urgent exploratory external-seed raw flexibility test saved/registered; old raw RMSF rho.938 reproducible; raw knn turnover/within rot dispersion weak incremental hint; not validated. Seed2 still running."
+  },
+  {
+    "at": "2027-01-02T11:27:21",
+    "stage": "S4",
+    "msg": "Round43 nonlinear baseline correction saved: old raw CA RMSF squared raises independent seed R2 .426->.699; knn_turnover Δ.013 p.063, within_rot Δ.003 ns, shape negligible; between-rot/trans-bw tiny nominal negative uncorrected not established. Corrects round41 hint; no validated predictor. Seed2 74ns running."
   }
 ]

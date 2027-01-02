@@ -1174,5 +1174,13 @@
     "source": "round41 run log",
     "added": "2027-01-02T11:26:10",
     "note": "exit0"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/independent_seed_nonlinear_baseline_check.json",
+    "sha256": "97e0ac2191a4e474779313d7cdde0f6af6dd6ab10ef0ef0db5928378d7008f5f",
+    "bytes": 1895,
+    "source": "round43 post-check: nonlinear old-RMSF baseline removes most round41 candidate increments on independent-seed raw flexibility",
+    "added": "2027-01-02T11:27:21",
+    "note": "exploratory n149; no validated predictor; corrects overstatement"
   }
 ]
