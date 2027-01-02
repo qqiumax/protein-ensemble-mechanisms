@@ -1152,14 +1152,6 @@
     "note": "model-free target; single protein n159 exploratory; not frozen wave confirmation"
   },
   {
-    "path": "05-analysis/results/prediction_pilot/dhfr_independent_seed20271101_residue_raw_targets.csv",
-    "sha256": "cbfe762efb3526f851c4fe03899fdd45321f4984cef1cc81fa18ba53168d2dc1",
-    "bytes": 11429,
-    "source": "round41 raw residue targets from completed independent seed20271101 (aligned CA RMSF, raw phi/psi circvar)",
-    "added": "2027-01-02T11:26:09",
-    "note": "model-free raw targets; derived from completed DCD"
-  },
-  {
     "path": "05-analysis/results/prediction_pilot/independent_seed_raw_flexibility_prediction_summary.json",
     "sha256": "964fcf58b9a0db9c940a4bd9556372e0de3ac2be2413092233b674b387b65279",
     "bytes": 11620,
@@ -1182,5 +1174,21 @@
     "source": "round43 post-check: nonlinear old-RMSF baseline removes most round41 candidate increments on independent-seed raw flexibility",
     "added": "2027-01-02T11:27:21",
     "note": "exploratory n149; no validated predictor; corrects overstatement"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/dhfr_independent_seed20271101_residue_raw_targets.csv",
+    "sha256": "efeefd55cf3ec0c60c2998097d148a2adba9c5640cc24ba69c594f5bbfa93d23",
+    "bytes": 14178,
+    "source": "completed independent seed20271101 raw per-residue targets: aligned CA RMSF, phi/psi circvar, raw chi1 circvar",
+    "added": "2027-01-02T11:28:03",
+    "note": "model-free raw targets; updated round44 with chi1"
+  },
+  {
+    "path": "05-analysis/results/prediction_pilot/independent_seed_chi1_prediction_check.log",
+    "sha256": "5d32973d835986a406f82f145412dcd9876975782bc16ee849fbe77e276f4ae4",
+    "bytes": 1048,
+    "source": "round44 independent-seed raw chi1 variability prediction check from old features",
+    "added": "2027-01-02T11:28:04",
+    "note": "exploratory negative/weak; baseline R2.342; no robust increment"
   }
 ]

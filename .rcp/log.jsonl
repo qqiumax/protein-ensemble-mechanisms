@@ -403,5 +403,10 @@
     "at": "2027-01-02T11:27:21",
     "stage": "S4",
     "msg": "Round43 nonlinear baseline correction saved: old raw CA RMSF squared raises independent seed R2 .426->.699; knn_turnover Δ.013 p.063, within_rot Δ.003 ns, shape negligible; between-rot/trans-bw tiny nominal negative uncorrected not established. Corrects round41 hint; no validated predictor. Seed2 74ns running."
+  },
+  {
+    "at": "2027-01-02T11:28:04",
+    "stage": "S4",
+    "msg": "Round44 independent-seed raw chi1 target check: old chi1 rho.629 baseline R2.342; model-derived E/A/BW/geometry increments negligible; only shape_E_sd nominal tiny negative p.021 uncorrected, not robust. Extended raw target CSV, log registered."
   }
 ]

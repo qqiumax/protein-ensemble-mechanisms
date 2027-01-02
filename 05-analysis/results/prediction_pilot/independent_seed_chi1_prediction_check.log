@@ -1,0 +1,16 @@
+n complete 136
+old chi1 vs new raw chi1 rho 0.6293354324698248
+baseline R2 0.342
+ +slae_angular_resid_z     dR2 +0.0010 p 0.7204 coef +0.0072 rawrho +0.064
+ +resid_z                  dR2 +0.0006 p 0.6912 coef -0.0052 rawrho -0.041
+ +BW_z                     dR2 +0.0020 p 0.5239 coef -0.0216 rawrho +0.224
+ +shape_A_sd               dR2 +0.0105 p 0.1929 coef +0.1434 rawrho +0.287
+ +shape_E_sd               dR2 +0.0267 p 0.02144 coef -0.1200 rawrho +0.007
+ +shape_D_sd               dR2 +0.0077 p 0.2494 coef -0.0665 rawrho +0.137
+ +ens_knn_turnover         dR2 +0.0011 p 0.6151 coef -0.1578 rawrho +0.116
+ +ens_within_rot_rms       dR2 +0.0000 p 0.9695 coef +0.0133 rawrho +0.180
+ +ens_between_rot_rms      dR2 +0.0000 p 0.984 coef -0.0251 rawrho +0.195
+ +ens_trans_bw_ratio       dR2 +0.0082 p 0.2077 coef -0.6745 rawrho +0.146
+ +shape_A_slope_per_ns     dR2 +0.0024 p 0.5954 coef -1.2431 rawrho -0.102
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
