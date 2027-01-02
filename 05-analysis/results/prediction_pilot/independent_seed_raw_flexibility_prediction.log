@@ -1,0 +1,78 @@
+baseline R2 0.4255412197463013 blockedCV -0.23244429321907223
+top candidates: [
+ {
+  "feature": "ens_knn_turnover",
+  "partial_spearman": 0.27975187712479477,
+  "coef": 2.3981402702707735,
+  "p_HC3": 0.0013077627827901223,
+  "delta_R2": 0.0746839551164451,
+  "blocked_CV_R2": -0.12090127256007355,
+  "delta_CV_R2": 0.11154302065899868
+ },
+ {
+  "feature": "shape_A_slope_per_ns",
+  "partial_spearman": -0.21540155110895523,
+  "coef": -4.686722898853552,
+  "p_HC3": 0.41011783125670065,
+  "delta_R2": 0.010829245635995854,
+  "blocked_CV_R2": -0.3976555775739281,
+  "delta_CV_R2": -0.16521128435485588
+ },
+ {
+  "feature": "ens_within_rot_rms",
+  "partial_spearman": 0.20473973322822742,
+  "coef": 2.7985626293248393,
+  "p_HC3": 0.0005237856240009988,
+  "delta_R2": 0.06707033558302633,
+  "blocked_CV_R2": -0.08469099026288962,
+  "delta_CV_R2": 0.1477533029561826
+ },
+ {
+  "feature": "ens_trans_bw_ratio",
+  "partial_spearman": -0.18874324966814066,
+  "coef": -1.6533647961544633,
+  "p_HC3": 0.1649652868221635,
+  "delta_R2": 0.013772475714326493,
+  "blocked_CV_R2": -0.2691683481073752,
+  "delta_CV_R2": -0.03672405488830299
+ },
+ {
+  "feature": "shape_peak_lead_A_minus_E_windows",
+  "partial_spearman": -0.14023443437042268,
+  "coef": -0.0060602838136591276,
+  "p_HC3": 0.03214716818358593,
+  "delta_R2": 0.012335797354280365,
+  "blocked_CV_R2": -0.2185056572520594,
+  "delta_CV_R2": 0.013938635967012836
+ },
+ {
+  "feature": "ens_rot_bw_ratio",
+  "partial_spearman": -0.12903467116190506,
+  "coef": -1.7186960733124892,
+  "p_HC3": 0.07754827581779722,
+  "delta_R2": 0.011834571625065515,
+  "blocked_CV_R2": -0.23941510724631887,
+  "delta_CV_R2": -0.006970814027246641
+ },
+ {
+  "feature": "ens_between_trans_rms_A",
+  "partial_spearman": -0.11832505711186188,
+  "coef": -0.26274475554353804,
+  "p_HC3": 0.4378623821783383,
+  "delta_R2": 0.004589347688823464,
+  "blocked_CV_R2": -0.28364770829703145,
+  "delta_CV_R2": -0.051203415077959225
+ },
+ {
+  "feature": "shape_C_sd",
+  "partial_spearman": -0.11450999369829123,
+  "coef": 0.2194079944808729,
+  "p_HC3": 0.3566776868517839,
+  "delta_R2": 0.009042645931423787,
+  "blocked_CV_R2": -0.34225328319301007,
+  "delta_CV_R2": -0.10980898997393784
+ }
+]
+top raw rho: [('CA_RMSF_A', {'rho': 0.9380433484595176, 'n': 159}), ('sidechain_heavy_RMSF_A', {'rho': 0.7507854162887719, 'n': 149}), ('rsa_median', {'rho': 0.6791167373688428, 'n': 159}), ('ens_within_rot_rms', {'rho': 0.651597205636494, 'n': 159}), ('ens_knn_turnover', {'rho': 0.5982535228086936, 'n': 159}), ('ens_between_dih_rms', {'rho': 0.5333651779316934, 'n': 159}), ('shape_A_range', {'rho': 0.4694470981609745, 'n': 159}), ('shape_A_sd', {'rho': 0.46722295199426805, 'n': 159})]
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)

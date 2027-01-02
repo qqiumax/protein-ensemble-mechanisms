@@ -393,5 +393,10 @@
     "at": "2027-01-02T11:23:39",
     "stage": "S4",
     "msg": "Round40 built/registered discovery candidate feature inventory (393x87,77 features); no target fitting. seed2 73.5ns healthy running."
+  },
+  {
+    "at": "2027-01-02T11:26:10",
+    "stage": "S4",
+    "msg": "Round41 urgent exploratory external-seed raw flexibility test saved/registered; old raw RMSF rho.938 reproducible; raw knn turnover/within rot dispersion weak incremental hint; not validated. Seed2 still running."
   }
 ]

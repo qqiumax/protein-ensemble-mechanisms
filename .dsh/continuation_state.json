@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:27:00+08:00",
+  "updated": "2027-01-02T11:35:00+08:00",
   "session_takeover": "session-e610236e-709a-497b-b1b9-1158e46d83a8 goal handed to new session (goal-dc569ba5-afa2-4411-910a-d89fdef33632)",
   "protocol": "每轮先读 05-analysis/NEXT_ACTIONS.md 与此文件；优先推进有判别力的研究批次。每批跑完先看结果有没有 interesting/meaningful 的地方，写解读后再决定下一步，不急着跳下一研究。报告间隔拉长、只在实质里程碑汇报，不做每轮无用汇报；等待长任务时安静监控。结论与证据强度相称；有实质更新时记录、验证并推送。探索方向开放。",
   "current_phase": "Round34: first seed raw regional descriptive table saved; raw phenotype differs from discovery drift trends (Met20-Cterm closes vs opens; Cterm flexibility lower). No frozen model wave scoring; second seed running. Formal validation pending cohorts. Morning brief already delivered completion/not eligible.",
@@ -17,19 +17,19 @@
   ],
   "ready_now": [
     {
-      "id": "monitor_seed2_then_triple",
+      "id": "follow_up_raw_turnover_prediction",
       "rank": 1,
-      "note": "Watcher waits seed20271102 done; ~73.5ns at11:23 running thermodynamically healthy. After complete plus later third seeds only eligible triple model waves; no single-seed model score."
+      "note": "If pursuing: prespecify raw KNN-neighborhood turnover / within-replica rotation dispersion as candidate predictors of independent-trajectory flexibility; validate on seed2/seed3 raw targets and external/experimental labels, not single-protein in-sample. No blind 77-feature fishing."
     },
     {
-      "id": "validate_candidate_features_independent",
+      "id": "monitor_seed2_then_triple",
       "rank": 2,
-      "note": "When eligible independent seeds/triples or external labels available, prespecify small hypotheses (cryptic persistent geometry substates; temporal-shape/discordance spikes; handoff) before testing; feature inventory saved, no blind fitting."
+      "note": "watcher pwsh-28780cc2814c45dc; seed2 running/healthy; formal model wave scoring only after eligible triple."
     }
   ],
   "incomplete_promises": [],
   "done_this_round": [
-    "goal round34: extracted independent seed20271101 raw regional windows from completed trajectory -> prediction_pilot/dhfr_independent_seed20271101_raw_regional_windows.csv, summary.log; descriptive comparison only, no model waves/frozen scoring"
+    "round41 urgent substantive analysis: wrote/ran predict_independent_seed_raw_flexibility_from_old_features.py -> prediction_pilot/dhfr_independent_seed20271101_residue_raw_targets.csv, independent_seed_raw_flexibility_prediction_summary.json/.log; first external-seed raw-flexibility prediction test exploratory; no frozen confirmation."
   ],
   "key_findings_round5": "Helix-dominant H_occ>=.5 n116, strand n98, coil n179. Group helix counts ENS_only12/18=66.7% vs other95/336=28.3% Fisher OR5.07 p=.001159; SLAE_only4/19=21.1% OR.68 p=.606; both5/20=25% OR.85 p=1. No global continuous-residual helix bias: SS means ENS resid helix+.007/coil+.005/strand-.017; SLAE+.017/+.004/-.028; D-.010/+.001/+.011. Adjusted continuous H_occ OLS n377 ENS+.014[-.240,+.268] p=.914; SLAE-.049[-.263,+.166] p=.657; D+.063[-.214,+.339] p=.658. Tail fractions helix ENS>1 .190 vs coil.162/strand.163; SLAE>1 .121 vs coil.207/strand.102; D>1 .198 vs coil.223/strand.153. H_occ correlations ENS-.005/SLAE-.012/D-.033; L0 agreement-.114,L0div+.110,L2agree-.158. Helix token metrics overall L0 half agree.685 vs coil.707/strand.738; L0 divergence.491 vs.380/.429; L1 agree.356 vs.411/.423; L2.152 vs.260/.238. Within helix group means: ENS_only n12 resid+1.479 SLAE-.757 D+2.236 L0agree.833 L0div.333 L1agree.525 L2agree.267 BW4.746; SLAE_only n4 resid-.447 SLAE+1.403 D-1.850 L0agree.150 L0div1.0 L1.125 L2.05; both n5 resid+1.918 SLAE+2.070 D-.152 L0agree.840 L0div1.0 L1.220 L2.100; other n95 resid-.261 SLAE-.052 D-.209 L0agree.681 L0div.463 L1.352 L2.144. ENS-only helix minus other helix: L0 agreement+.152 CI[-.030,+.309]; L0div-.130 CI[-.401,+.163]; L1+.173[-.044,+.397]; L2+.122[-.014,+.282]; ENSresid+1.740[+1.425,+2.113]; SLAEresid-.705[-1.065,-.345]; D+2.445[+2.025,+2.844]. Within helix Spearman H_occ vs ENS+.066/SLAE-.071/D+.105. Fisher z helix vs nonhelix token-residual: L0div vs ENS +.383/+.335 z+.49 p.621; SLAE+.314/+.261 z+.52 p.604; D+.135/+.071 z+.58 p.562; all p>=.19. Interaction OLS L0div x H_occ protein FE n377: ENS main+.740[+.500,+.980] p1.4e-9, H_occ-.096 p.526, interaction+.063[-.374,+.500] p=.778; SLAE main+.601[+.339,+.863] p6.9e-6, interaction+.006 p=.978; D main+.139 p.323, interaction+.057 p=.831. Verdict: no support global helix bias or helix-specific token-instability artifact; helical ENS-only high continuous ENS residual with relatively stable tokens compatible with but not proof of representation-specific continuous-latent sensitivity; single ENSEMBITS checkpoint only, no alt ablation/retraining. Tier0 exploratory small n many comparisons.",
   "key_findings_round4": "DSSP occupancy: ENS-only helix .652 vs SLAE.213/both.225/other.283 perm p<.0001; coil .218/.565/.677/.450. bb proxy degree tracks helix rho+.666; adding helix+strand to OLS flips ENS coefficient +.429 p=.038 -> -.269[-.679,+.140] p=.197 R2.341->.681. Round3 ENS-only backbone coordination lead withdrawn as SS-confounded. Collective Cα PCA top10 metrics no positive group excess adjusted (ENS+.011 p=.597, SLAE-.031 p=.250); isolated SLAE lower PC1 fraction -.046 p=.047 uncorrected nominal only.",
@@ -111,5 +111,6 @@
     "5 raw non-Gaussian/rare-event statistics and directional contact turnover -> hidden substates/functional communication",
     "6 protein-specific drift/regime/representation-coupling scores -> MD QC/reliability rather than biology"
   ],
-  "candidate_feature_inventory": "Round40 built discovery-only candidate_predictive_features_discovery_n393.csv (393x87 incl77 candidate features): model-derived temporal-shape stats for E/A/C/D over17 windows (mean,sd,min,max,range,slope,lag1 autocorr,sign flips,peak/trough window,maxabs,frac>1/1.5,positive frac,late-early, A-E peak lead, D spikes) + existing raw generic ENS input geometry metrics between/within ratios. No target fitting/p-values; not validated predictors. Future independent seeds/external labels required; avoid treating 77 features as fishing license."
+  "candidate_feature_inventory": "Round40 built discovery-only candidate_predictive_features_discovery_n393.csv (393x87 incl77 candidate features): model-derived temporal-shape stats for E/A/C/D over17 windows (mean,sd,min,max,range,slope,lag1 autocorr,sign flips,peak/trough window,maxabs,frac>1/1.5,positive frac,late-early, A-E peak lead, D spikes) + existing raw generic ENS input geometry metrics between/within ratios. No target fitting/p-values; not validated predictors. Future independent seeds/external labels required; avoid treating 77 features as fishing license.",
+  "round41_independent_seed_flexibility_prediction": "Quick exploratory test: old discovery DHFR candidate features predict raw per-residue CA RMSF in independent completed seed20271101 (target model-free aligned raw RMSF). Old raw CA_RMSF_A vs new raw RMSF Spearman rho=.938 (strong rank reproducibility). In-sample models beyond old raw CA_RMSF/rsa/sidechain: ens_knn_turnover partial rho +.280 p.0013 ΔR2+.075; ens_within_rot_rms partial+.205 p.0005 ΔR2+.067; model blocked-CV improved by +.112/+.148 relative baseline but absolute CV R2 still negative (−.12/−.08; simple old RMSF baseline−.63 etc) due single-protein spatial/linear extrapolation; temporal shape features mostly weak/nonpositive. Interpret only as exploratory hint that raw neighbor turnover/within-replica local geometry dispersion may carry incremental information about independent-trajectory flexibility beyond old RMSF, not validated predictor; n159 one protein; no multiple correction. Not frozen temporal-wave scoring."
 }

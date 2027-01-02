@@ -294,5 +294,13 @@
     "stage": "",
     "decision": "round34 first seed raw descriptive: Cterm flexibility lower than discovery (.728 vs1.321Å); Met20–Cterm contact closes (5.57→4.55Å) vs discovery opens(4.82→7.88); across-window rho new-vs-discovery negative for contact/Cterm psi/Cterm RMSF. Raw discovery drift pattern not reproduced in this single seed; no model waves/frozen score computed; cannot confirm/refute frozen prediction. Formal cohort validation pending.",
     "why": "First completed seed raw behavior descriptive can inform expectation, but single trajectory not confirmation; preserve honesty"
+  },
+  {
+    "at": "2027-01-02T11:26:10",
+    "date": "2027-01-02",
+    "kind": "manual",
+    "stage": "",
+    "decision": "round41快速外部seed预测检验：旧DHFR候选特征预测独立seed20271101 raw per-residue CA RMSF。旧raw CA_RMSF rank rho.938强重复；baseline in-sample R².426。增量提示ens_knn_turnover partial rho+.280 p.0013 ΔR²+.075/blockedCV Δ+.112；ens_within_rot_rms partial+.205 p.0005 Δ+.067/CV+.148；但绝对blockedCV仍全负（单蛋白n159空间线性外推差），时间形状特征多弱/负。仅探索性hint raw局部几何周转/within-replica frame dispersion可能补足旧RMSF预测独立轨迹柔性，不是validated predictor/无多重校正/非冻结模型波确认。",
+    "why": "用户要求立刻做而非空等；利用已完成的独立seed raw target做真实外部预测检验，快速得到可解释初步结果并保留限制"
   }
 ]
