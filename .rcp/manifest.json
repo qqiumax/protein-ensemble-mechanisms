@@ -1286,5 +1286,13 @@
     "source": "round55 raw time-resolved backbone phi/psi -> chi1 coupling target from discovery P100 trajectories and model-feature incremental test",
     "added": "2027-01-02T12:18:58",
     "note": "Tier0 discovery n336; corrected P100 frame indices; no robust ENS/SLAE increment beyond traditional marginals; exploratory only"
+  },
+  {
+    "path": "05-analysis/representation_value_ledger.md",
+    "sha256": "d513bf03cd57d67f1adcbacab9727d46a1892e22678d289210d3c819d61839db",
+    "bytes": 9684,
+    "source": "round56 synthesis ledger rounds25-55: stable findings, negative prediction/incremental tests, corrected strong-traditional baseline, pending DHFR frozen validation",
+    "added": "2027-01-02T12:19:43",
+    "note": "graded evidence; no new claims; guides next decisions"
   }
 ]
